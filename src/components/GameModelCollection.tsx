@@ -3,7 +3,7 @@ import AssetGallery from './AssetGallery';
 import type { Collection, Family } from './GameAssetLibrary';
 
 const Model = lazy(() => import('./environments/PropPreview'));
-const tiers = ['Original', 'Simple', 'Standard', 'Showcase'];
+const tiers = ['Original', 'Simple', 'Standard', 'Showcase', 'Level 1', 'Level 2', 'Level 3'];
 
 function Inspector({ family, onClose }: { family: Family; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -24,7 +24,7 @@ function Inspector({ family, onClose }: { family: Family; onClose: () => void })
       <button autoFocus className="model-close" onClick={onClose}>Back to collection</button>
     </header>
     {choices.length > 1 && <div className="game-library-filters">
-      <div className="game-tiers" role="group" aria-label="Detail level">{choices.map(t =>
+      <div className="game-tiers" role="group" aria-label={family.variants['Level 1'] ? 'Building level' : 'Detail level'}>{choices.map(t =>
         <button className="model-close" key={t} aria-pressed={tier===t} onClick={()=>setTier(t)}>{t}</button>)}</div>
       {canFire && <div className="game-tiers" role="group" aria-label="Pose">
         <button className="model-close" aria-pressed={!firing} onClick={() => setFiring(false)}>At rest</button>
@@ -34,7 +34,7 @@ function Inspector({ family, onClose }: { family: Family; onClose: () => void })
     <Suspense fallback={<p role="status">Loading the model viewer…</p>}>
       <Model url={asset.url} familyId={family.name} title={family.name} frameSpan={0}/>
     </Suspense>
-    <a className="model-notes-link" href={asset.url} download={asset.filename}>Download {family.name} · GLB ↓</a>
+    <a className="model-notes-link" href={asset.url} download={asset.filename}>Download {family.name}{family.variants['Level 1'] && ' · ' + tier} · GLB ↓</a>
   </dialog>;
 }
 
@@ -43,7 +43,7 @@ export default function GameModelCollection({ pack }: { pack: Collection }) {
   const opener = useRef<HTMLButtonElement | null>(null);
   const items = pack.items.map(family => {
     const v = family.variants;
-    return {name:family.name, modelUrl:(v.Standard || v.Original || v.Showcase || v.Simple).url};
+    return {name:family.name, modelUrl:(v.Standard || v.Original || v.Showcase || v.Simple || v['Level 1']).url};
   });
   return <>
     <AssetGallery items={items} onOpen={(item,button) => {opener.current=button;setSelected(pack.items.find(f=>f.name===item.name)!);}}/>

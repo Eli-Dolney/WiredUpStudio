@@ -25,6 +25,14 @@ function CollectionView({ pack }: { pack: Collection }) {
       Explore 28 units in Standard and Simple detail. The rifleman, engineer and commando also have firing poses.
       Download a model from its 3D preview or get all 62 GLB files in the collection.
     </p>}
+    {pack.game === 'Tiny Troops VR' && pack.name === 'Buildings' && <p>
+      Explore 13 buildings across three upgrade levels. Choose a level in the preview to download that version.
+      Each GLB includes a removable hex ring and team flag.
+    </p>}
+    {pack.game === 'Tiny Troops VR' && pack.name === 'Set Pieces' && <p>
+      Build a scene with props from the playroom, war room, attic, terrace and field tent, plus trees, landmarks and a drawbridge.
+      Each model is a standalone, vertex-colored GLB in a fixed pose.
+    </p>}
     {metadata}
     {pack.cover && <details className="environment-included"><summary>Collection overview image</summary><img loading="lazy" src={pack.cover} alt={pack.name+' overview'} style={{maxWidth:'100%',maxHeight:430}}/></details>}
     <GameModelCollection pack={pack}/>
@@ -51,9 +59,12 @@ function CollectionView({ pack }: { pack: Collection }) {
 
 export default function GameAssetLibrary() {
   const [packs, setPacks] = useState<Collection[]>([]);
-  const coastal = new URLSearchParams(window.location.search).get('game') === 'tiny-troops-vr';
+  const params = new URLSearchParams(window.location.search);
+  const coastal = params.get('game') === 'tiny-troops-vr';
+  const collection = params.get('collection');
+  const troopsPack = collection === 'buildings' ? 'Buildings' : collection === 'set-pieces' ? 'Set Pieces' : 'Coastal Patrol';
   const [game, setGame] = useState(coastal ? 'Tiny Troops VR' : 'Putt Putt Party');
-  const [name, setName] = useState(coastal ? 'Coastal Patrol' : 'Sounding Key');
+  const [name, setName] = useState(coastal ? troopsPack : 'Sounding Key');
   const [error, setError] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
