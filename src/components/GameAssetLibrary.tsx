@@ -21,6 +21,10 @@ function CollectionView({ pack }: { pack: Collection }) {
   const metadata = <p className="environment-meta">{pack.files.toLocaleString()} source files · {pack.formats.join(' / ')} · <a className="model-notes-link" href={pack.inventory} target="_blank" rel="noreferrer">View file list ↗</a></p>;
   if (asset?.format === 'glb') return <>
     <div className="game-model-heading"><h3>{pack.name}</h3><CollectionDownloads pack={pack}/></div>
+    {pack.game === 'Tiny Troops VR' && pack.name === 'Coastal Patrol' && <p>
+      Explore 28 units in Standard and Simple detail. The rifleman, engineer and commando also have firing poses.
+      Download a model from its 3D preview or get all 62 GLB files in the collection.
+    </p>}
     {metadata}
     {pack.cover && <details className="environment-included"><summary>Collection overview image</summary><img loading="lazy" src={pack.cover} alt={pack.name+' overview'} style={{maxWidth:'100%',maxHeight:430}}/></details>}
     <GameModelCollection pack={pack}/>
@@ -47,8 +51,9 @@ function CollectionView({ pack }: { pack: Collection }) {
 
 export default function GameAssetLibrary() {
   const [packs, setPacks] = useState<Collection[]>([]);
-  const [game, setGame] = useState('Putt Putt Party');
-  const [name, setName] = useState('Sounding Key');
+  const coastal = new URLSearchParams(window.location.search).get('game') === 'tiny-troops-vr';
+  const [game, setGame] = useState(coastal ? 'Tiny Troops VR' : 'Putt Putt Party');
+  const [name, setName] = useState(coastal ? 'Coastal Patrol' : 'Sounding Key');
   const [error, setError] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
@@ -61,11 +66,11 @@ export default function GameAssetLibrary() {
   const selected = available.find(p => p.name === name) || available[0];
   return <section id="game-assets" className="models-collection game-library" aria-labelledby="game-library-title">
     <div className="models-section-title"><h2 id="game-library-title">Game asset library</h2></div>
-    <p>Explore courses, tabletop rooms, props and soundtracks from our games. Tiny Troops VR includes 28 units, each in Standard and Simple detail. Free for personal and commercial use under <a className="model-notes-link" href="/game-assets/LICENSE.txt">CC0 1.0</a>.</p>
+    <p>Explore courses, tabletop rooms, props and soundtracks from our games. Free for personal and commercial use under <a className="model-notes-link" href="/game-assets/LICENSE.txt">CC0 1.0</a>.</p>
     {error ? <p role="alert">The game catalog could not load. Reload this page to try again.</p> :
       selected ? <>
         <div className="game-library-filters">
-          <label className="game-field">Game<select aria-label="Game" value={game} onChange={e => {setGame(e.target.value);setName(e.target.value==='QuestTanks'?'Table Tanks':e.target.value==='Tiny Troops VR'?'Units':'Sounding Key');}}>
+          <label className="game-field">Game<select aria-label="Game" value={game} onChange={e => {setGame(e.target.value);setName(e.target.value==='QuestTanks'?'Table Tanks':e.target.value==='Tiny Troops VR'?'Coastal Patrol':'Sounding Key');}}>
             {[...new Set(packs.map(p=>p.game))].map(g => <option key={g}>{g}</option>)}
           </select></label>
           <label className="game-field">Collection<select aria-label="Collection" value={selected.name} onChange={e=>setName(e.target.value)}>
