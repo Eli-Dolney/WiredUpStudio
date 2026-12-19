@@ -167,4 +167,8 @@ collect(TANKS, "Tank music and jingles", pick(tanks/"Assets/QuestTanks/Resources
 collect(TANKS, "Tank campaign layouts", pick(tanks/"Tools/CampaignMaps", ["world*.txt"]))
 collect(TANKS, "Tank shaders and artwork", {**pick(tanks/"Assets/QuestTanks/Shaders", ["*.shader"], "Shaders"),
     **pick(tanks/"Assets/QuestTanks/Branding", ["*.png"], "Artwork")})
+# Keep separately exported collections when restaging the golf and tank libraries.
+if (out / "catalog.json").exists():
+    existing = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
+    catalog.extend(pack for pack in existing if pack["game"] not in {GOLF, TANKS})
 (out/"catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
