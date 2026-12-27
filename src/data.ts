@@ -1,18 +1,8 @@
 export const links = {
   youtube: "https://www.youtube.com/@LearningTheWires",
+  workshop: "https://www.youtube.com/@Wired-Workshop",
   discord: "https://discord.com/invite/kSB6Xsrrtf",
 };
-
-export const navItems = [
-  { href: "#studio", label: "Studio" },
-  { href: "#wires", label: "The Wires" },
-  { href: "#games", label: "Games" },
-  { href: "#mods", label: "Mods" },
-  { href: "#lab", label: "Lab" },
-  { href: "/asset-packs", label: "Asset Packs" },
-  { href: "/3d-models", label: "3D Models" },
-  { href: "#connect", label: "Connect" },
-];
 
 export const ventures = [
   {

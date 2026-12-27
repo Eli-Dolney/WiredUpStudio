@@ -21,8 +21,8 @@ export default function ScenePreview({ url, title }: {url: string; title: string
       }
     });
     try {
-      const scene = new THREE.Scene(); scene.background = new THREE.Color('#202833');
-      renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+      const scene = new THREE.Scene();
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(devicePixelRatio,2));
       renderer.outputColorSpace = THREE.SRGBColorSpace;
       host.current!.appendChild(renderer.domElement);
       renderer.domElement.setAttribute('aria-label', `${title}: drag to orbit, pinch or scroll to zoom`);

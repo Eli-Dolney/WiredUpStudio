@@ -1,3 +1,4 @@
+import { PageTitle } from "./Symbols";
 import { useEffect, useRef, useState } from "react";
 import { featuredGame as game, games } from "../data";
 
@@ -27,7 +28,7 @@ function LoopClip({ src, label }: { src: string; label: string }) {
       loop
       playsInline
       preload="metadata"
-      aria-label={label}
+      controls aria-label={label}
     />
   );
 }
@@ -36,29 +37,12 @@ export default function Games() {
   const [shot, setShot] = useState(0);
   const media = game.media;
   return (
-    <section id="games" className="section relative z-10">
+    <section id="games" className="section games">
       <div className="container-page">
-        <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-xl">
-            <p className="kicker mb-4">Shop floor</p>
-            <h2 className="display text-[clamp(2rem,5vw,3.4rem)]">
-              Games in
-              <span className="text-volt"> current</span>
-            </h2>
-            <p className="mt-5 text-lg leading-relaxed text-muted">
-              One is about to ship. The rest are on the bench, built in public
-              through Learning the Wires.
-            </p>
-          </div>
-          <p className="font-mono text-[0.68rem] tracking-[0.18em] text-muted uppercase">
-            Unity / Unreal Engine 5
-          </p>
-        </div>
-
+        <PageTitle>Games</PageTitle>
+        <p className="lede">Watch Table Tanks VR in action and explore our next projects.</p>
         {/* Featured: Table Tanks VR */}
-        <article className="hud-card hud-corners">
-          <span className="hud-bl" />
-          <span className="hud-br" />
+        <article className="hud-card">
           <div className="grid lg:grid-cols-[1.35fr_1fr]">
             <div className="relative flex items-center border-b border-volt/10 bg-black lg:border-r lg:border-b-0">
               <video
@@ -84,12 +68,12 @@ export default function Games() {
                 alt={game.title}
                 width={800}
                 height={400}
-                className="mb-5 h-auto w-full max-w-[19rem]"
+                className="game-logo mb-5 h-auto w-full max-w-[19rem]"
                 loading="lazy"
               />
               <p className="font-display text-xl font-extrabold uppercase tracking-tight">{game.tagline}</p>
               <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">{game.copy}</p>
-              <ul className="mt-5 list-none space-y-2 p-0 text-sm text-ink/90">
+              <ul className="mt-5 list-none space-y-2 p-0 text-sm text-ink">
                 {game.features.map((feature) => (
                   <li key={feature} className="flex gap-3">
                     <span className="mt-[0.55rem] h-1 w-3 shrink-0 bg-volt" aria-hidden />
@@ -107,7 +91,7 @@ export default function Games() {
             {game.stats.map((stat) => (
               <div key={stat.label} className="bg-void p-5 md:p-6">
                 <dt className="font-mono text-[0.62rem] tracking-[0.18em] text-muted uppercase">{stat.label}</dt>
-                <dd className="m-0 mt-2 font-display text-3xl font-extrabold tracking-tight text-volt">{stat.value}</dd>
+                <dd className="m-0 mt-2 font-display text-2xl font-extrabold tracking-tight text-volt">{stat.value}</dd>
               </div>
             ))}
           </dl>
@@ -116,7 +100,7 @@ export default function Games() {
         {/* Gameplay clips */}
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {game.clips.map((clip) => (
-            <figure key={clip.file} className="hud-card hud-lift m-0">
+            <figure key={clip.file} className="hud-card m-0">
               <LoopClip src={`${media}/${clip.file}`} label={`${game.title}: ${clip.label}`} />
               <figcaption className="p-4">
                 <p className="font-mono text-[0.65rem] tracking-[0.18em] text-volt uppercase">{clip.label}</p>
@@ -127,9 +111,7 @@ export default function Games() {
         </div>
 
         {/* Screenshots */}
-        <div className="hud-card hud-corners mt-4">
-          <span className="hud-bl" />
-          <span className="hud-br" />
+        <div className="hud-card mt-4">
           <img
             src={`${media}/${game.shots[shot].file}`}
             alt={game.shots[shot].alt}
@@ -158,9 +140,7 @@ export default function Games() {
         {/* The rest of the bench */}
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           {games.map((item) => (
-            <article key={item.code} className="hud-card hud-corners hud-lift p-6">
-              <span className="hud-bl" />
-              <span className="hud-br" />
+            <article key={item.code} className="hud-card p-6">
               <div className="mb-8 flex items-center justify-between">
                 <span className="font-mono text-[0.65rem] tracking-[0.18em] text-muted">{item.code}</span>
                 <span className="inline-flex items-center gap-2 font-mono text-[0.62rem] tracking-[0.16em] text-volt uppercase">

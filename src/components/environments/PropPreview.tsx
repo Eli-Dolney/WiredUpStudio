@@ -14,8 +14,8 @@ export default function PropPreview({url,title,familyId,frameSpan}:{url:string;t
   useEffect(() => {
     let renderer: THREE.WebGLRenderer|undefined, controls: OrbitControls|undefined, observer: ResizeObserver|undefined;
     try {
-      const scene=new THREE.Scene();scene.background=new THREE.Color('#202833');
-      renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+      const scene=new THREE.Scene();
+      renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
       host.current!.appendChild(renderer.domElement);renderer.domElement.setAttribute('aria-label','3D prop preview. Drag to orbit, pinch or scroll to zoom.');
       const camera=new THREE.PerspectiveCamera(38,1,.001,1000);controls=new OrbitControls(camera,renderer.domElement);
       scene.add(new THREE.HemisphereLight(0xffffff,0x7a8794,2));const light=new THREE.DirectionalLight(0xffffff,2.5);light.position.set(20,40,25);scene.add(light);

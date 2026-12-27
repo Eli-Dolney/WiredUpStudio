@@ -1,64 +1,122 @@
-import { links } from "../data";
+const featured = [
+  { title: "Table Tanks VR", href: "/games" },
+  { title: "Atlas Dragon", href: "/3d-models#atlas-dragon" },
+  { title: "Pirate Island", href: "/asset-packs/pirate" },
+];
 
 export default function Hero() {
   return (
-    <section id="top" className="relative flex min-h-dvh items-end pb-16 pt-28">
-      <div className="container-page relative z-10 w-full">
-        <div className="mb-8 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <p className="kicker">Studio 01 · Online</p>
+    <>
+      <section className="hero" aria-labelledby="title">
+        <svg viewBox="0 0 360 320" className="circuit night" aria-hidden="true">
+          <use href="#traces" />
+        </svg>
+        <svg
+          viewBox="0 0 360 320"
+          className="circuit night right"
+          aria-hidden="true"
+        >
+          <use href="#traces" />
+        </svg>
+        <div className="wrap">
+          <h1 id="title">
+            Wired Up
+            <span>
+              Studios<i className="day">.</i>
+            </span>
+          </h1>
+          <img
+            src="/design/controller.png"
+            className="pad day"
+            alt=""
+            width="1840"
+            height="848"
+          />
+          <div className="description">
+            <p className="intro">
+              <span className="day">
+                Independent games, mods and 3D assets.
+              </span>
+              <span className="night">
+                Games, mods and 3D assets from our indie studio.
+              </span>
+            </p>
+            <div className="actions">
+              <a className="cta" href="/games">
+                <span className="day">See our games</span>
+                <span className="night">Explore games</span>
+                <svg>
+                  <use href="#forward" />
+                </svg>
+              </a>
+              <a className="secondary night" href="/asset-packs">
+                <svg>
+                  <use href="#box" />
+                </svg>
+                <span>Browse 3D assets</span>
+              </a>
+            </div>
+          </div>
         </div>
-
-        <h1 className="display text-[clamp(4.2rem,18vw,11.5rem)] text-ink">
-          Wired
-          <br />
-          <span className="text-volt">Up</span>
-        </h1>
-        <p className="mt-3 font-display text-[clamp(1.4rem,4vw,2.4rem)] font-extrabold tracking-[0.18em] text-ink/80 uppercase">
-          Studios
-        </p>
-
-        <p className="mt-8 max-w-xl text-[1.05rem] leading-relaxed text-muted sm:text-lg">
-          The house behind Learning the Wires. Games, tutorials, and everything else
-          currently on the bench — one current, several circuits.
-        </p>
-
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href="#wires" className="btn btn-volt">
-            Learning the Wires
+      </section>
+      <div className="wrap">
+        <nav className="shelf day" aria-label="Explore">
+          <a href="/games">
+            <svg>
+              <use href="#pad" />
+            </svg>
+            <span>
+              Games
+              <svg className="arrow">
+                <use href="#arrow" />
+              </svg>
+            </span>
           </a>
-          <a href="#games" className="btn btn-ghost">
-            Enter the shop
+          <a href="/mods">
+            <svg>
+              <use href="#wrench" />
+            </svg>
+            <span>
+              Mods
+              <svg className="arrow">
+                <use href="#arrow" />
+              </svg>
+            </span>
           </a>
-          <a
-            href={links.discord}
-            className="btn btn-ghost"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Discord
+          <a href="/asset-packs">
+            <svg>
+              <use href="#box" />
+            </svg>
+            <span>
+              3D Assets
+              <svg className="arrow">
+                <use href="#arrow" />
+              </svg>
+            </span>
           </a>
-        </div>
+        </nav>
+
+        <section className="projects">
+          <h2>Featured work</h2>
+          <div className="tiles">
+            {featured.map((item) => (
+              <a key={item.href} href={item.href}>
+                <figure>
+                  <span className="art">
+                    <img alt="" src="/design/featured.webp" />
+                  </span>
+                  <figcaption>
+                    {item.title}
+                    <svg className="arrow">
+                      <use href="#arrow" />
+                    </svg>
+                  </figcaption>
+                </figure>
+              </a>
+            ))}
+          </div>
+        </section>
       </div>
-
-      <aside className="pointer-events-none absolute right-[max(1.25rem,calc((100%-72rem)/2+1.25rem))] top-1/2 z-10 hidden -translate-y-1/2 lg:block">
-        <div className="hud-card hud-corners w-44 p-4">
-          <span className="hud-bl" />
-          <span className="hud-br" />
-          <p className="font-mono text-[0.58rem] tracking-[0.2em] text-muted uppercase">
-            Status
-          </p>
-          <p className="mt-3 font-mono text-xl tracking-[0.12em] text-volt uppercase">
-            Online
-          </p>
-          <p className="mt-4 font-mono text-[0.58rem] leading-5 tracking-[0.12em] text-muted uppercase">
-            Channel live
-            <br />
-            Games charging
-            <br />
-            Lab online
-          </p>
-        </div>
-      </aside>
-    </section>
+    </>
   );
 }

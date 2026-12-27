@@ -6,24 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Wired Up Studios is the house behind Learning the Wires — games, tutorials, and experiments currently on the bench."
+      content="Explore games, mods and 3D assets by Wired Up Studios, home of Learning the Wires and Wired Workshop."
     />
     <meta name="theme-color" content="#050605" />
     <meta property="og:title" content="Wired Up Studios" />
     <meta
       property="og:description"
-      content="Games, tutorials, and experiments under one current. Keep learning the wires."
+      content="Independent games, mods and 3D assets from Wired Up Studios."
     />
     <meta property="og:type" content="website" />
     <title>Wired Up Studios</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="/design/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/design/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // Set the palette before loading CSS so direct links never flash the other theme.
+      let choice = "auto";
+      try { choice = localStorage.getItem("wired-theme") || "auto" } catch {}
+      const dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    </script>
   </head>
-  <body>
+  <body id="top">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

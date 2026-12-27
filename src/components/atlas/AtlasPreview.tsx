@@ -8,9 +8,9 @@ export default function AtlasPreview({url,title}:{url:string;title:string}) {
  const [clips,setClips]=useState<{name:string;duration:number}[]>([]),[selected,setSelected]=useState(0),[paused,setPaused]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches),[status,setStatus]=useState('Loading original GLB…'),[failed,setFailed]=useState(false),[progress,setProgress]=useState(0);
  useEffect(()=>{
   let disposed=false,frame=0,renderer:THREE.WebGLRenderer|undefined,observer:ResizeObserver|undefined,controls:OrbitControls|undefined,model:THREE.Group|undefined,mixer:THREE.AnimationMixer|undefined;
-  const scene=new THREE.Scene(); scene.background=new THREE.Color('#202833');
+  const scene=new THREE.Scene();
   try {
-   renderer=new THREE.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.outputColorSpace=THREE.SRGBColorSpace; renderer.setSize(600,460); host.current!.appendChild(renderer.domElement); renderer.domElement.setAttribute('aria-label',`${title}: drag to orbit and scroll to zoom`);
+   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.outputColorSpace=THREE.SRGBColorSpace; renderer.setSize(600,460); host.current!.appendChild(renderer.domElement); renderer.domElement.setAttribute('aria-label',`${title}: drag to orbit and scroll to zoom`);
    const camera=new THREE.PerspectiveCamera(38,1,.01,10000); controls=new OrbitControls(camera,renderer.domElement); controls.enableDamping=true;
    scene.add(new THREE.HemisphereLight(0xffffff,0x778399,2)); const light=new THREE.DirectionalLight(0xffffff,3); light.position.set(4,8,5); scene.add(light);
    observer=new ResizeObserver(()=>{if(!host.current||!renderer)return; const {width,height}=host.current.getBoundingClientRect(); renderer.setSize(width,height);camera.aspect=width/height;camera.updateProjectionMatrix();}); observer.observe(host.current!);

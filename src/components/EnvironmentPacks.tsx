@@ -29,6 +29,11 @@ export default function EnvironmentPacks() {
       .catch(e => { if (e.name !== 'AbortError') setError(true); });
     return () => abort.abort();
   }, []);
+  useEffect(() => {
+    if (catalog && location.hash.startsWith("#environment-")) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
+  }, [catalog]);
   function preview(pack: Pack, button: HTMLButtonElement) {
     opener.current = button; setSelected(pack);
     requestAnimationFrame(() => {

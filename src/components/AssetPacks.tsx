@@ -43,9 +43,9 @@ function Catalog() {
     <section className="packs-intro">
       <img src={image(featured, 0)} alt={alt(featured, 0)} fetchPriority="high" />
       <div>
-        <p className="kicker">Wired Up Studios / Collection</p>
+        <p className="kicker">3D Assets / Preview gallery</p>
         <h1 className="display">3D Asset <span>Packs</span></h1>
-        <p>Explore {packs.length} worlds for game development, from low-poly neighborhoods to detailed cities in 1K and 4K.</p>
+        <p>Explore {packs.length} worlds, from low-poly neighborhoods to detailed cities in 1K and 4K.</p>
       </div>
       <a href={`/asset-packs/${featured.slug}`}>{featured.title} ↗</a>
     </section>
