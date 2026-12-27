@@ -104,7 +104,7 @@ const menus = [
     items: [
       {
         group: "Preview gallery",
-        title: "43 asset packs",
+        title: "Browse asset packs",
         href: "/asset-packs",
       },
       { group: "Downloads", title: "Model library", href: "/3d-models" },

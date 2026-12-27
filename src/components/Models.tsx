@@ -54,7 +54,7 @@ export default function Models() {
       <PageTitle>Model library</PageTitle>
       <p className="lede">
         Explore downloadable models and scenes, or{" "}
-        <a href="/asset-packs">preview the 43 asset packs ↗</a>
+        <a href="/asset-packs">preview the asset packs ↗</a>
       </p>
       <nav className="library-nav" aria-label="Model collections">
         {sections.map(([id, label]) => (

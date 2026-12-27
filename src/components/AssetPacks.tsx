@@ -3,8 +3,9 @@ import packs from "../asset-packs.json";
 import "./AssetPacks.css";
 
 type Pack = (typeof packs)[number];
-const categories = [...new Set(packs.map(pack => pack.category))];
-const highlights = ["plaza", "pirate", "retro-future", "harbor", "snow", "space"];
+const workshop = "Wired Workshop";
+const categories = [workshop, ...new Set(packs.map(pack => pack.category))];
+const highlights = ["copperleaf-mill", "pirate", "dragon-kingdom", "plaza", "neon-city-v2", "retro-future"];
 const catalog = [
   ...highlights.map(slug => packs.find(pack => pack.slug === slug)!),
   ...packs.filter(pack => !highlights.includes(pack.slug)),
@@ -30,8 +31,9 @@ function Catalog() {
   const [{ category, query }, setFilters] = useState(filters);
   const term = query.trim().toLowerCase();
   const visible = catalog.filter(pack =>
-    (!category || pack.category === category) &&
+    (!category || pack.category === category || (category === workshop && pack.workshopModels)) &&
     [pack.title, pack.description, pack.summary, pack.category, ...pack.views, ...pack.stats,
+      ...(pack.workshopModels ? [workshop, ...pack.workshopModels] : []),
       isRealistic(pack) ? "realistic" : "low-poly"].join(" ").toLowerCase().includes(term)
   );
   function change(next: string, search: string) {
@@ -45,7 +47,7 @@ function Catalog() {
       <div>
         <p className="kicker">3D Assets / Preview gallery</p>
         <h1 className="display">3D Asset <span>Packs</span></h1>
-        <p>Explore {packs.length} worlds, from low-poly neighborhoods to detailed cities in 1K and 4K.</p>
+        <p>Explore {packs.length} packs, from low-poly mini golf courses to detailed cities in 1K and 4K.</p>
       </div>
       <a href={`/asset-packs/${featured.slug}`}>{featured.title} ↗</a>
     </section>
@@ -60,7 +62,7 @@ function Catalog() {
             onChange={e => change(category, e.target.value)} />
         </label>
       </div>
-      <div className="packs-filters" role="group" aria-label="Pack category">
+      <div className="packs-filters" role="group" aria-label="Pack collection or category">
         {["", ...categories].map(item =>
           <button key={item} aria-pressed={item === category} onClick={() => change(item, query)}>
             {item || "All packs"}
@@ -73,12 +75,12 @@ function Catalog() {
       </div>}
       <ul className="packs-grid">
         {visible.map((pack, index) =>
-          <li key={pack.slug} id={pack.slug}>
+          <li key={pack.slug} id={pack.slug} className={pack.workshopModels ? "workshop-pack" : undefined}>
             <a className="pack-card" href={`/asset-packs/${pack.slug}${filterUrl(category, query)}`}>
-              <img src={image(pack, "cover")} width="768" height="432" alt={alt(pack, 0)}
+              <img src={image(pack, "cover")} width="768" height={pack.workshopModels ? 480 : 432} alt={alt(pack, 0)}
                 loading={index < 3 ? "eager" : "lazy"} decoding="async" />
               <div>
-                <p className="pack-category">{pack.category}</p>
+                <p className="pack-category">{pack.workshopModels ? "Workshop / " : ""}{pack.category}</p>
                 <h3>{pack.title}<span aria-hidden="true">↗</span></h3>
                 <p>{pack.summary}</p>
               </div>
@@ -134,13 +136,13 @@ function Gallery({ pack }: { pack: Pack }) {
 function Detail({ pack }: { pack: Pack }) {
   const { category, query } = filters();
   const realistic = isRealistic(pack);
-  return <article>
+  return <article className={pack.workshopModels ? "workshop-pack" : undefined}>
     <a className="pack-back" href={"/asset-packs" + filterUrl(category, query) + "#" + pack.slug}>
       ← {category || query ? "Back to results" : "All asset packs"}
     </a>
     <div className="pack-detail">
       <div className="pack-heading">
-        <p className="pack-category">{pack.category}{!realistic && " / Low-poly"}</p>
+        <p className="pack-category">{pack.workshopModels && workshop + " / "}{pack.category}{!realistic && " / Low-poly"}</p>
         <h1>{pack.title}</h1>
         <p>{pack.description}</p>
       </div>
@@ -153,7 +155,10 @@ function Detail({ pack }: { pack: Pack }) {
         {pack.note && <p>{pack.note}</p>}
       </div>
     </div>
-    <section className="pack-contents">
+    {pack.workshopModels ? <section className="pack-contents workshop-contents">
+      <h2>Inside the pack</h2>
+      <ul>{pack.workshopModels.map(name => <li key={name}>{name}</li>)}</ul>
+    </section> : <section className="pack-contents">
       <h2>Inside the pack</h2>
       <div>
         <h3>Models &amp; files</h3>
@@ -166,7 +171,7 @@ function Detail({ pack }: { pack: Pack }) {
           : "The low-poly packs use the same palette, meter scale and 4 m building grid." +
             (pack.slug === "nature" ? "" : " Their characters share a skeleton, with adult and child versions of the animations.")}</p>
       </div>
-    </section>
+    </section>}
   </article>;
 }
 

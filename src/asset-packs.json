@@ -1004,5 +1004,2754 @@
       "Sky city"
     ],
     "inventory": false
+  },
+  {
+    "title": "Copperleaf Mill",
+    "slug": "copperleaf-mill",
+    "category": "Leisure and outdoors",
+    "description": "A riverside orchard with timber cottages, a working waterwheel, a fox courier, an owl postmaster and hand-laid stonework.",
+    "stats": [
+      "16 models",
+      "131,024 triangles",
+      "4 views"
+    ],
+    "note": "",
+    "summary": "Watermill, orchard and woodland couriers",
+    "views": [
+      "Mill village",
+      "All 16 models",
+      "Models to scale",
+      "Mini golf · The Cider Run"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Copperleaf Watermill",
+      "Apple Tart Bakery",
+      "Orchard Belfry",
+      "Millstone Footbridge",
+      "Bonfire Maple",
+      "Harvest Apple Tree",
+      "Bushel Wagon",
+      "Orchard Screw Press",
+      "Rosewood Wishing Well",
+      "Cider Lane Sign",
+      "Russet Fox Courier",
+      "Owl Postmaster",
+      "Briar Picket Fence",
+      "Lantern Gourd Patch",
+      "Lattice Pie Picnic",
+      "Chanterelle Stump"
+    ]
+  },
+  {
+    "title": "Dragon Kingdom",
+    "slug": "dragon-kingdom",
+    "category": "Adventure worlds",
+    "description": "Crown a volcanic ridge with a fortress, a winged guardian, a hinged drawbridge and an ember hatchery.",
+    "stats": [
+      "16 models",
+      "15,848 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Mountain fortress, dragon and hatchery",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · The Wyrm’s Toll"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Wyrmspire Citadel",
+      "Jade Wyrm",
+      "Fang Gate",
+      "Citadel Drawbridge",
+      "Hatchery Pedestal",
+      "Brood Nest",
+      "Dragon Flame Brazier",
+      "Citadel Wall",
+      "Royal Standard",
+      "Obsidian Teeth",
+      "Ember Dial",
+      "Wyrm Crown",
+      "Hoard Cache",
+      "Twin Horn Bumper",
+      "Drake Hatchling",
+      "Roost Rune Tile"
+    ]
+  },
+  {
+    "title": "Lost Jungle Temple",
+    "slug": "lost-jungle-temple",
+    "category": "Adventure worlds",
+    "description": "Explore a terraced shrine with a rolling boulder, a carved stone passage and a jungle canopy.",
+    "stats": [
+      "16 models",
+      "10,614 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Jungle shrine, boulder trap and stone passage",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Keeper of the Canopy"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Canopy Ziggurat",
+      "Moss Colossus",
+      "Sun Idol Passage",
+      "Temple Boulder",
+      "Vine Raft",
+      "Temple Trigger",
+      "Jungle Steps",
+      "Cascade Ledge",
+      "Fan Palm Grove",
+      "Tangled Root",
+      "Jungle Orchids",
+      "Torch Bowl",
+      "Fruit Offering",
+      "Golden Relic",
+      "Toucan",
+      "Canopy Iguana"
+    ]
+  },
+  {
+    "title": "Viking Harbor",
+    "slug": "viking-harbor",
+    "category": "Adventure worlds",
+    "description": "Build a fjord settlement with a striped longship, timber mead hall, salt sheds and a swinging dock boom.",
+    "stats": [
+      "16 models",
+      "12,060 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Longship, timber hall and dock equipment",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Oars of the North"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Fjord Longship",
+      "Mead Hall",
+      "Boat Shed Pass",
+      "Pier Swing",
+      "Cod Drying Rack",
+      "Log Landing",
+      "Rune Marker",
+      "Pine Stockade",
+      "Festival Drum",
+      "Salt Casks",
+      "Feast Horn",
+      "Fur Bench",
+      "Pier Fire",
+      "Fjord Snow Ridge",
+      "Snow Hound",
+      "Harbor Raven"
+    ]
+  },
+  {
+    "title": "Crystal Caverns",
+    "slug": "crystal-caverns",
+    "category": "Adventure worlds",
+    "description": "Cross a faceted quartz span, follow a luminous stream and spin the prism at the heart of a giant geode.",
+    "stats": [
+      "16 models",
+      "9,648 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Quartz bridges, geodes and a glowing stream",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Split Spectrum"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Cathedral Geode",
+      "Glow Falls",
+      "Hanging Spire Arch",
+      "Quartz Span",
+      "Prism Sweep",
+      "Light Switch",
+      "Amethyst Stair",
+      "Mirror Spring",
+      "Ruby Forest",
+      "Glow Fungus",
+      "Citrine Deposit",
+      "Echo Pipes",
+      "Gem Lamp",
+      "Miner Pail",
+      "Crystal Grub",
+      "Geode Guardian"
+    ]
+  },
+  {
+    "title": "Ancient Egypt Temple Kit",
+    "slug": "ancient-egypt",
+    "category": "Adventure worlds",
+    "description": "Build a riverside temple district with a sphinx, a gold-capped pyramid, a rotating stone doorway and a papyrus boat.",
+    "stats": [
+      "16 models",
+      "7,300 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Pyramid, sphinx and riverside temple",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Eye of the Sun"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Sun Pyramid",
+      "Sandstone Sphinx",
+      "Solar Pylons",
+      "Sun Door",
+      "River Obelisk",
+      "Lotus Column",
+      "Scarab Target",
+      "Nile Steps",
+      "Papyrus Stand",
+      "Oil Dish",
+      "Temple Jar",
+      "Scroll Case",
+      "Ankh Token",
+      "Sapphire Scarab",
+      "Papyrus Skiff",
+      "Temple Falcon"
+    ]
+  },
+  {
+    "title": "Enchanted Forest",
+    "slug": "enchanted-forest",
+    "category": "Adventure worlds",
+    "description": "Follow the fireflies past a wise oak, a lantern acorn cottage and a rotating blossom to meet a moon moth.",
+    "stats": [
+      "16 models",
+      "10,574 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Acorn cottage, lanterns and a moon moth",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · A Toad’s Wish"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Oracle Oak",
+      "Acorn Cottage",
+      "Wishwood Arch",
+      "Blossom Spinner",
+      "Dewdrop Bumper",
+      "Mossy Stumps",
+      "Pixie Circle",
+      "Starbloom Bed",
+      "Dream Poppy",
+      "Whisper Reeds",
+      "Fairy Teapot",
+      "Wee Stump Door",
+      "Glow Hook",
+      "Dew Leaf",
+      "Moon Moth",
+      "Spiral Snail"
+    ]
+  },
+  {
+    "title": "Volcano Island",
+    "slug": "volcano-island",
+    "category": "Adventure worlds",
+    "description": "Thread a basalt tube, skirt a lava cascade and time a geyser on a smoking caldera island.",
+    "stats": [
+      "16 models",
+      "9,476 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Lava falls, basalt tunnel and geyser",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Hot Foot"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Cinder Cone",
+      "Lava Cascade",
+      "Basalt Tube",
+      "Rift Bridge",
+      "Magma Geyser",
+      "Cinder Sweep",
+      "Hex Bluff",
+      "Molten Pool",
+      "Scorched Snag",
+      "Steam Vent",
+      "Obsidian Shard",
+      "Sulfur Pebbles",
+      "Rift Succulent",
+      "Heat Beacon",
+      "Ember Newt",
+      "Caldera Buggy"
+    ]
+  },
+  {
+    "title": "Cloud Kingdom",
+    "slug": "cloud-kingdom",
+    "category": "Adventure worlds",
+    "description": "Play through a floating palace garden with a rainbow crossing, a wind rotor and a winged cloud whale.",
+    "stats": [
+      "16 models",
+      "16,176 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Floating palace, rainbow and cloud whale",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Crescent Crossing"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Cirrus Palace",
+      "Hanging Rotunda",
+      "Halo Gateway",
+      "Prism Crossing",
+      "West Wind Fan",
+      "Sunwing Bumper",
+      "Mist Stair",
+      "Cloud Bank",
+      "Aether Basin",
+      "Star Hedge",
+      "Sky Fern",
+      "Rain Charm",
+      "Wish Token",
+      "Chime Arc",
+      "Cirrus Whale",
+      "Halo Sprite"
+    ]
+  },
+  {
+    "title": "Airport",
+    "slug": "airport",
+    "category": "Transport and industry",
+    "description": "Build a regional airfield around a passenger plane, control tower, terminal and pivoting security barrier.",
+    "stats": [
+      "16 models",
+      "9,024 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Passenger plane, terminal and ground crew gear",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Flight Path"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Departures Hall",
+      "Approach Tower",
+      "Jetway Tunnel",
+      "Apron Barrier",
+      "Baggage Belt",
+      "Taxiway Arrow",
+      "Runway Threshold",
+      "Striped Windsock",
+      "Boarding Steps",
+      "Luggage Trailer",
+      "Checked Suitcase",
+      "Edge Light",
+      "Tie Down",
+      "Apron Bin",
+      "Tow Tractor",
+      "Island Hopper"
+    ]
+  },
+  {
+    "title": "Fire Station",
+    "slug": "fire-station",
+    "category": "City and town",
+    "description": "Set up a two-bay firehouse and training yard with a ladder truck, rescue van and a rolling garage door.",
+    "stats": [
+      "16 models",
+      "17,180 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Firehouse, rescue vehicles and training tower",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Engine Call"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Station House",
+      "Practice Tower",
+      "Appliance Bay",
+      "Dispatch Shutter",
+      "Hose Reel",
+      "Yard Hydrant",
+      "Rescue Ladder",
+      "Crew Lockers",
+      "Briefing Table",
+      "Pump Panel",
+      "Crew Helmet",
+      "Rubber Boots",
+      "Fire Canister",
+      "Medic Bag",
+      "Ladder Engine",
+      "Rescue Van"
+    ]
+  },
+  {
+    "title": "Supermarket",
+    "slug": "supermarket",
+    "category": "City and town",
+    "description": "Route a cart between a produce island, stocked aisles, a sliding entrance and a conveyor checkout.",
+    "stats": [
+      "16 models",
+      "9,690 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Grocery aisles, carts and checkout counter",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Checkout Dash"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Fresh Grocer",
+      "Produce Island",
+      "Market Entrance",
+      "Checkout Gate",
+      "Conveyor Checkout",
+      "Self Checkout",
+      "Cereal Aisle",
+      "Cold Case",
+      "Bakery Bin",
+      "Special Offer",
+      "Hand Basket",
+      "Soda Bottle",
+      "Milk Carton",
+      "Grocery Bag",
+      "Grocery Cart",
+      "Stock Trolley"
+    ]
+  },
+  {
+    "title": "American Suburb",
+    "slug": "american-suburb",
+    "category": "City and town",
+    "description": "Piece together a residential block with a split-level home, carport, backyard furniture and a spinning lawn sprinkler.",
+    "stats": [
+      "16 models",
+      "10,232 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Split-level house, carport and garden furniture",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · The Dogleg"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Maple Street House",
+      "Ranch Bungalow",
+      "Open Carport",
+      "Lawn Sprinkler",
+      "Side Yard Gate",
+      "Suburban Driveway",
+      "Picket Run",
+      "Patio Sofa",
+      "Sunshade Table",
+      "Kettle Grill",
+      "Curb Mailbox",
+      "Sill Blooms",
+      "Garden Bucket",
+      "Wheelie Bin",
+      "Push Mower",
+      "Family Wagon"
+    ]
+  },
+  {
+    "title": "Summer Waterpark",
+    "slug": "summer-waterpark",
+    "category": "Leisure and outdoors",
+    "description": "Snap together a lazy river with 2 m lanes and 3 m bends, then add a spiral flume, tipping bucket and inflatable swan.",
+    "stats": [
+      "16 models",
+      "6,868 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Spiral slide, lazy river and inflatable swan",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Splash Down"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Whirlpool Flume",
+      "Twin Racers",
+      "Splash Arch",
+      "Tip Bucket",
+      "Foam Swing",
+      "River Straight",
+      "River Bend",
+      "Pool Deck",
+      "Rain Canopy",
+      "Shade Bed",
+      "Pool Float",
+      "Foam Noodles",
+      "Towel Pile",
+      "Swim Goggles",
+      "Swan Raft",
+      "Banana Raft"
+    ]
+  },
+  {
+    "title": "Mountain Resort",
+    "slug": "mountain-resort",
+    "category": "Leisure and outdoors",
+    "description": "Ride a mountain bike from a cedar A-frame cabin to a cliff overlook, via a timber trail gate and hairpin bend.",
+    "stats": [
+      "16 models",
+      "7,104 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Cedar cabin, mountain bike and trail gates",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Summit Line"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Ridge Chalet",
+      "Cliff Overlook",
+      "Timber Pass",
+      "Trail Teeter",
+      "Hairpin Trail",
+      "Bike Launch",
+      "Alpine Grove",
+      "Talus Bank",
+      "Trail Ratings",
+      "Bike Repair Stand",
+      "Coin Viewer",
+      "Hiking Pack",
+      "Trekking Poles",
+      "Bike Blaze",
+      "Trail Bike",
+      "Ranger Quad"
+    ]
+  },
+  {
+    "title": "Japanese Night Market",
+    "slug": "japanese-night-market",
+    "category": "City and town",
+    "description": "Line a lantern street with a ramen shop, a wheeled food stall, a goldfish game and a turning festival drum.",
+    "stats": [
+      "16 models",
+      "12,588 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Ramen shop, festival stalls and lanterns",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Lantern Parade"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Ramen Counter",
+      "Yatai Stall",
+      "Chochin Lane",
+      "Taiko Roll",
+      "Festival Turnstile",
+      "Goldfish Dip",
+      "Alley Screen",
+      "Capsule Dispenser",
+      "Festival Bench",
+      "Lantern Menu",
+      "Ramen Bowl",
+      "Dango Skewer",
+      "Nigiri Tray",
+      "Daruma Doll",
+      "Beckoning Cat",
+      "Ice Shaver Cart"
+    ]
+  },
+  {
+    "title": "Retro Drive-In",
+    "slug": "retro-drive-in",
+    "category": "Leisure and outdoors",
+    "description": "Park a tailfin coupe beneath a widescreen, pass the illuminated marquee and stop at a chrome diner.",
+    "stats": [
+      "16 models",
+      "7,048 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Outdoor cinema, classic car and chrome diner",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Reel Change"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Silver Screen",
+      "Comet Diner",
+      "Star Marquee",
+      "Neon Spinner",
+      "Parking Stop",
+      "Ticket Booth",
+      "Diner Booth",
+      "Soda Stool",
+      "Neon Jukebox",
+      "Window Speakers",
+      "Soda Shake",
+      "Diner Burger",
+      "Cinema Glasses",
+      "Movie Stub",
+      "Tailfin Coupe",
+      "Mint Convertible"
+    ]
+  },
+  {
+    "title": "Backyard Giants",
+    "slug": "backyard-giants",
+    "category": "Leisure and outdoors",
+    "description": "Shrink the player among giant garden tools, a towering sunflower, looped hoses and two friendly insects.",
+    "stats": [
+      "16 models",
+      "10,190 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Garden tools and insects at giant scale",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · The Garden Gap"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Towering Sunflower",
+      "Giant Watering Can",
+      "Hose Loop",
+      "Garden Pinwheel",
+      "Rake Fence",
+      "Twig Bridge",
+      "Tall Grass Clump",
+      "Clover Pad",
+      "Planter Mesa",
+      "Puddle Pond",
+      "Petal Pile",
+      "Soda Cap",
+      "Bread Crumb",
+      "Morning Drop",
+      "Garden Ladybug",
+      "Leafcutter Ant"
+    ]
+  },
+  {
+    "title": "Bee Kingdom",
+    "slug": "bee-kingdom",
+    "category": "Adventure worlds",
+    "description": "Link a honey river to stacked comb towers and a royal hive with a hinged dipper, queen bee and pollen courier.",
+    "stats": [
+      "16 models",
+      "14,232 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Honeycomb towers, queen bee and pollen courier",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · The Honeycomb"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Royal Skep",
+      "Wax Towers",
+      "Bee Flight Gate",
+      "Dipper Swing",
+      "Comb Sweeper",
+      "Honey Stream",
+      "Honey Falls",
+      "Comb Paving",
+      "Nectar Daisy",
+      "Pollen Tufts",
+      "Nectar Pot",
+      "Queen Coronet",
+      "Wax Candles",
+      "Jelly Vial",
+      "Pollen Courier",
+      "Hive Queen"
+    ]
+  },
+  {
+    "title": "Alien Planet",
+    "slug": "alien-planet",
+    "category": "Adventure worlds",
+    "description": "Land beside a levitating rock, explore a luminous spore grove and slip past an orbiting pair of moons.",
+    "stats": [
+      "16 models",
+      "12,476 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Floating rocks, spore grove and orbiting moons",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Zero Gravity"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Gravity Mesa",
+      "Atmosphere Dome",
+      "Warp Crescent",
+      "Binary Orbit",
+      "Spore Pad",
+      "Pulse Grove",
+      "Signal Bloom",
+      "Xenon Spring",
+      "Amethyst Crags",
+      "Pod Barrier",
+      "Ion Capsule",
+      "Eye Bulb",
+      "Blister Eggs",
+      "Sample Probe",
+      "Pip Crawler",
+      "Scout Saucer"
+    ]
+  },
+  {
+    "title": "Candy Kitchen",
+    "slug": "candy-kitchen",
+    "category": "Adventure worlds",
+    "description": "Roll past a working-scale whisk, a chocolate tempering line and an oven big enough to putt through.",
+    "stats": [
+      "16 models",
+      "8,260 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Giant whisk, chocolate line and oven",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Sugar Rush"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Bakery Mixer",
+      "Chocolate Dispenser",
+      "Oven Pass",
+      "Pastry Roller",
+      "Cocoa Line",
+      "Wafer Stack",
+      "Mallow Rail",
+      "Chocolate Square",
+      "Sprinkle Jar",
+      "Cooling Rack",
+      "Measuring Cup",
+      "Frosting Tube",
+      "Flour Scoop",
+      "Kitchen Scale",
+      "Dough Buddy",
+      "Bonbon Buggy"
+    ]
+  },
+  {
+    "title": "Computer World",
+    "slug": "computer-world",
+    "category": "Adventure worlds",
+    "description": "Connect 4 m circuit board tiles beneath a processor, glowing memory towers and a fan with a separate rotor.",
+    "stats": [
+      "16 models",
+      "12,788 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Circuit boards, memory towers and cooling fan",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Packet Loss"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Main Processor",
+      "Server Bank",
+      "Network Port",
+      "Cooling Fan",
+      "Power Switch",
+      "Trace Straight",
+      "Trace Corner",
+      "Trace Hub",
+      "Capacitor Bank",
+      "Memory Wall",
+      "Status Led",
+      "Micro Fuse",
+      "Keycap",
+      "Copper Coil",
+      "Byte Bot",
+      "Data Skimmer"
+    ]
+  },
+  {
+    "title": "Haunted Hotel",
+    "slug": "haunted-hotel",
+    "category": "Adventure worlds",
+    "description": "Check into a haunted hotel with a carpeted grand staircase, sliding lift doors, a ghost bellhop and a swinging clock.",
+    "stats": [
+      "16 models",
+      "11,108 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Grand staircase, elevator and ghost bellhop",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Late Checkout"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Midnight Hotel",
+      "Grand Staircase",
+      "Lift Surround",
+      "Elevator Doors",
+      "Pendulum Clock",
+      "Concierge Desk",
+      "Velvet Settee",
+      "Watching Wardrobe",
+      "Lobby Chandelier",
+      "Cursed Portrait",
+      "Service Bell",
+      "Suite Key",
+      "Travel Case",
+      "Bedside Shade",
+      "Ghost Bellhop",
+      "Luggage Cage"
+    ]
+  },
+  {
+    "title": "Arctic Expedition",
+    "slug": "arctic-expedition",
+    "category": "Adventure worlds",
+    "description": "Supply a raised polar station by icebreaker and crawler, cross a hinged snow bridge and find a resting walrus.",
+    "stats": [
+      "16 models",
+      "7,800 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Polar station, icebreaker and walrus",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Below Zero"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Polar Lab",
+      "Research Icebreaker",
+      "Icicle Cut",
+      "Hinged Crevasse Span",
+      "Wind Meter",
+      "Ice Shelf",
+      "Wind Drift",
+      "Dive Hole",
+      "Survey Tent",
+      "Core Drill",
+      "Core Samples",
+      "Locator Buoy",
+      "Specimen Cooler",
+      "Snowshoes",
+      "Polar Crawler",
+      "Tusk Walrus"
+    ]
+  },
+  {
+    "title": "Wild Safari",
+    "slug": "wild-safari",
+    "category": "Leisure and outdoors",
+    "description": "Frame a savanna watering hole with a baobab and lookout, then add an open safari jeep, giraffe and elephant.",
+    "stats": [
+      "16 models",
+      "12,904 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Savanna lookout, jeep and wildlife",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Sunset Trail"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Old Baobab",
+      "Savanna Hide",
+      "Reserve Gate",
+      "Ranger Turnstile",
+      "Cattle Grid",
+      "Watering Hole",
+      "Flat Top Acacia",
+      "Termite Mound",
+      "Dry Grasses",
+      "Waterhole Arrow",
+      "Field Glasses",
+      "Safari Hat",
+      "Field Radio",
+      "Safari Jeep",
+      "Savanna Elephant",
+      "Spotted Giraffe"
+    ]
+  },
+  {
+    "title": "Smuggler’s Harbor",
+    "slug": "smugglers-harbor",
+    "category": "Adventure worlds",
+    "description": "Expand Pirate Cove with a coastal tavern, a dry dock, a hidden treasure cave and a hinged sea chest.",
+    "stats": [
+      "16 models",
+      "12,220 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Coastal tavern, dry dock and hidden treasure",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Customs Cut"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Saltwind Tavern",
+      "Shipwright Cradle",
+      "Cache Cave",
+      "Wharf Derrick",
+      "Sea Chest",
+      "Harbor Chain",
+      "Slipway",
+      "Rum Cargo",
+      "Spar Rack",
+      "Drying Net",
+      "Hawser Coil",
+      "Emerald Seal",
+      "Message Flask",
+      "Fish Crate",
+      "Coastal Lugger",
+      "Harbor Gull"
+    ]
+  },
+  {
+    "title": "Fossil Expedition",
+    "slug": "fossil-expedition",
+    "category": "Adventure worlds",
+    "description": "Build a dig site around a mounted dinosaur skeleton with a mobile lab, a powered sieve and field tools.",
+    "stats": [
+      "16 models",
+      "11,156 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Dinosaur skeleton, field tools and mobile lab",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Deep Time"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Museum Skeleton",
+      "Dig Lab",
+      "Ribcage Tunnel",
+      "Rock Sifter",
+      "Quarry Balance",
+      "Sediment Face",
+      "Survey Square",
+      "Fossil Teeth",
+      "Dig Canopy",
+      "Sorting Bench",
+      "Dust Brush",
+      "Hand Lens",
+      "Specimen Case",
+      "Vertebra",
+      "Dig Dozer",
+      "Bone Trailer"
+    ]
+  },
+  {
+    "title": "Abyssal City",
+    "slug": "abyssal-city",
+    "category": "Adventure worlds",
+    "description": "Extend Deep Sea with luminous pod homes, a pressure gate, a passenger submarine and glowing squid.",
+    "stats": [
+      "16 models",
+      "13,836 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Underwater homes, submarine and glowing squid",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Subsea Express"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Pearl Spire",
+      "Bubble Habitat",
+      "Pressure Gate",
+      "Current Spinner",
+      "Bubble Lift",
+      "Subway Track",
+      "Transit Marker",
+      "Orchid Coral",
+      "Luminous Kelp",
+      "Reef Bench",
+      "Spiny Urchin",
+      "Light Pearls",
+      "Cushion Star",
+      "Dive Lantern",
+      "Reef Transit Pod",
+      "Lighthouse Squid"
+    ]
+  },
+  {
+    "title": "Airship Port",
+    "slug": "airship-port",
+    "category": "Transport and industry",
+    "description": "Dock at a floating freight pier with a 4 m landing, cargo lift, propeller launch and mail glider.",
+    "stats": [
+      "16 models",
+      "9,068 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Floating pier, mail glider and cargo lift",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Air Mail"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Freight Pier",
+      "Sky Cargo Lift",
+      "Aviator Gate",
+      "Prop Wash",
+      "Transfer Deck",
+      "Mooring Mast",
+      "Semaphore Flags",
+      "Flight Kiosk",
+      "Departure Board",
+      "Sky Bollard",
+      "Air Mail Crate",
+      "Ballast Bag",
+      "Altimeter",
+      "Pilot Goggles",
+      "Twin Gas Launch",
+      "Postal Glider"
+    ]
+  },
+  {
+    "title": "Mechanical Mayhem",
+    "slug": "mechanical-mayhem",
+    "category": "Transport and industry",
+    "description": "Connect a geared mill and chain elevator to the factory floor with modular belts, a retracting piston and a lifting gate.",
+    "stats": [
+      "16 models",
+      "15,988 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Conveyor belts, gears and lifting gates",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Torque Test"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Reduction Mill",
+      "Bucket Elevator",
+      "Mill Entry",
+      "Lift Grille",
+      "Pop Piston",
+      "Factory Belt",
+      "Belt Corner",
+      "Sorting Disc",
+      "Steam Tee",
+      "Pressure Tank",
+      "Hex Stud",
+      "Ball Race",
+      "Oil Can",
+      "Belt Indicator",
+      "Cog Carrier",
+      "Maintenance Imp"
+    ]
+  },
+  {
+    "title": "Firefly Village",
+    "slug": "firefly-village",
+    "category": "Adventure worlds",
+    "description": "Add a firefly lantern shop, a flower florist, woodland residents and a waterwheel to Mushroom Hollow.",
+    "stats": [
+      "16 models",
+      "19,100 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Lantern shop, waterwheel and woodland creatures",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Glow Garden"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Glowcap Lantern Shop",
+      "Petal Florist",
+      "Glowstring Pass",
+      "Fern Mill",
+      "Acorn Carousel",
+      "Moon Lily Pool",
+      "Lantern Garden Ring",
+      "Curl Lights",
+      "Cap Fence",
+      "Leaf Bench",
+      "Pixie Planter",
+      "Bug Carrier",
+      "Seed Nest",
+      "Dusk Bell",
+      "Lamp Lighter",
+      "Button Mouse"
+    ]
+  },
+  {
+    "title": "Marble Run",
+    "slug": "marble-run",
+    "category": "Leisure and outdoors",
+    "description": "Build a marble course above the Toybox Railway using chutes, a spiral descent, an open funnel and wind-up toys.",
+    "stats": [
+      "16 models",
+      "9,684 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Spiral chutes, marble funnel and wind-up toys",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Roly Poly"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Helix Chute",
+      "Marble Funnel",
+      "Toy Overpass",
+      "Marble Straight",
+      "Marble Corner",
+      "Marble Slope",
+      "Route Flipper",
+      "Tilt Chute",
+      "Metre Riser",
+      "Toy Abacus",
+      "Racing Marble",
+      "Prize Drum",
+      "Counting Block",
+      "Wind Key",
+      "Clock Duck",
+      "Wind Up Rabbit"
+    ]
+  },
+  {
+    "title": "Backstage Pass",
+    "slug": "backstage-pass",
+    "category": "Leisure and outdoors",
+    "description": "Take Music Festival backstage with a tour bus, food truck, production tent, camera crane and a ramp to the original stage.",
+    "stats": [
+      "16 models",
+      "7,340 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Tour bus, camera crane and production tent",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Sound Check"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Tour Bus",
+      "Food Truck",
+      "Production Tent",
+      "Festival Camp",
+      "Crew Access",
+      "Camera Crane",
+      "Stage Ramp",
+      "Power Unit",
+      "Video Desk",
+      "Costume Rack",
+      "Cable Protector",
+      "Crew Pass",
+      "Wrist Band",
+      "Show Cup",
+      "Load In Arrow",
+      "Crew Cart"
+    ]
+  },
+  {
+    "title": "Wild West Gold Rush",
+    "slug": "wild-west-gold-rush",
+    "category": "Adventure worlds",
+    "description": "Pan for gold along a timber sluice, visit the assay office and send a stagecoach under the trestle.",
+    "stats": [
+      "16 models",
+      "8,840 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Mining town, gold sluice and stagecoach",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Pay Dirt"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Assay Office",
+      "Mining Headframe",
+      "Timber Trestle",
+      "Swinging Half Doors",
+      "Gold Sluice",
+      "Mine Flume",
+      "Tailings Pile",
+      "Timber Sidewalk",
+      "Assay Balance",
+      "Camp Forge",
+      "Panning Dish",
+      "Bullion Stack",
+      "Gold Pouch",
+      "Survey Mallet",
+      "Frontier Coach",
+      "Pack Burro"
+    ]
+  },
+  {
+    "title": "Medieval Winter Village",
+    "slug": "medieval-winter-village",
+    "category": "Adventure worlds",
+    "description": "Light a snow-covered village with a guildhall, bell tower, wintry market and a swinging bell.",
+    "stats": [
+      "16 models",
+      "13,228 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Snowy market, guildhall and bell tower",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Winter Market"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Winter Guildhall",
+      "Snow Belfry",
+      "Yuletide Gate",
+      "Bell Swing",
+      "Snow Wall",
+      "Solstice Stall",
+      "Frozen Well",
+      "Chapel Steps",
+      "Frost Orchard",
+      "Coal Brazier",
+      "Holly Sprig",
+      "Ribbon Parcel",
+      "Tallow Trio",
+      "Mulled Mug",
+      "Guild Sleigh",
+      "Snow Hare"
+    ]
+  },
+  {
+    "title": "Giant Aquarium",
+    "slug": "giant-aquarium",
+    "category": "Leisure and outdoors",
+    "description": "Walk through a giant aquarium with an open viewing tank, a shark-mouth tunnel, a bubble filter and oversized tropical fish.",
+    "stats": [
+      "16 models",
+      "15,902 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Shark tunnel, viewing tank and tropical fish",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Reef Crossing"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Reef Window",
+      "Kelp Cylinder",
+      "Shark Mouth",
+      "Filter Spinner",
+      "Tube Wall",
+      "Air Pump",
+      "Ribbon Plant",
+      "Finger Coral",
+      "Candy Gravel",
+      "Tank Castle",
+      "Flake Tin",
+      "Fish Net",
+      "Shell Chip",
+      "Feeder Float",
+      "Giant Clownfish",
+      "Spiny Puffer"
+    ]
+  },
+  {
+    "title": "Retro Bowling Alley",
+    "slug": "retro-bowling-alley",
+    "category": "Leisure and outdoors",
+    "description": "Build neon lanes with a pinsetter, return track and scoring desk, or turn the giant bowling pins into a putting gate.",
+    "stats": [
+      "16 models",
+      "11,556 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Neon lanes, bowling pins and ball return",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Spare Change"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Twin Pinsetter",
+      "League Counter",
+      "Strike Arch",
+      "Pin Sweep",
+      "Ball Return",
+      "Lane Segment",
+      "Foul Line",
+      "Alley Seats",
+      "Score Console",
+      "Bowling Rack",
+      "League Pin",
+      "Tenpin Ball",
+      "Rental Shoes",
+      "Cup Trophy",
+      "Strike Bunny",
+      "Lane Polisher"
+    ]
+  },
+  {
+    "title": "Tropical Island Resort",
+    "slug": "tropical-island-resort",
+    "category": "Leisure and outdoors",
+    "description": "Link an overwater bungalow and a beach juice bar with a bamboo gateway, a hammock grove and a sunset catamaran.",
+    "stats": [
+      "16 models",
+      "12,400 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Overwater bungalow, beach bar and catamaran",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Island Time"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Lagoon Villa",
+      "Juice Shack",
+      "Aloha Arch",
+      "Seaside Swing",
+      "Board Rotor",
+      "Twin Palm Hammock",
+      "Tall Coconut Palm",
+      "Golden Areca",
+      "Villa Pier",
+      "Spa Lounger",
+      "Coconut Drink",
+      "Pineapple Fruit",
+      "Flower Lei",
+      "Spa Candle",
+      "Sunset Catamaran",
+      "Resort Flamingo"
+    ]
+  },
+  {
+    "title": "Steampunk City",
+    "slug": "steampunk-city",
+    "category": "Adventure worlds",
+    "description": "Ride a brass streetcar past a steam bathhouse, an astronomical clock and a hinged canal crossing.",
+    "stats": [
+      "16 models",
+      "17,776 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Brass streetcar, clock tower and canal bridge",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Boiler Room"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Steam Baths",
+      "Astral Clock",
+      "Foundry Gate",
+      "Canal Crossing",
+      "Gear Broom",
+      "Tram Rails",
+      "Tram Stop",
+      "Gaslight Post",
+      "Regulator",
+      "Boiler Console",
+      "Engineers Hat",
+      "Valve Handle",
+      "Music Casket",
+      "Steam Whistle",
+      "Copper Tram",
+      "Clockwork Wren"
+    ]
+  },
+  {
+    "title": "Haunted Corn Maze",
+    "slug": "haunted-corn-maze",
+    "category": "Leisure and outdoors",
+    "description": "Lay out a 4 m corn maze around a crooked barn, a crow lookout, a turning scarecrow and a ghostly hayride.",
+    "stats": [
+      "16 models",
+      "14,640 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Crooked barn, scarecrow and hayride",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Harvest Moon"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Crooked Barn",
+      "Crow Lookout",
+      "Harvest Entrance",
+      "Scarecrow Spin",
+      "Jack Swing Trap",
+      "Maize Row",
+      "Maize Elbow",
+      "Straw Steps",
+      "Jack Patch",
+      "Maze Turn",
+      "Corn Shock",
+      "Sweet Corn",
+      "Treat Pail",
+      "Fallen Maple",
+      "Maze Crow",
+      "Ghost Hayride"
+    ]
+  },
+  {
+    "title": "Robot Recycling Yard",
+    "slug": "robot-recycling-yard",
+    "category": "Transport and industry",
+    "description": "Sort scrap with a magnetic crane, vertical crusher, robot carrier and a rolling repair companion.",
+    "stats": [
+      "16 models",
+      "7,380 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Magnetic crane, scrap crusher and repair robot",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Spare Parts"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Scrap Magnet",
+      "Parts Crusher",
+      "Scan Portal",
+      "Paddle Roller",
+      "Colour Sorter",
+      "Scrap Wall",
+      "Parts Heap",
+      "Tyre Bank",
+      "Circuit Salvage Bin",
+      "Charge Point",
+      "Robot Cell",
+      "Spare Head",
+      "Used Chip",
+      "Lock Ring",
+      "Recycler Crawler",
+      "Repair Roller"
+    ]
+  },
+  {
+    "title": "Mini Golf Clubhouse",
+    "slug": "mini-golf-clubhouse",
+    "category": "Leisure and outdoors",
+    "description": "Set up a practice green with two putters, a match ball, a rental cart, a ticket hut and a turning windmill.",
+    "stats": [
+      "16 models",
+      "10,826 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Practice green, rental cart and windmill",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · The Final Putt"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Putt Rental Hut",
+      "Caddie Cart",
+      "Fairway Windmill",
+      "Rental Club Rack",
+      "Blade Putter",
+      "Mallet Putter",
+      "Match Ball",
+      "Carry Golf Bag",
+      "Ball Dispenser",
+      "Star Pin Flag",
+      "First Tee Sign",
+      "Stroke Leaderboard",
+      "Golden Ace Cup",
+      "Pencil Scorecard",
+      "Greenside Bench",
+      "Bank Shot Ramp"
+    ]
+  },
+  {
+    "title": "Pirate Cove Ship & Scenery",
+    "slug": "pirate-cove",
+    "category": "Adventure worlds",
+    "description": "Dress a hidden harbor with a two-masted brig, a sea monster, a cliff beacon and a stash of buried treasure.",
+    "stats": [
+      "16 models",
+      "13,152 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Two-masted brig, lighthouse and sea monster",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Dead Man’s Cut"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Blackfin Brig",
+      "Reef Beacon",
+      "Skull Reef",
+      "Kraken Curl",
+      "Oar Dinghy",
+      "Salt Dock",
+      "Captains Helm",
+      "Sea Anchor",
+      "Lost Doubloons",
+      "Harbor Buoy",
+      "Treasure Chart",
+      "Pocket Compass",
+      "Spyglass",
+      "Perched Macaw",
+      "Harbor Net",
+      "Castaway Islet"
+    ]
+  },
+  {
+    "title": "Dinosaur Valley",
+    "slug": "dinosaur-valley",
+    "category": "Adventure worlds",
+    "description": "Six prehistoric creatures, a smoking volcano, a fossil dig and a tunnel built from giant ribs.",
+    "stats": [
+      "16 models",
+      "20,728 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Six dinosaurs, volcano and fossil dig",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Hatchling Hollow"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Granite Rex",
+      "Sun Frill",
+      "Cloud Grazer",
+      "Ember Plates",
+      "Stream Runner",
+      "Crested Glider",
+      "Ash Peak",
+      "Fossil Arcade",
+      "Clutch Nest",
+      "Dawn Cycad",
+      "Horsetail Reeds",
+      "Track Slab",
+      "Lava Spring",
+      "Amber Vein",
+      "Basalt Towers",
+      "Ammonite Dig"
+    ]
+  },
+  {
+    "title": "Deep Sea",
+    "slug": "deep-sea",
+    "category": "Adventure worlds",
+    "description": "Dive past a research dome and yellow submarine into a reef of giant sponges, lanternfish, rays and jellyfish.",
+    "stats": [
+      "16 models",
+      "18,572 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Research dome, yellow submarine and reef life",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Quiet Current"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Canary Sub",
+      "Bathyal Lab",
+      "Reef Conduit",
+      "Lantern Hunter",
+      "Manta Glide",
+      "Reef Turtle",
+      "Aurora Jelly",
+      "Plum Octopus",
+      "Reef Crab",
+      "Fan Coral",
+      "Tube Sponges",
+      "Ribbon Kelp",
+      "Pearl Shell",
+      "Bubble Vents",
+      "Sunken Keel",
+      "Depth Marker"
+    ]
+  },
+  {
+    "title": "Sky Islands",
+    "slug": "sky-islands",
+    "category": "Adventure worlds",
+    "description": "Link floating gardens with rope bridges and wind gates. Add an airship, a cliff observatory and a giant glider.",
+    "stats": [
+      "16 models",
+      "11,872 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Floating gardens, rope bridges and airship",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Updraft"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Meadow Isle",
+      "Cloudfall Cliffs",
+      "Sky Walk",
+      "Windward Airship",
+      "Festival Balloon",
+      "Cloud Observatory",
+      "Sun Glider",
+      "Weather Vane",
+      "Flight Ring",
+      "Cumulus Bank",
+      "Wind Chimes",
+      "Gust Pad",
+      "Cotton Garden",
+      "Cloud Tern",
+      "North Star Post",
+      "Cliff Steps"
+    ]
+  },
+  {
+    "title": "Clockwork Factory",
+    "slug": "clockwork-factory",
+    "category": "Transport and industry",
+    "description": "Brass gears, steam pipes and mechanical obstacles with pivots for a swinging pendulum, a rotating gate and a drawbridge.",
+    "stats": [
+      "16 models",
+      "16,100 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Pendulum, drawbridge and brass gears",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Hourglass Alley"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Clock Tower",
+      "Pendulum Gate",
+      "Drawbridge",
+      "Rotary Sweep",
+      "Roller Deck",
+      "Steam Boiler",
+      "Steam Main",
+      "Copper Elbow",
+      "Valve Panel",
+      "Brass Cog",
+      "Steam Winch",
+      "Signal Beacon",
+      "Throw Switch",
+      "Spring Pad",
+      "Gear Train",
+      "Stamping Press"
+    ]
+  },
+  {
+    "title": "Mushroom Hollow",
+    "slug": "mushroom-hollow",
+    "category": "Adventure worlds",
+    "description": "A miniature woodland village with a snail courier, spotted cottages, lantern flowers and a bridge made from leaves.",
+    "stats": [
+      "16 models",
+      "22,762 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Spotted cottages, leaf bridge and snail courier",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Woodland Post"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Toadstool House",
+      "Acorn Inn",
+      "Vine Bower",
+      "Leaf Crossing",
+      "Parcel Snail",
+      "Mushroom Guide",
+      "Dew Moth",
+      "Glowcap Patch",
+      "Wish Seed",
+      "Bellflower Lamp",
+      "Forest Mailbox",
+      "Button Trail",
+      "Stump Table",
+      "Dew Spring",
+      "Seed Swing",
+      "Firefly Jar"
+    ]
+  },
+  {
+    "title": "Toybox Railway",
+    "slug": "toybox-railway",
+    "category": "Leisure and outdoors",
+    "description": "Snap a wooden railway into a loop through a block tunnel. Add a clock station, a toy robot and oversized playroom pieces.",
+    "stats": [
+      "16 models",
+      "8,120 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Wooden tracks, toy robot and clock station",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Ticket to Ride"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Timber Engine",
+      "Sunshine Coach",
+      "Block Freight",
+      "Straight Track",
+      "Quarter Turn",
+      "Block Tunnel",
+      "Tick Tock Station",
+      "Level Crossing",
+      "Train Signal",
+      "Tin Robot",
+      "Top",
+      "Dice Block",
+      "Stacking Fir",
+      "Domino Row",
+      "Rainbow Stack",
+      "Rocking Pony"
+    ]
+  },
+  {
+    "title": "Music Festival Stage Kit",
+    "slug": "music-festival",
+    "category": "Leisure and outdoors",
+    "description": "Build an outdoor show with a modular stage, a drum kit, guitars, a DJ setup, lighting and crowd barriers.",
+    "stats": [
+      "16 models",
+      "14,768 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Modular stage, instruments and lighting rig",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Bass Drop"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Stage Quad",
+      "Festival Truss",
+      "Sub Stack",
+      "Spectrum Wall",
+      "Red Drum Kit",
+      "Electric Six",
+      "Stage Keys",
+      "Vocal Mic",
+      "Mix Deck",
+      "Wash Light",
+      "Tour Case",
+      "Front Row Rail",
+      "Stage Stairs",
+      "Tambourine Pair",
+      "Bongos",
+      "Encore Banner"
+    ]
+  },
+  {
+    "title": "Candy Carnival",
+    "slug": "candy-carnival",
+    "category": "Leisure and outdoors",
+    "description": "Build a midway with a peppermint Ferris wheel, spinning teacups, a prize booth and a candy train.",
+    "stats": [
+      "16 models",
+      "18,648 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Peppermint Ferris wheel, teacups and candy train",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Candy Drop"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Peppermint Wheel",
+      "Tea Twister",
+      "Prize Counter",
+      "Bonbon Engine",
+      "Jelly Wagon",
+      "Gumball Dispenser",
+      "Popcorn Tub",
+      "Toffee Apple",
+      "Triple Scoop",
+      "Ring Targets",
+      "Jelly Balloons",
+      "Sprinkle Bunting",
+      "Ticket Box",
+      "Mint Spinner",
+      "Rainbow Meter",
+      "Starlight Finish"
+    ]
+  },
+  {
+    "title": "Summit Lift",
+    "slug": "summit-lift",
+    "category": "Leisure and outdoors",
+    "description": "A ski resort with cable cars, a snow groomer, a cocoa hut and a snowy trail course.",
+    "stats": [
+      "16 models",
+      "5,884 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Cable cars, snow groomer and cocoa hut",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Snow Day"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Lift Tower",
+      "Cherry Gondola",
+      "Piste Groomer",
+      "Trail Skimmer",
+      "Cocoa Hut",
+      "Piste Guide",
+      "Slalom Panel",
+      "Snow Tube",
+      "Summit Windsock",
+      "Race Clock Arch",
+      "Snow Mesh Fence",
+      "Ice Jump",
+      "Figure Skates",
+      "Chair Lift",
+      "Aid Locker",
+      "Podium Bell"
+    ]
+  },
+  {
+    "title": "Lunar Port",
+    "slug": "lunar-port",
+    "category": "Transport and industry",
+    "description": "A moon landing site with a survey capsule, a six-wheel hauler, a gantry crane and robotic ground crew.",
+    "stats": [
+      "16 models",
+      "10,252 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Moon capsule, crane and six-wheel hauler",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Transfer Window"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Dawn Rocket",
+      "Survey Lander",
+      "Orbital Glider",
+      "Vacuum Crane",
+      "Helium Hauler",
+      "Dock Freight",
+      "Landing Disc",
+      "Port Surveyor",
+      "Dock Helper",
+      "Cargo Drone",
+      "Meteor Scar",
+      "Isotope Cache",
+      "Scanner Portal",
+      "Ion Drive",
+      "Traffic Transponder",
+      "Gravity Well"
+    ]
+  },
+  {
+    "title": "Red Rock Ranch",
+    "slug": "red-rock-ranch",
+    "category": "Adventure worlds",
+    "description": "A frontier homestead with a mustang, longhorn, covered wagon, split-log corral and a working gate pivot.",
+    "stats": [
+      "16 models",
+      "16,488 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Frontier cabin, corral and covered wagon",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Cattle Drive"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Copper Mustang",
+      "Longhorn",
+      "Mesa Goat",
+      "Prairie Wagon",
+      "Triple Stable",
+      "Ranch Entrance",
+      "Corral Gate",
+      "Split Rail",
+      "Stock Trough",
+      "Hand Pump",
+      "Round Bale",
+      "Hitch Post",
+      "Notice Board",
+      "Ranch Hat",
+      "Coiled Rope",
+      "Prickly Pear"
+    ]
+  },
+  {
+    "title": "Midnight Circuit",
+    "slug": "midnight-circuit",
+    "category": "Transport and industry",
+    "description": "Light up a night race with a drift coupe, electric bike, starting grid, pit crew gear and a camera drone.",
+    "stats": [
+      "16 models",
+      "9,200 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Drift car, electric bike and starting grid",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Apex Sector"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Midnight Coupe",
+      "Flux Bike",
+      "Volt Kart",
+      "Grid Lights",
+      "Boost Arrows",
+      "Chevron Wall",
+      "Spare Slicks",
+      "Rapid Charger",
+      "Lap Display",
+      "Race Cam",
+      "Pit Awning",
+      "Grandstand",
+      "Winners Steps",
+      "Circuit Cup",
+      "Rider Helmet",
+      "Glow Cone"
+    ]
+  },
+  {
+    "title": "Forest Wildlife",
+    "slug": "forest-wildlife",
+    "category": "Leisure and outdoors",
+    "description": "Sixteen woodland animals, from a stag and black bear to a tree frog and a woodpecker on a branch.",
+    "stats": [
+      "16 models",
+      "22,064 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Woodland mammals, birds and amphibians",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Badger Run"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Moss Stag",
+      "Black Bear",
+      "Red Fox",
+      "Grey Wolf",
+      "Wild Boar",
+      "Woodland Hare",
+      "Acorn Squirrel",
+      "Bandit Raccoon",
+      "Pond Beaver",
+      "Striped Skunk",
+      "Bramble Hedgehog",
+      "Tawny Owl",
+      "Crown Woodpecker",
+      "Dusk Bat",
+      "Tree Frog",
+      "Mallard"
+    ]
+  },
+  {
+    "title": "Lantern Garden",
+    "slug": "lantern-garden",
+    "category": "Leisure and outdoors",
+    "description": "A garden building kit on a 2 m grid, with a tiled pavilion, moon window, folding screen and a red footbridge.",
+    "stats": [
+      "16 models",
+      "15,564 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Tiled pavilion, footbridge and garden walls",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Floating Lanterns"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Jade Pavilion",
+      "Vermilion Gate",
+      "Crescent Bridge",
+      "Bamboo Panel",
+      "Cedar Lattice",
+      "Moon Window",
+      "Folding Screen",
+      "Slate Paving",
+      "Lotus Pond",
+      "Stone Lantern",
+      "Paper Lantern",
+      "Bamboo Stand",
+      "Cherry Canopy",
+      "Balanced Stones",
+      "Bamboo Basin",
+      "Iris Bed"
+    ]
+  },
+  {
+    "title": "Lake Outfitters",
+    "slug": "lake-outfitters",
+    "category": "Leisure and outdoors",
+    "description": "A lakeside boathouse, rental boats, paddle gear and a campground lookout for shores and river courses.",
+    "stats": [
+      "16 models",
+      "6,276 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Boathouse, paddle gear and rental boats",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Paddle Dash"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Paddle House",
+      "Lake Canoe",
+      "River Kayak",
+      "Stand Up Board",
+      "Maple Paddle",
+      "Life Vest",
+      "Boat Rack",
+      "Float Dock",
+      "Swim Ladder",
+      "Shore Ramp",
+      "Lookout Chair",
+      "Rescue Ring",
+      "Portable Radio",
+      "Swim Zone",
+      "Cattail Patch",
+      "Dry Case"
+    ]
+  },
+  {
+    "title": "Construction Crew",
+    "slug": "construction-crew",
+    "category": "Transport and industry",
+    "description": "A dig site with a tracked excavator, dump truck, road roller, lattice crane and street repair supplies.",
+    "stats": [
+      "16 models",
+      "13,468 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Excavator, dump truck and tower crane",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Work Zone"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Tracked Digger",
+      "Tipper Truck",
+      "Road Roller",
+      "Site Crane",
+      "Drum Mixer",
+      "Scaffold Bay",
+      "Closing Barrier",
+      "Pipe Bundle",
+      "Brick Pallet",
+      "Cable Reel",
+      "Tripod Lights",
+      "Wheelbarrow",
+      "Hard Hat",
+      "Gravel Heap",
+      "Drain Cover",
+      "Site Cubicle"
+    ]
+  },
+  {
+    "title": "Harvest Farm",
+    "slug": "harvest-farm",
+    "category": "Leisure and outdoors",
+    "description": "Fill the village outskirts with a timber barn, orchard trees, crops, farm animals and a waterwheel.",
+    "stats": [
+      "16 models",
+      "22,016 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Barn, orchard, livestock and waterwheel",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Orchard Run"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Hayloft Barn",
+      "Grain Tower",
+      "Waterwheel",
+      "Hen House",
+      "Woolly Ewe",
+      "Truffle Pig",
+      "Yard Hen",
+      "Orchard Apple",
+      "Wheat Field",
+      "Carrot Patch",
+      "Field Keeper",
+      "Apiary Box",
+      "Grape Trellis",
+      "Butter Churn",
+      "Milk Can",
+      "Apple Basket"
+    ]
+  },
+  {
+    "title": "Alchemist’s Library",
+    "slug": "alchemist-library",
+    "category": "Adventure worlds",
+    "description": "Hide a doorway behind a swinging bookcase, then furnish the chamber with an orrery, brewing tools and a glowing portal.",
+    "stats": [
+      "16 models",
+      "17,608 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Secret bookcase, brewing tools and portal",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · A Drop of Luck"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Secret Bookcase",
+      "Clockwork Orrery",
+      "Violet Portal",
+      "Potion Bench",
+      "Bubbling Cauldron",
+      "Runic Lectern",
+      "Scrying Orb",
+      "Scroll Pot",
+      "Sand Clock",
+      "Quill And Ink",
+      "Grimoire Stack",
+      "Candelabra",
+      "Spell Garden",
+      "Summoning Rug",
+      "Sun Shrine",
+      "Elixir Trio"
+    ]
+  },
+  {
+    "title": "Game Room",
+    "slug": "game-room",
+    "category": "Leisure and outdoors",
+    "description": "A basement rec room with billiards, foosball, pinball, tabletop games, VR gear and a 3 m practice green.",
+    "stats": [
+      "16 models",
+      "12,028 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Pool table, pinball and VR gear",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · High Score"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Billiard Table",
+      "Ping Pong",
+      "Table Football",
+      "Air Hockey",
+      "Star Pinball",
+      "Putting Runner",
+      "Rec Hoop",
+      "Basketball",
+      "Checkers",
+      "VR Visor",
+      "Gamepad",
+      "Pocket Console",
+      "Bean Bag",
+      "Score Rack",
+      "Stick Controller",
+      "Storage Bench"
+    ]
+  },
+  {
+    "title": "Evergreen Wilderness",
+    "slug": "evergreen-wilderness",
+    "category": "Leisure and outdoors",
+    "description": "Five living trees, a weathered snag, forest floor plants and rocky terrain.",
+    "stats": [
+      "16 models",
+      "17,066 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Trees, ground cover and rocky terrain",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Foxglove Trail"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Ridge Pine",
+      "Mature Oak",
+      "Silver Birch",
+      "Weeping Willow",
+      "Young Spruce",
+      "Twisted Snag",
+      "Nurse Log",
+      "Hollow Stump",
+      "Lady Fern",
+      "Wild Rose",
+      "Meadow Grass",
+      "Wildflowers",
+      "Moss Boulders",
+      "River Stones",
+      "Granite Outcrop",
+      "Forest Bluff"
+    ]
+  },
+  {
+    "title": "Timber & Stone",
+    "slug": "modular-building",
+    "category": "City and town",
+    "description": "Build a cabin on a 2 m grid with timber panels, hinged doors, porch sections and a footbridge.",
+    "stats": [
+      "16 models",
+      "9,868 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Timber walls, cabin roof and porch sections",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Oak and Mortise"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Timber Wall",
+      "Window Wall",
+      "Doorway",
+      "Corner Post",
+      "Stone Foundation",
+      "Wooden Floor",
+      "Roof Slope",
+      "Roof Ridge",
+      "Gable End",
+      "Porch Platform",
+      "Porch Stairs",
+      "Porch Railing",
+      "Straight Fence",
+      "Fence Corner",
+      "Garden Gate",
+      "Timber Footbridge"
+    ]
+  },
+  {
+    "title": "Candyland 2.0",
+    "slug": "candyland-v2",
+    "category": "Adventure worlds",
+    "description": "Iced cottages, spun sugar trees and wafer obstacles with a new Frosting Fold scene.",
+    "stats": [
+      "16 models",
+      "37,532 triangles",
+      "5 views"
+    ],
+    "note": "",
+    "summary": "Iced cottages, spun sugar trees and wafer gates",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Model comparison",
+      "Original course layout",
+      "Mini golf · Jelly Jump"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Gingerbread Lodge",
+      "Donut Bakery",
+      "Layered Wafer Tunnel",
+      "Royal Icing Gate",
+      "Chip Cookie Bridge",
+      "Peppermint Trio",
+      "Fudge Falls",
+      "Sugar Mill",
+      "Spun Sugar Tree",
+      "Lollipop Grove",
+      "Gumdrop Hedge",
+      "Twin Candy Canes",
+      "Gummy Greeter",
+      "Cupcake Cottage",
+      "Macaron Stack",
+      "Chocolate Bluffs"
+    ]
+  },
+  {
+    "title": "Adventure Camp",
+    "slug": "adventure-camp",
+    "category": "Leisure and outdoors",
+    "description": "Canvas shelters, fireside gear, camp cooking supplies and a trail map for your next campsite.",
+    "stats": [
+      "16 models",
+      "7,080 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Tents, campfire and cooking equipment",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Fireside"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Summit Tent",
+      "Rain Fly",
+      "Sleeping Cot",
+      "Trail Pack",
+      "Bedroll",
+      "Storm Lantern",
+      "Ember Ring",
+      "Kettle Tripod",
+      "Enamel Mug",
+      "Vacuum Flask",
+      "Folding Chair",
+      "Camp Table",
+      "Field Cooler",
+      "Trail Map",
+      "Binoculars",
+      "Trail Stove"
+    ]
+  },
+  {
+    "title": "Small Town Streets",
+    "slug": "small-town-streets",
+    "category": "City and town",
+    "description": "Two storefronts, café seating, transit stops and street furniture for a walkable town centre.",
+    "stats": [
+      "16 models",
+      "8,880 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Shopfronts, café tables and bus stops",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Main Street"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Corner Cafe",
+      "Bookshop",
+      "Bus Shelter",
+      "Park Bench",
+      "Market Lamp",
+      "Hydrant",
+      "Postal Box",
+      "Signal Pole",
+      "Two Lane Road",
+      "Zebra Crossing",
+      "Sidewalk",
+      "Cafe Table",
+      "Cafe Chair",
+      "Boulevard Planter",
+      "News Box",
+      "Cycle Rack"
+    ]
+  },
+  {
+    "title": "Market at Millbrook",
+    "slug": "medieval-village",
+    "category": "Adventure worlds",
+    "description": "Timber cottages, a working windmill pivot, market stalls and stone defences for a village square.",
+    "stats": [
+      "16 models",
+      "13,520 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Market square, windmill and timber cottages",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Millbrook Fair"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Millers Cottage",
+      "Riverside Inn",
+      "Grain Mill",
+      "Orchard Stall",
+      "Village Well",
+      "Handcart",
+      "Oak Cask",
+      "Supply Crate",
+      "Castle Wall",
+      "Watchtower",
+      "Town Gate",
+      "Pennant",
+      "Bread Counter",
+      "Oil Lamp Post",
+      "Hay Bales",
+      "Clay Amphora"
+    ]
+  },
+  {
+    "title": "Space Station 2.0",
+    "slug": "space-station-v2",
+    "category": "Adventure worlds",
+    "description": "Connectable corridors, a reactor, orbital hardware and luminous greenhouse specimens. Includes Airlock Alley.",
+    "stats": [
+      "16 models",
+      "15,708 triangles",
+      "5 views"
+    ],
+    "note": "",
+    "summary": "Orbital corridors, reactor and greenhouse",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Model comparison",
+      "Original course layout",
+      "Mini golf · Orbit Transfer"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Transit Airlock",
+      "Habitat Pod",
+      "Star Dome",
+      "Freight Canopy",
+      "Flux Core",
+      "Tracking Array",
+      "Dock Deck",
+      "Cargo Vault",
+      "Coolant Tanks",
+      "Listening Dish",
+      "Survey Rover",
+      "Spore Planter",
+      "Plasma Geode",
+      "Hydro Rack",
+      "Runway Beacon",
+      "Transit Ring"
+    ]
+  },
+  {
+    "title": "Frosty 2.0",
+    "slug": "frosty-v2",
+    "category": "Leisure and outdoors",
+    "description": "Snow-laden conifers, lanterns, an alpine chalet and a glacial arch for Igloo Passage.",
+    "stats": [
+      "16 models",
+      "20,788 triangles",
+      "5 views"
+    ],
+    "note": "",
+    "summary": "Alpine chalet, snowy trees and glacial arch",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Model comparison",
+      "Original course layout",
+      "Mini golf · Snowball Express"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Hearth Chalet",
+      "Blue Ice Igloo",
+      "Glacier Gate",
+      "Pine Stand",
+      "Scarf Snowman",
+      "Ice Floes",
+      "Frost Fir",
+      "Ice Bloom",
+      "Snow Drift",
+      "Skating Pond",
+      "Racing Sled",
+      "Ski Rack",
+      "Snow Light",
+      "Alpine Skyline",
+      "Snow Bridge",
+      "Warming Bowl"
+    ]
+  },
+  {
+    "title": "Desert 2.0",
+    "slug": "desert-v2",
+    "category": "Adventure worlds",
+    "description": "A sandstone canyon, a mining camp and a timber water tower sized around Water Tower Switchback.",
+    "stats": [
+      "16 models",
+      "12,700 triangles",
+      "5 views"
+    ],
+    "note": "",
+    "summary": "Sandstone canyon, mining camp and water tower",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Model comparison",
+      "Original course layout",
+      "Mini golf · Dry Gulch"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Sunset Saloon",
+      "Sage Adobe",
+      "Coyote Water Tower",
+      "Wind Arch",
+      "Layered Canyon",
+      "Saguaro Garden",
+      "Timber Mine",
+      "Ore Trolley",
+      "Rail Track",
+      "Blooming Saguaro",
+      "Desert Yucca",
+      "Sage Brush",
+      "Tumbleweed",
+      "Ranch Fence",
+      "Painted Mesa",
+      "Wind Pump"
+    ]
+  },
+  {
+    "title": "Neon City 2.0",
+    "slug": "neon-city-v2",
+    "category": "City and town",
+    "description": "A night arcade with glowing cabinets, cyber gardens, data towers and a rebuilt entrance to Arcade Alley.",
+    "stats": [
+      "16 models",
+      "21,488 triangles",
+      "5 views"
+    ],
+    "note": "",
+    "summary": "Arcade cabinets, skyscrapers and neon gardens",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Model comparison",
+      "Original course layout",
+      "Mini golf · Skyline Sprint"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Heart Cabinet",
+      "Pulse Tower",
+      "Pixel Gate",
+      "Arcade Bar",
+      "Pulse Bumper",
+      "Laser Rail",
+      "Chiller Unit",
+      "Prism Garden",
+      "After Dark Skyline",
+      "Drink Machine",
+      "Holo Planet",
+      "Bass Stack",
+      "Signal Relay",
+      "Sky Cab",
+      "Luminous Palm",
+      "Marquee Arrow"
+    ]
+  },
+  {
+    "title": "Ruins of the Sun Court",
+    "slug": "fantasy-ruins",
+    "category": "Adventure worlds",
+    "description": "An ivy-covered observatory with an owl guardian, a stone gateway and celestial puzzle pieces.",
+    "stats": [
+      "16 models",
+      "19,808 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Observatory, owl guardian and celestial puzzles",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · First Light"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Solstice Arch",
+      "Astral Sanctuary",
+      "Laurel Column",
+      "Shattered Pillar",
+      "Crumbling Rampart",
+      "Sun Mosaic",
+      "Terrace Steps",
+      "Wishing Pool",
+      "Owl Of Dawn",
+      "Cipher Needle",
+      "Courtyard Urn",
+      "Relic Chest",
+      "Moon Shards",
+      "Helio Dial",
+      "Star Switch",
+      "Firefly Lantern"
+    ]
+  },
+  {
+    "title": "Home Essentials",
+    "slug": "home-essentials",
+    "category": "City and town",
+    "description": "Furnish a home with upholstered seating, a desk, bedroom furniture and matching kitchen appliances.",
+    "stats": [
+      "16 models",
+      "13,558 triangles",
+      "3 views"
+    ],
+    "note": "",
+    "summary": "Living room, bedroom and kitchen furniture",
+    "views": [
+      "Models to scale",
+      "All 16 models",
+      "Mini golf · Sofa Sunday"
+    ],
+    "inventory": false,
+    "workshopModels": [
+      "Sunday Sofa",
+      "Lounge Chair",
+      "Coffee Table",
+      "Arc Light",
+      "Library Shelf",
+      "Media Cabinet",
+      "Double Bed",
+      "Bedside Lamp Table",
+      "Dressing Mirror",
+      "Studio Desk",
+      "Dining Chair",
+      "Dining Table",
+      "Icebox",
+      "Ceramic Range",
+      "Sink Unit",
+      "Front Loader"
+    ]
   }
 ]
