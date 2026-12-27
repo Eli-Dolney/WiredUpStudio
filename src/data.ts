@@ -9,6 +9,7 @@ export const navItems = [
   { href: "#games", label: "Games" },
   { href: "#mods", label: "Mods" },
   { href: "#lab", label: "Lab" },
+  { href: "/asset-packs", label: "Asset Packs" },
   { href: "/3d-models", label: "3D Models" },
   { href: "#connect", label: "Connect" },
 ];

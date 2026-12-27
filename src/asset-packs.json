@@ -1,0 +1,1008 @@
+[
+  {
+    "title": "Shopping Plaza",
+    "slug": "plaza",
+    "category": "City and town",
+    "description": "A sunny shopping plaza around a fountain, with a pizza place, coffee shop, mini mart, arcade, cinema and boutique you can walk into, plus parked vehicles and a skyline behind it.",
+    "stats": [
+      "224 pieces",
+      "16 characters",
+      "24 animations",
+      "6 walk-in shops"
+    ],
+    "note": "",
+    "summary": "Fountain square and six walk-in shops",
+    "views": [
+      "Plaza around the fountain",
+      "Plaza at night",
+      "Coffee shop",
+      "Arcade",
+      "Shop cutaway",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Downtown Streets",
+    "slug": "city",
+    "category": "City and town",
+    "description": "City blocks with roads and junctions, traffic lights, offices, an art deco tower, a flatiron building, city hall, a bank, police, fire station, hospital, theatre, museum and rooftops.",
+    "stats": [
+      "237 pieces",
+      "22 characters",
+      "22 animations",
+      "28 vehicles"
+    ],
+    "note": "Buildings are closed from the outside (no interiors) and car wheels do not turn.",
+    "summary": "City blocks, civic buildings and traffic",
+    "views": [
+      "Downtown street canyon",
+      "Street level",
+      "Rooftops",
+      "Town square",
+      "City at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Downtown Interiors",
+    "slug": "downtown",
+    "category": "City and town",
+    "description": "Five big downtown buildings include a bank with a vault, a two-storey museum, a three-storey hotel with a roof pool, a supermarket and a gym.",
+    "stats": [
+      "583 pieces",
+      "35 characters",
+      "41 animations",
+      "9 machines with moving parts"
+    ],
+    "note": "",
+    "summary": "A bank vault, museum and rooftop pool",
+    "views": [
+      "Hotel exterior",
+      "Downtown buildings",
+      "Bank vault",
+      "Museum atrium",
+      "Hotel lobby",
+      "Gym floor"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Main Street Shops",
+    "slug": "main-street",
+    "category": "City and town",
+    "description": "Walk into all 14 shops on Main Street, from the bakery and florist to the arcade, bike shop and pharmacy.",
+    "stats": [
+      "719 pieces",
+      "32 characters",
+      "46 animations",
+      "14 walk-in shops",
+      "17 moving elements"
+    ],
+    "note": "",
+    "summary": "Fourteen shops with open interiors",
+    "views": [
+      "Storefronts along Main Street",
+      "Street at night",
+      "Toy shop",
+      "Bookshop",
+      "Arcade",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Shopping Mall",
+    "slug": "mall",
+    "category": "City and town",
+    "description": "A three-floor mall under a glass roof, with shops, a food court and a parking deck.",
+    "stats": [
+      "610 pieces",
+      "33 characters",
+      "49 animations",
+      "17 furnished rooms",
+      "9 moving elements"
+    ],
+    "note": "",
+    "summary": "Three retail floors under a glass roof",
+    "views": [
+      "Shopping mall entrance",
+      "Central atrium",
+      "Food court",
+      "Shop interior",
+      "Parking deck",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Civic Center",
+    "slug": "civic",
+    "category": "City and town",
+    "description": "A town square with a courthouse, town hall, post office, library and TV and radio station.",
+    "stats": [
+      "640 pieces",
+      "38 characters",
+      "44 animations",
+      "13 moving elements"
+    ],
+    "note": "",
+    "summary": "Civic buildings and broadcast studios",
+    "views": [
+      "Civic square",
+      "Courtroom",
+      "Library hall",
+      "News studio",
+      "Square at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "College Campus",
+    "slug": "campus",
+    "category": "City and town",
+    "description": "A college around a green quad with a lecture hall, science building, dorm, student union, arts theater and clock tower.",
+    "stats": [
+      "736 pieces",
+      "40 characters",
+      "60 animations",
+      "20 moving elements"
+    ],
+    "note": "",
+    "summary": "A green quad, dorms and lecture halls",
+    "views": [
+      "Campus from above",
+      "Central quad",
+      "Science atrium",
+      "Arts theater",
+      "Lecture hall",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "School",
+    "slug": "school",
+    "category": "City and town",
+    "description": "A two-storey school to walk through, with classrooms, library, lab, art, music and computer rooms, cafeteria, a gym with a stage and a school bus you can step into.",
+    "stats": [
+      "400 pieces",
+      "25 characters",
+      "34 animations",
+      "20 furnished room sets"
+    ],
+    "note": "",
+    "summary": "Classrooms, a gym and a school bus",
+    "views": [
+      "School grounds",
+      "Classroom",
+      "Cafeteria",
+      "Library",
+      "School cutaway",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Rescue Services",
+    "slug": "rescue",
+    "category": "City and town",
+    "description": "A walk-in hospital, fire station and police station with ambulances, fire engines, police cars, boats and a helicopter. There are no guns or blood.",
+    "stats": [
+      "496 pieces",
+      "25 characters",
+      "39 animations",
+      "13 vehicles",
+      "2 rescue dogs"
+    ],
+    "note": "",
+    "summary": "Emergency crews, stations and vehicles",
+    "views": [
+      "Emergency services complex",
+      "Hospital",
+      "Fire station",
+      "Helipad",
+      "Rescue vehicles",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Cozy Homes",
+    "slug": "cozy-homes",
+    "category": "City and town",
+    "description": "Walk through a bungalow, a family house, a modern house and a three-storey apartment block with five flats.",
+    "stats": [
+      "573 pieces",
+      "8 characters",
+      "22 animations",
+      "53 furnished room sets"
+    ],
+    "note": "",
+    "summary": "Furnished houses and apartments",
+    "views": [
+      "Family house",
+      "Apartment block",
+      "Living room",
+      "Kitchen",
+      "Modern house",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Suburban Neighborhood",
+    "slug": "neighborhood",
+    "category": "City and town",
+    "description": "A suburban street with houses, yards, a pool, a cul-de-sac, a school bus and an ice cream truck.",
+    "stats": [
+      "380 pieces",
+      "16 characters",
+      "26 animations",
+      "6 house designs in 3 colors"
+    ],
+    "note": "The finished houses are solid. Houses you can enter are built from the wall pieces.",
+    "summary": "Six house designs with yards and pools",
+    "views": [
+      "Suburb from above",
+      "Residential street",
+      "Backyard pool",
+      "Cul-de-sac",
+      "Street at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "City Park",
+    "slug": "park",
+    "category": "City and town",
+    "description": "A city park with a playground, basketball, tennis and soccer courts, a pond, paths and trees.",
+    "stats": [
+      "246 pieces",
+      "21 characters",
+      "27 animations"
+    ],
+    "note": "",
+    "summary": "A playground, pond and sports courts",
+    "views": [
+      "Park from above",
+      "Playground",
+      "Basketball court",
+      "Pond",
+      "Tennis court",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Rooftops and Alleys",
+    "slug": "rooftop",
+    "category": "City and town",
+    "description": "Explore roof gardens, a cafe, a pool, an outdoor cinema, a helipad, zip lines, parkour, neon and the alleys below.",
+    "stats": [
+      "567 pieces",
+      "28 characters",
+      "46 animations",
+      "20 machines",
+      "14 city animals",
+      "17 ready sets"
+    ],
+    "note": "",
+    "summary": "Roof gardens, zip lines and neon alleys",
+    "views": [
+      "City rooftops",
+      "Roof garden",
+      "Outdoor cinema",
+      "Alley",
+      "Rooftops at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Night Market",
+    "slug": "night-market",
+    "category": "City and town",
+    "description": "Lantern Lane is a street market after dark with food stalls, lanterns, neon signs, food trucks, small shops and a stage.",
+    "stats": [
+      "567 pieces",
+      "28 characters",
+      "40 animations",
+      "9 walk-in shops",
+      "16 food stalls",
+      "14 vehicles and carts"
+    ],
+    "note": "",
+    "summary": "Lanterns, food stalls and live stages",
+    "views": [
+      "Entrance to Lantern Lane",
+      "Market lane",
+      "Food stalls",
+      "Noodle bar",
+      "Stage",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "City Vehicles",
+    "slug": "drive",
+    "category": "Transport and industry",
+    "description": "Cars, vans, trucks, motorbikes, scooters and bicycles with loose wheels, steering, opening doors and furnished interiors, plus parking, chargers and 63 simple versions for background traffic.",
+    "stats": [
+      "736 pieces",
+      "25 characters",
+      "36 animations",
+      "28 vehicle models in 84 finished versions"
+    ],
+    "note": "Comes with a simple driving script that has not been run in Unity yet.",
+    "summary": "Cars, trucks, bikes and charging stations",
+    "views": [
+      "Fleet lined up on the road",
+      "Cars",
+      "Bikes",
+      "Vehicle interior",
+      "Road at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Subway and Buses",
+    "slug": "metro",
+    "category": "Transport and industry",
+    "description": "A walk-through subway station, an elevated station, a bus station, trains, buses, taxis and bike share.",
+    "stats": [
+      "484 pieces",
+      "31 characters",
+      "51 animations",
+      "43 vehicles and machines"
+    ],
+    "note": "",
+    "summary": "Transit stations, trains and bike share",
+    "views": [
+      "City transit network",
+      "Station platform",
+      "Ticket hall",
+      "Elevated station",
+      "Train interior",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Airport and Trains",
+    "slug": "travel",
+    "category": "Transport and industry",
+    "description": "An airport and a grand railway station, with planes, modern trains and a steam train.",
+    "stats": [
+      "383 pieces",
+      "21 characters",
+      "27 animations",
+      "21 finished trains and aircraft"
+    ],
+    "note": "",
+    "summary": "Aircraft, rail yards and a steam train",
+    "views": [
+      "Airport and railway station",
+      "Airport",
+      "Concourse",
+      "Station",
+      "Rail yard",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Highway Stop",
+    "slug": "highway",
+    "category": "Transport and industry",
+    "description": "A roadside stop from the 1950s with a gas station with garage, diner, two-storey motel with a pool, billboards and the highway itself.",
+    "stats": [
+      "453 pieces",
+      "25 characters",
+      "43 animations",
+      "16 vehicles and moving elements"
+    ],
+    "note": "",
+    "summary": "A roadside diner, motel and garage",
+    "views": [
+      "Roadside stop from above",
+      "Diner",
+      "Gas station",
+      "Motel",
+      "Highway at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Roads, Bridges and Construction",
+    "slug": "roadworks",
+    "category": "Transport and industry",
+    "description": "Roundabout, flyover, tunnel and big bridges, plus building sites with cranes, diggers and half-built houses.",
+    "stats": [
+      "522 pieces",
+      "30 characters",
+      "41 animations",
+      "37 vehicles and machines",
+      "7 ready buildings and sites"
+    ],
+    "note": "",
+    "summary": "Overpasses, tunnels and building sites",
+    "views": [
+      "Road network",
+      "Bridge",
+      "Construction site",
+      "Houses in progress",
+      "Construction vehicles",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Harbor",
+    "slug": "harbor",
+    "category": "Transport and industry",
+    "description": "A working port with a container quay, cranes, cargo ships, car ferry, marina, fishing quay and large bridges, with seals and pelicans.",
+    "stats": [
+      "491 pieces",
+      "21 characters",
+      "42 animations",
+      "24 machines, ships and bridges",
+      "13 ready sets"
+    ],
+    "note": "",
+    "summary": "A container port, ferry and marina",
+    "views": [
+      "Port and quays",
+      "Marina",
+      "Car ferry",
+      "Bridge",
+      "Harbor at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Factories and Industry",
+    "slug": "industry",
+    "category": "Transport and industry",
+    "description": "An industrial park with a lemonade bottling plant, scooter factory, warehouse, repair garage, car wash, recycling hall and power plant.",
+    "stats": [
+      "674 pieces",
+      "30 characters",
+      "43 animations",
+      "33 vehicles and machines"
+    ],
+    "note": "",
+    "summary": "Bottling lines, workshops and recycling",
+    "views": [
+      "Industrial park",
+      "Bottling line",
+      "Repair garage",
+      "Turbine",
+      "Industrial vehicles",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Clean Energy",
+    "slug": "energy",
+    "category": "Transport and industry",
+    "description": "Wind farm, solar farm with a mirror tower, a 28 m dam, a substation and a water works.",
+    "stats": [
+      "602 pieces",
+      "30 characters",
+      "46 animations",
+      "38 vehicles and machines",
+      "5 walk-in halls"
+    ],
+    "note": "",
+    "summary": "Wind turbines, solar towers and a dam",
+    "views": [
+      "Power complex",
+      "Dam",
+      "Solar tower",
+      "Generators",
+      "Power complex at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Beach",
+    "slug": "beach",
+    "category": "Leisure and outdoors",
+    "description": "A seaside with sand, sea, a pier, lifeguard towers, surf shack, tiki bar, lighthouse, hotels, volleyball and dolphins.",
+    "stats": [
+      "254 pieces",
+      "18 characters",
+      "22 animations"
+    ],
+    "note": "The water does not move.",
+    "summary": "A sunny pier, surf shack and tiki bar",
+    "views": [
+      "Seaside pier",
+      "Tiki bar",
+      "Sunset",
+      "Surf shack",
+      "Characters"
+    ],
+    "inventory": false
+  },
+  {
+    "title": "Boardwalk Amusement Park",
+    "slug": "boardwalk",
+    "category": "Leisure and outdoors",
+    "description": "A seaside amusement park with a Ferris wheel, carousel, swings, drop tower, bumper cars, teacups, pirate ship, a roller coaster with a loop and carnival games.",
+    "stats": [
+      "270 pieces",
+      "18 characters",
+      "17 animations",
+      "8 rides",
+      "8 carnival games"
+    ],
+    "note": "Rides run with the included script. The carnival games have no game rules.",
+    "summary": "Eight rides and eight carnival games",
+    "views": [
+      "Boardwalk over the water",
+      "Rides",
+      "Roller coaster",
+      "Carnival games",
+      "Boardwalk at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Water Park",
+    "slug": "water-park",
+    "category": "Leisure and outdoors",
+    "description": "Wobble Wave is a water park with slides, wave pool, lazy river, splash fort, pool hall and spa.",
+    "stats": [
+      "474 pieces",
+      "25 characters",
+      "51 animations",
+      "12 ready areas",
+      "4 machines"
+    ],
+    "note": "Sliding needs game code, which is not included.",
+    "summary": "Water slides, wave pool and lazy river",
+    "views": [
+      "Wobble Wave slides",
+      "Water park overview",
+      "Wave pool",
+      "Lazy river",
+      "Splash fort",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Music Festival",
+    "slug": "festival",
+    "category": "Leisure and outdoors",
+    "description": "Moonbarley is a festival weekend with a main stage, dance tent, folk stage, silent disco, merch village and campsite.",
+    "stats": [
+      "513 pieces",
+      "41 characters",
+      "75 animations",
+      "20 vehicles and machines",
+      "8 ready sets"
+    ],
+    "note": "No music or sound is included.",
+    "summary": "Concert stages, tents and a silent disco",
+    "views": [
+      "Main stage at Moonbarley",
+      "Festival grounds",
+      "Festival at night",
+      "Campsite",
+      "Silent disco",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Stadium and Sports",
+    "slug": "stadium",
+    "category": "Leisure and outdoors",
+    "description": "A soccer stadium with club house, an arena with a basketball court, boxing gym, skate park, athletics, baseball, tennis, swimming, ice rink and golf.",
+    "stats": [
+      "707 pieces",
+      "53 characters",
+      "67 animations",
+      "9 vehicles and machines"
+    ],
+    "note": "",
+    "summary": "A stadium, skate park and sports courts",
+    "views": [
+      "Sports complex",
+      "Soccer match",
+      "Basketball court",
+      "Skate park",
+      "Pool",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Nature and Terrain",
+    "slug": "nature",
+    "category": "Leisure and outdoors",
+    "description": "Build terrain with 18 connected landscapes, mountains, cliffs, rivers, waterfalls, crystal caves, volcanoes, trees, flowers and rocks.",
+    "stats": [
+      "813 pieces",
+      "17 ready scenes",
+      "121 trees"
+    ],
+    "note": "No people in this pack.",
+    "summary": "Mountains, rivers and crystal caves",
+    "views": [
+      "Connected landscapes",
+      "Waterfalls",
+      "Canyon",
+      "Jungle",
+      "Cave interior",
+      "Snowy terrain"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Camping and Lake",
+    "slug": "camp",
+    "category": "Leisure and outdoors",
+    "description": "A lakeside camp with tents, log cabins, a lodge, treehouse, canoes, campfires, campers and forest animals.",
+    "stats": [
+      "534 pieces",
+      "24 characters",
+      "49 animations",
+      "20 forest animals of 13 kinds",
+      "17 ready sets"
+    ],
+    "note": "",
+    "summary": "Log cabins, canoes and forest wildlife",
+    "views": [
+      "Lakeside campsite",
+      "Campfire",
+      "Cabins",
+      "Canoes",
+      "Camp at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Farm",
+    "slug": "farm",
+    "category": "Leisure and outdoors",
+    "description": "A family farm with a walk-in barn, farmhouse, crops, orchard, tractors, a harvester and farm animals.",
+    "stats": [
+      "360 pieces",
+      "15 characters",
+      "22 animations",
+      "19 animals of 11 kinds"
+    ],
+    "note": "",
+    "summary": "A walk-in barn, tractors and livestock",
+    "views": [
+      "Farmyard and fields",
+      "Harvest",
+      "Cows",
+      "Orchard",
+      "Animals",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Snow Resort",
+    "slug": "snow",
+    "category": "Leisure and outdoors",
+    "description": "A mountain village in winter with a lodge, ski slope and lift, ice rink, holiday market, huskies, reindeer and penguins.",
+    "stats": [
+      "409 pieces",
+      "15 characters",
+      "23 animations",
+      "8 animals of 4 kinds"
+    ],
+    "note": "",
+    "summary": "Ski lifts, an ice rink and winter wildlife",
+    "views": [
+      "Snowy village",
+      "Ski slope",
+      "Lodge",
+      "Holiday market",
+      "Village at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Zoo and Safari",
+    "slug": "safari",
+    "category": "Leisure and outdoors",
+    "description": "A zoo and a safari park with elephants, lions, giraffes and more, plus a jeep, lodge and tented camp.",
+    "stats": [
+      "226 pieces",
+      "14 characters",
+      "26 animations",
+      "27 animals of 19 kinds",
+      "82 animal animations"
+    ],
+    "note": "",
+    "summary": "Wildlife habitats and a tented camp",
+    "views": [
+      "Elephant habitat",
+      "Safari grounds",
+      "Lions",
+      "Tented camp",
+      "Animals",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Medieval Kingdom",
+    "slug": "medieval",
+    "category": "Adventure worlds",
+    "description": "A walled village and castle with a keep and gatehouse, market, inn, smithy, jousting field and siege engines.",
+    "stats": [
+      "362 pieces",
+      "17 characters",
+      "33 animations",
+      "10 animals of 6 kinds"
+    ],
+    "note": "",
+    "summary": "A walled village, castle and jousting field",
+    "views": [
+      "Castle walls and village",
+      "Castle",
+      "Market",
+      "Jousting field",
+      "Village at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Pirate Island",
+    "slug": "pirate",
+    "category": "Adventure worlds",
+    "description": "A pirate island with a galleon you can board, a fort, tavern, skull rock, hidden grotto, shipwreck and treasure.",
+    "stats": [
+      "434 pieces",
+      "19 characters",
+      "27 animations",
+      "7 animals of 4 kinds"
+    ],
+    "note": "",
+    "summary": "A galleon, hidden grotto and island fort",
+    "views": [
+      "Galleon in the island harbor",
+      "Harbor",
+      "Fort",
+      "Tavern",
+      "Skull rock",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Wild West Town",
+    "slug": "wild-west",
+    "category": "Adventure worlds",
+    "description": "Dustwater is a frontier town with a saloon, railway depot, mine, ranch and desert.",
+    "stats": [
+      "543 pieces",
+      "19 characters",
+      "33 animations",
+      "12 animals of 7 kinds"
+    ],
+    "note": "",
+    "summary": "A frontier saloon, depot and mine",
+    "views": [
+      "Dustwater from above",
+      "Main street",
+      "Saloon",
+      "Railway depot",
+      "Town at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Ancient Egypt",
+    "slug": "egypt",
+    "category": "Adventure worlds",
+    "description": "Temples, pyramids, tombs with traps, a palace, a village, river boats and chariots.",
+    "stats": [
+      "562 pieces",
+      "25 characters",
+      "49 animations",
+      "21 animals of 12 kinds"
+    ],
+    "note": "The picture writing is decoration and spells nothing.",
+    "summary": "Pyramids, temples and hidden traps",
+    "views": [
+      "Pyramids beside the river",
+      "Temple avenue",
+      "Market",
+      "Burial chamber",
+      "Temples at night",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Haunted Town",
+    "slug": "haunted",
+    "category": "Adventure worlds",
+    "description": "Gloamwick is a spooky town with a manor, graveyard, witch's swamp, tavern and pumpkin farm. Family friendly.",
+    "stats": [
+      "537 pieces",
+      "30 characters",
+      "41 animations",
+      "16 animals of 9 kinds"
+    ],
+    "note": "",
+    "summary": "A spooky manor and a witch’s swamp",
+    "views": [
+      "Gloamwick at dusk",
+      "Manor",
+      "Graveyard",
+      "Tavern",
+      "Swamp",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Space Colony",
+    "slug": "space",
+    "category": "Adventure worlds",
+    "description": "Nova Haven is a colony on a red planet with domes, a hangar, rocket, rovers, an orbiting station, astronauts, a robot and friendly aliens. No weapons.",
+    "stats": [
+      "464 pieces",
+      "28 characters",
+      "37 animations",
+      "19 vehicles",
+      "17 furnished rooms",
+      "3 kinds of creatures"
+    ],
+    "note": "",
+    "summary": "Planetary domes, rovers and a spaceport",
+    "views": [
+      "Nova Haven on the red planet",
+      "Bridge",
+      "Hydroponics",
+      "Hangar",
+      "Orbiting station",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Under the Sea",
+    "slug": "undersea",
+    "category": "Adventure worlds",
+    "description": "Tidewell Station is a coral reef with a sea base, mermaid village, sunken ruins, shipwreck and deep trench.",
+    "stats": [
+      "618 pieces",
+      "37 characters",
+      "48 animations",
+      "67 sea creatures of 35 kinds",
+      "12 submarines and machines",
+      "8 furnished rooms"
+    ],
+    "note": "",
+    "summary": "Coral reefs, sunken ruins and a sea base",
+    "views": [
+      "Reef at Tidewell Station",
+      "Underwater settlement",
+      "Mermaid village",
+      "Shipwreck",
+      "Moon pool",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Dinosaur Island",
+    "slug": "dino",
+    "category": "Adventure worlds",
+    "description": "Mossback Island is a volcanic island park with dinosaurs, a visitor center, hatchery and aviary.",
+    "stats": [
+      "429 pieces",
+      "24 characters",
+      "28 animations",
+      "29 dinosaur and reptile models of 16 kinds",
+      "102 creature animations",
+      "10 vehicles"
+    ],
+    "note": "",
+    "summary": "A volcanic park, hatchery and aviary",
+    "views": [
+      "Mossback Island lagoon",
+      "Dinosaur herd",
+      "Predator",
+      "Aviary",
+      "Island at dusk",
+      "Hatchery"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Candy Land",
+    "slug": "candy",
+    "category": "Adventure worlds",
+    "description": "Sugarwick is a candy world with a large castle, chocolate river, sweet factory, bakery, rides and a soda volcano.",
+    "stats": [
+      "751 pieces",
+      "24 characters",
+      "41 animations",
+      "55 candy creature models of 18 kinds",
+      "36 vehicles, rides and machines",
+      "11 ready sets"
+    ],
+    "note": "",
+    "summary": "A candy castle and chocolate river",
+    "views": [
+      "Sugarwick and the chocolate river",
+      "Castle",
+      "Rides",
+      "Sweet factory",
+      "Bakery",
+      "Characters"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Retro-Future City",
+    "slug": "retro-future",
+    "category": "Realistic 1K and 4K",
+    "description": "Halcyon Heights is the future as the 1950s imagined it, with gleaming towers, a floating sky city, monorail, elevated highways, finned cars, an airship and a furnished diner.",
+    "stats": [
+      "220 models",
+      "4K and 1K textures",
+      "98 moving parts"
+    ],
+    "note": "",
+    "summary": "A sky city, monorail and finned cars",
+    "views": [
+      "Halcyon Heights by day",
+      "River and sky city",
+      "Street by day",
+      "Street at night",
+      "Diner",
+      "Elevated highway"
+    ],
+    "inventory": true
+  },
+  {
+    "title": "Dark Industrial District",
+    "slug": "cinderworks",
+    "category": "Realistic 1K and 4K",
+    "description": "Cinder Row is a rainy industrial district at night with a foundry, power station, elevated railway, night market, neon signs and airships.",
+    "stats": [
+      "284 models",
+      "4K and 1K textures",
+      "44 texture sets"
+    ],
+    "note": "",
+    "summary": "A foundry, neon markets and airships",
+    "views": [
+      "Cinder Row from above",
+      "Under the tracks",
+      "Night market",
+      "Jazz cellar",
+      "Foundry interior",
+      "Sky city"
+    ],
+    "inventory": false
+  }
+]

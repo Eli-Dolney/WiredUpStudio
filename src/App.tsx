@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import BootScreen from "./components/BootScreen";
 import Channel from "./components/Channel";
 import CircuitField from "./components/CircuitField";
@@ -13,15 +13,19 @@ import Nav from "./components/Nav";
 import Ticker from "./components/Ticker";
 import Ventures from "./components/Ventures";
 
+const AssetPacks = lazy(() => import("./components/AssetPacks"));
+
 export default function App() {
-  const interiorPage = window.location.pathname.replace(/\/$/, "") !== "";
+  const path = window.location.pathname.replace(/\/$/, "");
+  const interiorPage = path !== "";
   const [booting, setBooting] = useState(() => {
     if (typeof window === "undefined") return true;
     const params = new URLSearchParams(window.location.search);
     return !interiorPage && params.get("boot") !== "0";
   });
 
-  const modelsPage = window.location.pathname.replace(/\/$/, "") === "/3d-models";
+  const modelsPage = path === "/3d-models";
+  const packPage = path === "/asset-packs" || path.startsWith("/asset-packs/");
   return (
     <>
       {booting && <BootScreen onDone={() => setBooting(false)} />}
@@ -38,7 +42,11 @@ export default function App() {
         </>}
         <Nav />
         <main>
-          {modelsPage ? <Models /> : <>
+          {packPage ? (
+            <Suspense fallback={<p className="container-page pt-28" role="status">Loading asset packs…</p>}>
+              <AssetPacks slug={path.slice("/asset-packs/".length)} />
+            </Suspense>
+          ) : modelsPage ? <Models /> : <>
           <Hero />
           <Ticker />
           <Ventures />

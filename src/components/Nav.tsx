@@ -34,20 +34,21 @@ export default function Nav() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Primary">
           {navItems.map((item) => (
             <a
               key={item.href}
+              aria-current={window.location.pathname.split("/")[1] === item.href.slice(1) && item.href.startsWith("/") ? "page" : undefined}
               href={item.href.startsWith("#") && window.location.pathname !== "/" ? `/${item.href}` : item.href}
-              className="font-mono text-[0.68rem] tracking-[0.18em] text-muted uppercase transition-colors hover:text-volt"
+              className="font-mono text-[0.68rem] tracking-[0.18em] text-muted uppercase transition-colors hover:text-volt aria-[current]:text-volt"
             >
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-4 md:flex">
-          <span className="flex items-center gap-2 font-mono text-[0.62rem] tracking-[0.2em] text-muted uppercase">
+        <div className="hidden items-center gap-4 lg:flex">
+          <span className="hidden xl:flex items-center gap-2 font-mono text-[0.62rem] tracking-[0.2em] text-muted uppercase">
             <span className="status-dot" />
             Live
           </span>
@@ -58,7 +59,7 @@ export default function Nav() {
 
         <button
           type="button"
-          className="relative h-10 w-10 text-volt md:hidden"
+          className="relative h-10 w-10 text-volt lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -83,14 +84,15 @@ export default function Nav() {
 
       {open && (
         <nav
-          className="container-page flex flex-col gap-1 border-b border-volt/15 bg-void py-6 md:hidden"
+          className="container-page max-h-[calc(100dvh-4rem)] overflow-y-auto flex flex-col gap-1 border-b border-volt/15 bg-void py-6 lg:hidden"
           aria-label="Mobile"
         >
           {navItems.map((item) => (
             <a
               key={item.href}
+              aria-current={window.location.pathname.split("/")[1] === item.href.slice(1) && item.href.startsWith("/") ? "page" : undefined}
               href={item.href.startsWith("#") && window.location.pathname !== "/" ? `/${item.href}` : item.href}
-              className="py-3 font-display text-2xl uppercase text-ink"
+              className="py-3 font-display text-2xl uppercase text-ink aria-[current]:text-volt"
               onClick={() => setOpen(false)}
             >
               {item.label}
