@@ -14,7 +14,7 @@ assert not re.search(r"[A-Za-z]:[\\/]|file://", data)
 packs = json.loads(data)
 assert Counter(p["category"] for p in packs) == {
     "City and town": 22, "Transport and industry": 16, "Leisure and outdoors": 35,
-    "Adventure worlds": 42, "Realistic 1K and 4K": 2,
+    "Adventure worlds": 42, "Realistic 1K and 4K": 5,
 }
 assert len(set(p["slug"] for p in packs)) == len(packs)
 assert len({re.sub(r"\W", "", p["title"].casefold()) for p in packs}) == len(packs)
@@ -22,6 +22,8 @@ workshop = [p for p in packs if "workshopModels" in p]
 assert len(workshop) == 74
 assert len({tuple(sorted(p["workshopModels"])) for p in workshop}) == len(workshop)
 expected = set()
+city_views = {"minneapolis": 12, "americana": 12, "havana": 14}
+assert city_views.keys() <= {p["slug"] for p in packs}
 renders = {}
 for pack in packs:
     slug = pack["slug"]
@@ -30,6 +32,10 @@ for pack in packs:
     if "workshopModels" in pack:
         assert len(set(pack["workshopModels"])) == len(pack["workshopModels"]) == 16
         assert len(pack["views"]) in (3, 4, 5) and pack["views"][-1].startswith("Mini golf")
+        assert not pack["inventory"]
+    elif slug in city_views:
+        assert len(pack["views"]) == city_views[slug]
+        assert pack["category"] == "Realistic 1K and 4K" and pack["materials"]
         assert not pack["inventory"]
     else:
         assert len(pack["views"]) == (5 if slug == "beach" else 6)

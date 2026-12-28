@@ -3753,5 +3753,94 @@
       "Sink Unit",
       "Front Loader"
     ]
+  },
+  {
+    "title": "Minneapolis",
+    "slug": "minneapolis",
+    "category": "Realistic 1K and 4K",
+    "description": "Follow the Mississippi past the Stone Arch Bridge and the Guthrie Theater to a downtown skyline with Foshay Tower and the IDS Center. The stadium is the only building with a modeled interior.",
+    "stats": [
+      "143 models",
+      "41 building models",
+      "39 moving parts"
+    ],
+    "note": "Preview only. The Unity import script hasn’t been tested.",
+    "summary": "Downtown skyline, Stone Arch Bridge and stadium",
+    "views": [
+      "Downtown skyline at dusk",
+      "Stone Arch Bridge at dusk",
+      "Guthrie Theater and riverside mills",
+      "Stadium at dusk",
+      "Nicollet Mall at dusk",
+      "Mississippi riverfront by day",
+      "Falls and lock",
+      "Inside the stadium",
+      "Foshay Tower",
+      "Nicollet Mall by day",
+      "Building lineup",
+      "Vehicles and street props"
+    ],
+    "inventory": false,
+    "materials": "51 PBR texture sets in 1K and 4K. The day and dusk views show how the bridge lights and tower windows reflect on the river."
+  },
+  {
+    "title": "Americana",
+    "slug": "americana",
+    "category": "Realistic 1K and 4K",
+    "description": "Visit Willow Bend, a small American town with a movie theater, a neon diner and 14 walk-in shops along Main Street. Beyond the square, tree-lined streets lead to the train depot and a farm.",
+    "stats": [
+      "279 models",
+      "53 buildings",
+      "312 moving parts"
+    ],
+    "note": "Preview only. The Unity import script hasn’t been tested.",
+    "summary": "Willow Bend’s Main Street, walk-in shops and roadside diner",
+    "views": [
+      "Main Street cinema at night",
+      "Main Street by day",
+      "Willow Bend town square",
+      "Willow Bend from above",
+      "Downtown crossing",
+      "Elm Street",
+      "Residential street",
+      "Farm and grain silos",
+      "Railroad depot",
+      "Roadside motel",
+      "Diner at night",
+      "Shops, homes and public interiors"
+    ],
+    "inventory": false,
+    "materials": "1K and 4K PBR textures cover the brick storefronts, painted signs and interiors. Compare Main Street in daylight with the illuminated cinema marquee at night."
+  },
+  {
+    "title": "Havana",
+    "slug": "havana",
+    "category": "Realistic 1K and 4K",
+    "description": "Explore a port city inspired by Havana, from pastel arcades and cathedral square to the seaside fort. Vintage cars line the streets, and six buildings have walk-in interiors, including a café, a bodega and a courtyard house.",
+    "stats": [
+      "275 models",
+      "6 walk-in interiors",
+      "184 moving parts"
+    ],
+    "note": "Preview only. The Unity import script hasn’t been tested.",
+    "summary": "Seafront promenade, vintage cars and six walk-in interiors",
+    "views": [
+      "Old street and classic cars",
+      "Seafront boulevard",
+      "Cathedral plaza",
+      "Capitol steps",
+      "Tree-lined promenade",
+      "City from the sea",
+      "Fort walls",
+      "Café and bar",
+      "Cigar shop",
+      "Old street at night",
+      "Seafront hotel at night",
+      "Courtyard house",
+      "Bodega interior",
+      "Garage and motorcycle"
+    ],
+    "inventory": false,
+    "materials": "77 PBR texture sets in 1K and 4K. Day and night renders show the stucco façades, tiled floors and waterfront lighting."
   }
 ]

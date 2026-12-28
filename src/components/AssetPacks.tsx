@@ -5,7 +5,7 @@ import "./AssetPacks.css";
 type Pack = (typeof packs)[number];
 const workshop = "Wired Workshop";
 const categories = [workshop, ...new Set(packs.map(pack => pack.category))];
-const highlights = ["copperleaf-mill", "pirate", "dragon-kingdom", "plaza", "neon-city-v2", "retro-future"];
+const highlights = ["minneapolis", "americana", "havana", "copperleaf-mill", "pirate", "dragon-kingdom", "plaza", "neon-city-v2", "retro-future"];
 const catalog = [
   ...highlights.map(slug => packs.find(pack => pack.slug === slug)!),
   ...packs.filter(pack => !highlights.includes(pack.slug)),
@@ -109,7 +109,7 @@ function Gallery({ pack }: { pack: Pack }) {
         <path d="M10 16v-6h6m4 0h6v6m0 4v6h-6m-4 0h-6v-6" />
       </svg>
     </button>
-    <div className="pack-thumbs">
+    <div className={count > 6 ? "pack-thumbs pack-thumbs-grid" : "pack-thumbs"}>
       {pack.views.map((view, i) =>
         <button key={view} aria-pressed={index === i} onClick={() => select(i)}>
           <img src={image(pack, i ? i + "-thumb" : "cover")} alt={view} />
@@ -166,10 +166,10 @@ function Detail({ pack }: { pack: Pack }) {
       </div>
       <div>
         <h3>{realistic ? "Materials & lighting" : "Mixing packs"}</h3>
-        <p>{realistic
+        <p>{pack.materials ?? (realistic
           ? "Includes 1K and 4K PBR textures on a 4 m grid. Rain, haze and light glow appear only in the renders. No characters or animations are included."
           : "The low-poly packs use the same palette, meter scale and 4 m building grid." +
-            (pack.slug === "nature" ? "" : " Their characters share a skeleton, with adult and child versions of the animations.")}</p>
+            (pack.slug === "nature" ? "" : " Their characters share a skeleton, with adult and child versions of the animations."))}</p>
       </div>
     </section>}
   </article>;

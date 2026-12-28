@@ -59,6 +59,9 @@
 .pack-main svg { position: absolute; right: 12px; bottom: 12px; background: var(--panel); }
 .pack-gallery img { width: 100%; height: 100%; object-fit: contain; }
 .pack-thumbs { display: flex; gap: 8px; margin: 12px 0; }
+.pack-thumbs-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.pack-thumbs-grid:has(> :nth-child(14)) { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.pack-thumbs-grid button { width: 100%; }
 .pack-thumbs button { flex: 1; min-width: 0; aspect-ratio: 16/10; background: var(--panel); border: 2px solid transparent; min-height: 44px; }
 .pack-thumbs button[aria-pressed=true], .pack-thumbs button:hover { border-color: var(--color-volt); }
 .pack-caption { font: 12px var(--font-mono); color: var(--color-muted); flex-wrap: wrap; }
@@ -116,6 +119,7 @@ body:has(.pack-gallery dialog[open]) { overflow: hidden; }
   .packs-filters button { padding: 4px; font-size: 11px; }
   .pack-info li { font-size: 13px; gap: 8px; }
   .pack-thumbs { gap: 4px; }
+  .pack-thumbs.pack-thumbs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pack-caption { gap: 4px; font-size: 11px; }
   .pack-back { margin-bottom: 12px; }
 }
