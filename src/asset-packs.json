@@ -3764,14 +3764,14 @@
     "title": "Minneapolis",
     "slug": "minneapolis",
     "category": "Realistic 1K and 4K",
-    "description": "Follow the river from the Stone Arch Bridge to the Guthrie Theater, then head downtown past Foshay Tower and the IDS Center. The expanded city includes the football stadium, a ballpark and a walk-in Basilica with an ornate dome.",
+    "description": "Walk from the Stone Arch Bridge to the Guthrie Theater, then take the lift inside Foshay Tower to its rooftop deck. Version 4.0 adds the Lakes district, with a limestone castle, a neighborhood cinema and lakeside paths.",
     "stats": [
-      "202 models",
-      "64 texture sets",
-      "12 views"
+      "296 models",
+      "71 texture sets",
+      "20 views"
     ],
     "note": "",
-    "summary": "Two stadiums, the Basilica and the Mississippi riverfront",
+    "summary": "The Lakes district, Foshay Tower and two stadiums",
     "views": [
       "Skyline at dusk",
       "Stone Arch Bridge",
@@ -3784,10 +3784,19 @@
       "Inside the dome",
       "Theater district",
       "Glen Falls",
-      "Foshay Tower"
+      "Foshay Tower",
+      "Lakes district waterfront",
+      "Limestone castle",
+      "Lakes Theater by day",
+      "Lakes Theater at dusk",
+      "Foshay Tower lobby",
+      "Foshay observation deck",
+      "Nicollet Mall at dusk",
+      "Shop windows at night"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K PBR materials range from riverfront brick to the gilded details of the Basilica. The landmark models are approximate recreations."
+    "materials": "The 1K and 4K PBR materials range from riverfront brick to the gilded details of the Basilica. The Godot views include the new Lakes district. Landmarks are approximate recreations.",
+    "latest": true
   },
   {
     "title": "Americana",
@@ -3853,14 +3862,14 @@
     "title": "Neo San Francisco",
     "slug": "neo-san-francisco",
     "category": "Realistic 1K and 4K",
-    "description": "Ride a cable car down the hills toward a waterfront lined with glass towers. The city pairs a near-future San Francisco skyline with familiar landmarks, from the Golden Gate Bridge to the Ferry Building.",
+    "description": "Ride a cable car down the hills to the Ferry Building, then explore the new park, boating lake and tea garden. The city mixes near-future towers with familiar San Francisco landmarks, from City Hall to the Golden Gate Bridge.",
     "stats": [
-      "368 models",
+      "391 models",
       "88 texture sets",
-      "12 views"
+      "22 views"
     ],
     "note": "",
-    "summary": "Cable cars, a foggy Golden Gate and a futuristic skyline",
+    "summary": "Cable cars, a waterfront skyline and a lakeside tea garden",
     "views": [
       "Waterfront at dusk",
       "Golden Gate Bridge",
@@ -3873,10 +3882,20 @@
       "Mural at sunset",
       "Inside the ballpark",
       "Ferry Building market",
-      "Hillside gardens"
+      "Hillside gardens",
+      "Rotunda by the lagoon",
+      "Tea garden and footbridge",
+      "Boating lake island",
+      "South slope streets",
+      "Hillside park",
+      "Lagoon from above",
+      "Courtyard fountain",
+      "City Hall gardens",
+      "Courtyard cafés",
+      "Shopfronts at dusk"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K PBR sets cover bridge steel, painted timber houses and glass towers. Compare the bay in daylight and fog.",
+    "materials": "The 1K and 4K PBR sets cover bridge steel, painted timber houses and glass towers. See how the courtyard cafés and shopfronts change after sunset.",
     "latest": true
   },
   {
@@ -4009,24 +4028,28 @@
     "title": "Still Hours",
     "slug": "still-hours",
     "category": "Realistic 1K and 4K",
-    "description": "Walk the tiled halls of an empty school, turn a corner in a fluorescent office maze or climb a stairwell that seems to repeat forever. The modular sections fit together to build new liminal spaces.",
+    "description": "Wait at an airport gate with no planes in sight, walk past an abandoned birthday party or step onto a suburban street under a painted ceiling. Ten modular environments let you build your own liminal spaces.",
     "stats": [
-      "181 models",
-      "6 environments",
-      "6 views"
+      "356 models",
+      "10 environments",
+      "10 views"
     ],
     "note": "",
-    "summary": "Six empty spaces, from a shuttered mall to an indoor pool",
+    "summary": "An empty airport, a silent play center and an indoor suburb",
     "views": [
       "Closing Time · shopping mall",
       "Quiet Water · pool",
       "Long Stay · hotel corridor",
       "Overtime · office",
       "Summer Break · school",
-      "Between Floors · stairwell"
+      "Between Floors · stairwell",
+      "Last Call · airport gate",
+      "Last Party · indoor play center",
+      "Night Level · parking garage",
+      "Pleasant Court · indoor neighborhood"
     ],
     "inventory": false,
-    "materials": "30 texture sets in 1K and 4K. The Godot scenes use baked lighting to soften shadows along the walls and ceilings.",
+    "materials": "47 texture sets in 1K and 4K. The Godot scenes use baked lighting to soften shadows along the walls and ceilings.",
     "latest": true
   },
   {
@@ -4268,5 +4291,28 @@
     "inventory": false,
     "materials": "The PBR materials cover bark, foliage, stone and ground. The landscape pieces fit the 4 m grid used by the retro-future city kits.",
     "latest": true
+  },
+  {
+    "title": "LTW Motion 2.1",
+    "slug": "ltw-motion",
+    "category": "Animation",
+    "description": "Watch Maya vault a barrier and carry a crate, then follow Alex through a sprint, a slide and a ladder climb. This Godot 4.8 character pack uses motion matching to choose the next pose as you steer.",
+    "stats": [
+      "3 characters",
+      "21 min of motion capture",
+      "6 gestures"
+    ],
+    "note": "Preview only. The demo shows movement on the Godot practice course.",
+    "summary": "Motion matching, parkour and object interactions in Godot",
+    "views": [
+      "Maya vaults a barrier",
+      "Alex sprints",
+      "Ground slide",
+      "Climbing a ladder",
+      "Carrying a crate"
+    ],
+    "inventory": false,
+    "latest": true,
+    "video": "demo.mp4"
   }
 ]

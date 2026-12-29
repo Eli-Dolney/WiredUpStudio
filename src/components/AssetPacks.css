@@ -57,10 +57,15 @@
 .pack-gallery { grid-area: 1/1/3/2; min-width: 0; }
 .pack-main { position: relative; display: block; width: 100%; aspect-ratio: 16/9; cursor: zoom-in; background: var(--panel); }
 .pack-main svg { position: absolute; right: 12px; bottom: 12px; background: var(--panel); }
+video.pack-main { cursor: auto; }
+.pack-thumbs .pack-demo { display: grid; justify-items: center; align-content: center; gap: 2px; color: var(--ink); font: 600 11px var(--font-mono); }
+.pack-thumbs .pack-demo[aria-pressed=true] { background: var(--color-volt); color: var(--on); }
 .pack-gallery img { width: 100%; height: 100%; object-fit: contain; }
 .pack-thumbs { display: flex; gap: 8px; margin: 12px 0; }
 .pack-thumbs-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .pack-thumbs-grid:has(> :nth-child(14)) { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.pack-thumbs-grid:has(> :nth-child(20)), .pack-thumbs-grid:has(> :nth-child(10):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.pack-thumbs-grid:has(> :nth-child(22)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .pack-thumbs-grid button { width: 100%; }
 .pack-thumbs button { flex: 1; min-width: 0; aspect-ratio: 16/10; background: var(--panel); border: 2px solid transparent; min-height: 44px; }
 .pack-thumbs button[aria-pressed=true], .pack-thumbs button:hover { border-color: var(--color-volt); }
