@@ -4,8 +4,9 @@ import "./AssetPacks.css";
 
 type Pack = (typeof packs)[number];
 const workshop = "Wired Workshop";
-const categories = [workshop, ...new Set(packs.map(pack => pack.category))];
-const highlights = ["minneapolis", "americana", "havana", "copperleaf-mill", "pirate", "dragon-kingdom", "plaza", "neon-city-v2", "retro-future"];
+const latest = "New packs";
+const categories = [latest, workshop, ...new Set(packs.map(pack => pack.category))];
+const highlights = ["neo-san-francisco", "greenfall", "embermoon", "minneapolis", "science-museum", "pastel-cove", "copperleaf-mill", "pirate", "dragon-kingdom"];
 const catalog = [
   ...highlights.map(slug => packs.find(pack => pack.slug === slug)!),
   ...packs.filter(pack => !highlights.includes(pack.slug)),
@@ -31,7 +32,8 @@ function Catalog() {
   const [{ category, query }, setFilters] = useState(filters);
   const term = query.trim().toLowerCase();
   const visible = catalog.filter(pack =>
-    (!category || pack.category === category || (category === workshop && pack.workshopModels)) &&
+    (!category || pack.category === category || (category === latest && pack.latest) ||
+      (category === workshop && pack.workshopModels)) &&
     [pack.title, pack.description, pack.summary, pack.category, ...pack.views, ...pack.stats,
       ...(pack.workshopModels ? [workshop, ...pack.workshopModels] : []),
       isRealistic(pack) ? "realistic" : "low-poly"].join(" ").toLowerCase().includes(term)
@@ -40,7 +42,7 @@ function Catalog() {
     setFilters({ category: next, query: search });
     history.replaceState(null, "", "/asset-packs" + filterUrl(next, search));
   }
-  const featured = packs.find(pack => pack.slug === "haunted")!;
+  const featured = packs.find(pack => pack.slug === "tidewick")!;
   return <>
     <section className="packs-intro">
       <img src={image(featured, 0)} alt={alt(featured, 0)} fetchPriority="high" />
@@ -162,7 +164,9 @@ function Detail({ pack }: { pack: Pack }) {
       <h2>Inside the pack</h2>
       <div>
         <h3>Models &amp; files</h3>
-        <p>FBX models with levels of detail and collision shapes where needed, a Blender 4.4+ file, a demo scene, a CSV inventory and a Unity import script.</p>
+        <p>{pack.latest
+          ? "The pack contains FBX models, 1K and 4K textures and a model inventory. This gallery offers image previews only."
+          : "FBX models with levels of detail and collision shapes where needed, a Blender 4.4+ file, a demo scene, a CSV inventory and a Unity import script."}</p>
       </div>
       <div>
         <h3>{realistic ? "Materials & lighting" : "Mixing packs"}</h3>

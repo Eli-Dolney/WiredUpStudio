@@ -479,6 +479,65 @@ a:hover .arrow {
   transform: scaleX(1.03);
   transform-origin: left;
 }
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.1vw, 40px);
+}
+.tool-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.tool-art {
+  aspect-ratio: 2.2;
+  overflow: hidden;
+  background: var(--panel);
+}
+.tool-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale .35s;
+}
+.tool-grid a:hover img { scale: 1.04; }
+.tool-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 14px;
+  margin: 18px 0 10px;
+}
+.tool-heading h3 {
+  margin: 0;
+  letter-spacing: -.045em;
+  font-size: clamp(23px, 2vw, 36px);
+  line-height: 1.15;
+}
+.tool-heading span {
+  font: 600 12px var(--font-mono, monospace);
+  color: var(--muted);
+}
+.tool-grid p {
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 58ch;
+  margin: 0 0 16px;
+}
+.tool-link {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  font-weight: 700;
+  margin-top: auto;
+  color: var(--accent);
+}
+.tool-grid a:hover .tool-link { text-decoration: underline; }
+@media (max-width: 700px) {
+  .tool-grid { grid-template-columns: 1fr; gap: 34px; }
+  .tool-art { aspect-ratio: 16/9; }
+}
 .tiles {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -14,8 +14,9 @@ assert not re.search(r"[A-Za-z]:[\\/]|file://", data)
 packs = json.loads(data)
 assert Counter(p["category"] for p in packs) == {
     "City and town": 22, "Transport and industry": 16, "Leisure and outdoors": 35,
-    "Adventure worlds": 42, "Realistic 1K and 4K": 5,
+    "Adventure worlds": 42, "Realistic 1K and 4K": 21,
 }
+assert sum(p.get("latest", False) for p in packs) == 16
 assert len(set(p["slug"] for p in packs)) == len(packs)
 assert len({re.sub(r"\W", "", p["title"].casefold()) for p in packs}) == len(packs)
 workshop = [p for p in packs if "workshopModels" in p]
@@ -33,12 +34,15 @@ for pack in packs:
         assert len(set(pack["workshopModels"])) == len(pack["workshopModels"]) == 16
         assert len(pack["views"]) in (3, 4, 5) and pack["views"][-1].startswith("Mini golf")
         assert not pack["inventory"]
+    elif pack.get("latest"):
+        assert pack["category"] == "Realistic 1K and 4K" and pack["materials"]
+        assert len(pack["views"]) in (6, 12) and not pack["inventory"]
     elif slug in city_views:
         assert len(pack["views"]) == city_views[slug]
         assert pack["category"] == "Realistic 1K and 4K" and pack["materials"]
         assert not pack["inventory"]
     else:
-        assert len(pack["views"]) == (5 if slug == "beach" else 6)
+        assert len(pack["views"]) == {"beach": 5, "retro-future": 12}.get(slug, 6)
         assert pack["inventory"] == (slug not in {"beach", "cinderworks"})
     assert all(pack["views"]) and len(set(pack["views"])) == len(pack["views"])
     base = images / slug

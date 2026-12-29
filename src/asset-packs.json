@@ -979,7 +979,13 @@
       "Street by day",
       "Street at night",
       "Diner",
-      "Elevated highway"
+      "Elevated highway",
+      "Evening skyline",
+      "Hotel plaza",
+      "Downtown from above",
+      "Highway at night",
+      "Under the elevated road",
+      "Airship liner from four angles"
     ],
     "inventory": true
   },
@@ -3758,30 +3764,30 @@
     "title": "Minneapolis",
     "slug": "minneapolis",
     "category": "Realistic 1K and 4K",
-    "description": "Follow the Mississippi past the Stone Arch Bridge and the Guthrie Theater to a downtown skyline with Foshay Tower and the IDS Center. The stadium is the only building with a modeled interior.",
+    "description": "Follow the river from the Stone Arch Bridge to the Guthrie Theater, then head downtown past Foshay Tower and the IDS Center. The expanded city includes the football stadium, a ballpark and a walk-in Basilica with an ornate dome.",
     "stats": [
-      "143 models",
-      "41 building models",
-      "39 moving parts"
+      "202 models",
+      "64 texture sets",
+      "12 views"
     ],
-    "note": "Preview only. The Unity import script hasn’t been tested.",
-    "summary": "Downtown skyline, Stone Arch Bridge and stadium",
+    "note": "",
+    "summary": "Two stadiums, the Basilica and the Mississippi riverfront",
     "views": [
-      "Downtown skyline at dusk",
-      "Stone Arch Bridge at dusk",
-      "Guthrie Theater and riverside mills",
-      "Stadium at dusk",
-      "Nicollet Mall at dusk",
-      "Mississippi riverfront by day",
-      "Falls and lock",
+      "Skyline at dusk",
+      "Stone Arch Bridge",
+      "Guthrie Theater and mills",
+      "Football stadium",
       "Inside the stadium",
-      "Foshay Tower",
-      "Nicollet Mall by day",
-      "Building lineup",
-      "Vehicles and street props"
+      "Ballpark at dusk",
+      "Basilica exterior",
+      "Basilica nave",
+      "Inside the dome",
+      "Theater district",
+      "Glen Falls",
+      "Foshay Tower"
     ],
     "inventory": false,
-    "materials": "51 PBR texture sets in 1K and 4K. The day and dusk views show how the bridge lights and tower windows reflect on the river."
+    "materials": "The 1K and 4K PBR materials range from riverfront brick to the gilded details of the Basilica. The landmark models are approximate recreations."
   },
   {
     "title": "Americana",
@@ -3842,5 +3848,425 @@
     ],
     "inventory": false,
     "materials": "77 PBR texture sets in 1K and 4K. Day and night renders show the stucco façades, tiled floors and waterfront lighting."
+  },
+  {
+    "title": "Neo San Francisco",
+    "slug": "neo-san-francisco",
+    "category": "Realistic 1K and 4K",
+    "description": "Ride a cable car down the hills toward a waterfront lined with glass towers. The city pairs a near-future San Francisco skyline with familiar landmarks, from the Golden Gate Bridge to the Ferry Building.",
+    "stats": [
+      "368 models",
+      "88 texture sets",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "Cable cars, a foggy Golden Gate and a futuristic skyline",
+    "views": [
+      "Waterfront at dusk",
+      "Golden Gate Bridge",
+      "Cable car on the hill",
+      "Bridge at dusk",
+      "Steep downtown street",
+      "City Hall",
+      "Conservatory",
+      "Cable car machinery",
+      "Mural at sunset",
+      "Inside the ballpark",
+      "Ferry Building market",
+      "Hillside gardens"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K PBR sets cover bridge steel, painted timber houses and glass towers. Compare the bay in daylight and fog.",
+    "latest": true
+  },
+  {
+    "title": "Greenfall",
+    "slug": "greenfall",
+    "category": "Realistic 1K and 4K",
+    "description": "Thirty years after the evacuation, trees grow through Liberty Avenue and vines hang from the roof of a two-story mall. Wrecked vehicles, a broken overpass and a survivors’ camp mark the old routes through town.",
+    "stats": [
+      "236 models",
+      "61 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "An abandoned city reclaimed by trees and ivy",
+    "views": [
+      "Liberty Avenue",
+      "Inside the Galleria",
+      "The crossing",
+      "Survivors’ camp",
+      "Abandoned church",
+      "City from above"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K materials cover cracked pavement, concrete and foliage. The Godot demo adds moss, wind and weather. The model count includes 26 ground pieces.",
+    "latest": true
+  },
+  {
+    "title": "Embermoon",
+    "slug": "embermoon",
+    "category": "Realistic 1K and 4K",
+    "description": "Explore the magma tower, drill through the ice or follow the colony corridors into a greenhouse and a coral garden under glass. The industrial complex includes a hangar, landing pads and a 48 m shaft.",
+    "stats": [
+      "274 models",
+      "41 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "A lunar outpost between lava rivers and ice cliffs",
+    "views": [
+      "Magma tower and cooling plant",
+      "Colony avenue",
+      "Coral garden dome",
+      "Greenhouse",
+      "Ice drill",
+      "Colony from above"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K textures span volcanic rock, snow and industrial surfaces. The model count includes 50 ground pieces.",
+    "latest": true
+  },
+  {
+    "title": "Pastel Cove",
+    "slug": "pastel-cove",
+    "category": "Realistic 1K and 4K",
+    "description": "Follow a crescent beach past pastel stucco homes and palm trees. A wooden pier with an iron gateway and kelp mosaics stretches into the cove.",
+    "stats": [
+      "116 models",
+      "33 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "Colorful California homes and a wooden pier",
+    "views": [
+      "Cove from the beach",
+      "Hillside homes",
+      "Pier gate at sunset",
+      "Beachfront houses",
+      "Beach at dusk",
+      "View from the pier"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K textures cover beach sand, stucco and pier decking. The buildings use the same 4 m grid as Neo San Francisco.",
+    "latest": true
+  },
+  {
+    "title": "Tidewick",
+    "slug": "tidewick",
+    "category": "Realistic 1K and 4K",
+    "description": "A stone bridge rises above crooked timber houses and a fogbound quay. A glowing portal lights the water beside the fishing boats. Step inside the tavern and potion shop for a closer look.",
+    "stats": [
+      "431 models",
+      "80 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "Lanterns, fishing boats and a magical harbor",
+    "views": [
+      "Harbor and bridge",
+      "Portal on the quay",
+      "Quay street",
+      "Crossing the bridge",
+      "Tavern",
+      "Potion shop"
+    ],
+    "inventory": false,
+    "materials": "Wet stone and dark timber catch green and violet light in the harbor scenes. The pack includes 1K and 4K PBR textures.",
+    "latest": true
+  },
+  {
+    "title": "Science Museum",
+    "slug": "science-museum",
+    "category": "Realistic 1K and 4K",
+    "description": "A dinosaur skeleton towers over the entrance to this walk-in museum. Visit the four-story rainforest, follow the aquarium tunnel or head outside to the rooftop garden and life-size dinosaurs.",
+    "stats": [
+      "68 models",
+      "68 texture sets",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "A T. rex lobby, planetarium and underground aquarium",
+    "views": [
+      "T. rex in the lobby",
+      "Museum entrance",
+      "Brachiosaurus garden",
+      "Parasaurolophus",
+      "African Hall",
+      "Fossil exhibit",
+      "Planetarium",
+      "Rainforest canopy",
+      "Coral reef",
+      "Swamp exhibit",
+      "Aquarium tunnel",
+      "Living roof"
+    ],
+    "inventory": false,
+    "materials": "The museum uses 1K and 4K textures. The Godot project adds moving fish, butterflies and garden dinosaurs.",
+    "latest": true
+  },
+  {
+    "title": "Still Hours",
+    "slug": "still-hours",
+    "category": "Realistic 1K and 4K",
+    "description": "Walk the tiled halls of an empty school, turn a corner in a fluorescent office maze or climb a stairwell that seems to repeat forever. The modular sections fit together to build new liminal spaces.",
+    "stats": [
+      "181 models",
+      "6 environments",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "Six empty spaces, from a shuttered mall to an indoor pool",
+    "views": [
+      "Closing Time · shopping mall",
+      "Quiet Water · pool",
+      "Long Stay · hotel corridor",
+      "Overtime · office",
+      "Summer Break · school",
+      "Between Floors · stairwell"
+    ],
+    "inventory": false,
+    "materials": "30 texture sets in 1K and 4K. The Godot scenes use baked lighting to soften shadows along the walls and ceilings.",
+    "latest": true
+  },
+  {
+    "title": "North Shore",
+    "slug": "north-shore",
+    "category": "Realistic 1K and 4K",
+    "description": "Winter settles over Port Agate, a fictional town on Lake Superior. Freighters pass under a lift bridge on their way to the ore docks. Along the shore, a lighthouse overlooks the ice from a 36 m cliff.",
+    "stats": [
+      "277 models",
+      "45 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "A frozen Lake Superior harbor with an ore dock and cabins",
+    "views": [
+      "Snowbound cabins",
+      "Harbor street",
+      "Canal pier",
+      "Lighthouse",
+      "Freighter at the ore dock",
+      "Port Agate from above"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K materials include frosted trees, ice and basalt cliffs. The model count includes 34 ground pieces.",
+    "latest": true
+  },
+  {
+    "title": "Brassgulch",
+    "slug": "brassgulch",
+    "category": "Realistic 1K and 4K",
+    "description": "An armored locomotive pulls into a canyon town where cable cars and airships pass over Main Street. Explore the clock tower, mine workings and furnished rooms, from the schoolhouse to an airship control deck.",
+    "stats": [
+      "470 models",
+      "1K and 4K textures",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "A steam-powered mining town in red rock country",
+    "views": [
+      "Steam train at the station",
+      "Main Street clock tower",
+      "Cableway",
+      "Mine entrance",
+      "Canyon town from above",
+      "Town square",
+      "Airship control deck",
+      "Engine hall",
+      "Hotel suite",
+      "Bank vault",
+      "Mine cavern",
+      "Schoolhouse"
+    ],
+    "inventory": false,
+    "materials": "PBR textures bring out the contrast between brass machinery, weathered wood and red canyon walls.",
+    "latest": true
+  },
+  {
+    "title": "Larkspire",
+    "slug": "larkspire",
+    "category": "Realistic 1K and 4K",
+    "description": "High above Tidewick, a castle town sits on 24 m cliffs. Cross the canal, pass through the clock gate and follow the avenue to a great hall lined with stained glass.",
+    "stats": [
+      "341 models",
+      "1K and 4K textures",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "A hilltop castle, market square and wizard’s tower",
+    "views": [
+      "Market square",
+      "Castle town from above",
+      "Castle avenue",
+      "Covered canal bridge",
+      "Wizard’s tower",
+      "Great hall"
+    ],
+    "inventory": false,
+    "materials": "The PBR materials span pale stone, half-timbered houses and stained glass. The town shares a 4 m grid with Tidewick.",
+    "latest": true
+  },
+  {
+    "title": "Northwoods Bay",
+    "slug": "northwoods-bay",
+    "category": "Realistic 1K and 4K",
+    "description": "Build a Minnesota lakeshore or a windswept California bluff with trees, understory plants, rocks and ground pieces. The same lake appears in three seasons so you can compare the foliage and terrain.",
+    "stats": [
+      "255 models",
+      "74 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "Redwoods, prairie grasses and seasonal lakeshores",
+    "views": [
+      "Redwood grove",
+      "Autumn lake",
+      "Summer lake",
+      "Winter lake",
+      "Pacific bluff",
+      "Prairie trail"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K materials use bark, foliage and ground scans from Poly Haven and ambientCG. The skies come from Poly Haven.",
+    "latest": true
+  },
+  {
+    "title": "Tailfin Flats",
+    "slug": "tailfin-flats",
+    "category": "Realistic 1K and 4K",
+    "description": "Under a broken elevated road, residents have turned old buses, rockets and flying saucers into homes. A neon diner and a night market anchor two neighborhoods in this retro-future settlement.",
+    "stats": [
+      "197 models",
+      "51 texture sets",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "A night market and homes built from retired spacecraft",
+    "views": [
+      "Diner after dark",
+      "Street market",
+      "Night market under the road",
+      "Rocket home",
+      "Rocket tower",
+      "City lights beyond the flats"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K textures emphasize patched metal, worn paint and timber. The settlement fits the Retro-Future City and Moscow kits.",
+    "latest": true
+  },
+  {
+    "title": "Retro-Future Moscow",
+    "slug": "retro-future-moscow",
+    "category": "Realistic 1K and 4K",
+    "description": "An imagined Moscow inspired by visions of the future from the 1950s and 1960s. Cross the great square beneath the Palace of the Stars, then descend into a marble metro station.",
+    "stats": [
+      "151 models",
+      "59 texture sets",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "Tower palaces, a grand metro and an elevated monorail",
+    "views": [
+      "Skyline at dusk",
+      "Great square at dusk",
+      "Square by day",
+      "Evening avenue",
+      "River promenade",
+      "Palace of the Stars",
+      "Metro entrance",
+      "Ticket hall",
+      "Platform hall",
+      "Metro train",
+      "Canteen",
+      "Monorail station"
+    ],
+    "inventory": false,
+    "materials": "The 1K and 4K PBR materials cover the tiled station halls and illuminated skyline. Buildings share the Retro-Future City grid.",
+    "latest": true
+  },
+  {
+    "title": "Retro-Future Downtown",
+    "slug": "retro-future-downtown",
+    "category": "Realistic 1K and 4K",
+    "description": "Catch a film at the Nova, browse the department store, visit the bank vault or bowl a few frames at Cosmic Lanes. Each building has its own interior and separate furnishings.",
+    "stats": [
+      "39 models",
+      "4 walk-in buildings",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "Four walk-in venues with 35 interior fittings",
+    "views": [
+      "Nova cinema",
+      "Downtown street",
+      "Cinema foyer",
+      "Screening room",
+      "Department store",
+      "Ground floor",
+      "Upstairs clothing floor",
+      "Bank exterior",
+      "Bank lobby",
+      "Vault",
+      "Cosmic Lanes",
+      "Bowling lanes"
+    ],
+    "inventory": false,
+    "materials": "1K and 4K PBR textures cover the neon marquees, chrome trim and patterned interiors. The buildings match the scale of Retro-Future City.",
+    "latest": true
+  },
+  {
+    "title": "Retro-Future Homes",
+    "slug": "retro-future-homes",
+    "category": "Realistic 1K and 4K",
+    "description": "Orbit Grove connects pastel homes to a supermarket, a gas station and a neighborhood park. Follow the pink flowering trees down Comet Lane to the pool and rocket slide.",
+    "stats": [
+      "170 models",
+      "1K and 4K textures",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "A sunny suburb with a pool and a rocket playground",
+    "views": [
+      "Park entrance",
+      "Orbit Avenue gas station",
+      "Comet Lane",
+      "Orbit Avenue homes",
+      "Supermarket",
+      "Pool",
+      "Rocket playground",
+      "Neighborhood from above",
+      "Street corner",
+      "Market aisles",
+      "Living room",
+      "Tree lineup"
+    ],
+    "inventory": false,
+    "materials": "PBR surfaces bring together glossy shop trim, pastel interiors and garden foliage. The kit shares a grid with Retro-Future Downtown.",
+    "latest": true
+  },
+  {
+    "title": "Retro-Future Nature",
+    "slug": "retro-future-nature",
+    "category": "Realistic 1K and 4K",
+    "description": "Build a trail from a meadow to a rocky waterfall. Mix conifers and autumn trees with stone arches, cliff sections, water and lookout platforms.",
+    "stats": [
+      "162 models",
+      "1K and 4K textures",
+      "6 views"
+    ],
+    "note": "",
+    "summary": "A forest trail through wildflowers and waterfalls",
+    "views": [
+      "Footbridge and waterfall",
+      "Stone arch",
+      "Autumn woodland",
+      "Forest floor",
+      "Cliffside lake",
+      "Wildflower meadow"
+    ],
+    "inventory": false,
+    "materials": "The PBR materials cover bark, foliage, stone and ground. The landscape pieces fit the 4 m grid used by the retro-future city kits.",
+    "latest": true
   }
 ]

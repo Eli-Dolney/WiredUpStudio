@@ -1,3 +1,22 @@
+const tools = [
+  {
+    title: "LTW Wallpaper",
+    platform: "macOS 13+",
+    href: "https://github.com/Eli-Dolney/ltw-wallpaper",
+    image: "/design/wallpaper.webp",
+    alt: "A synthwave sunset over a glowing blue grid",
+    description: "Turn a video, photo or WebGL scene into a live Mac wallpaper. Pick a different scene for each display from the menu bar.",
+  },
+  {
+    title: "RunForest Engine",
+    platform: "Godot 4.8",
+    href: "https://github.com/Eli-Dolney/RunForest-Engine-",
+    image: "/design/runforest.webp",
+    alt: "A grassy hillside overlooking the forest in Green Valley",
+    description: "Grow a meadow into a forest of 10 million trees with one slider. Explore five landscapes, from snowy woods to redwood groves.",
+  },
+];
+
 const featured = [
   { title: "Table Tanks VR", href: "/games" },
   { title: "Atlas Dragon", href: "/3d-models#atlas-dragon" },
@@ -96,6 +115,24 @@ export default function Hero() {
           </a>
         </nav>
 
+        <section className="projects studio-tools" aria-labelledby="tools-heading">
+          <h2 id="tools-heading">Studio tools</h2>
+          <div className="tool-grid">
+            {tools.map(tool => (
+              <a key={tool.href} href={tool.href} target="_blank" rel="noopener noreferrer">
+                <div className="tool-art">
+                  <img src={tool.image} alt={tool.alt} loading="lazy" />
+                </div>
+                <div className="tool-heading">
+                  <h3>{tool.title}</h3>
+                  <span>{tool.platform}</span>
+                </div>
+                <p>{tool.description}</p>
+                <span className="tool-link">View on GitHub <svg className="arrow" aria-hidden="true"><use href="#arrow" /></svg></span>
+              </a>
+            ))}
+          </div>
+        </section>
         <section className="projects">
           <h2>Featured work</h2>
           <div className="tiles">
