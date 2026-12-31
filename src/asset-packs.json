@@ -3795,8 +3795,7 @@
       "Shop windows at night"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K PBR materials range from riverfront brick to the gilded details of the Basilica. The Godot views include the new Lakes district. Landmarks are approximate recreations.",
-    "latest": true
+    "materials": "The 1K and 4K PBR materials range from riverfront brick to the gilded details of the Basilica. The Godot views include the new Lakes district. Landmarks are approximate recreations."
   },
   {
     "title": "Americana",
@@ -3895,8 +3894,7 @@
       "Shopfronts at dusk"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K PBR sets cover bridge steel, painted timber houses and glass towers. See how the courtyard cafés and shopfronts change after sunset.",
-    "latest": true
+    "materials": "The 1K and 4K PBR sets cover bridge steel, painted timber houses and glass towers. See how the courtyard cafés and shopfronts change after sunset."
   },
   {
     "title": "Greenfall",
@@ -3919,8 +3917,7 @@
       "City from above"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K materials cover cracked pavement, concrete and foliage. The Godot demo adds moss, wind and weather. The model count includes 26 ground pieces.",
-    "latest": true
+    "materials": "The 1K and 4K materials cover cracked pavement, concrete and foliage. The Godot demo adds moss, wind and weather. The model count includes 26 ground pieces."
   },
   {
     "title": "Embermoon",
@@ -3943,8 +3940,7 @@
       "Colony from above"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K textures span volcanic rock, snow and industrial surfaces. The model count includes 50 ground pieces.",
-    "latest": true
+    "materials": "The 1K and 4K textures span volcanic rock, snow and industrial surfaces. The model count includes 50 ground pieces."
   },
   {
     "title": "Pastel Cove",
@@ -3967,8 +3963,7 @@
       "View from the pier"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K textures cover beach sand, stucco and pier decking. The buildings use the same 4 m grid as Neo San Francisco.",
-    "latest": true
+    "materials": "The 1K and 4K textures cover beach sand, stucco and pier decking. The buildings use the same 4 m grid as Neo San Francisco."
   },
   {
     "title": "Tidewick",
@@ -3991,8 +3986,7 @@
       "Potion shop"
     ],
     "inventory": false,
-    "materials": "Wet stone and dark timber catch green and violet light in the harbor scenes. The pack includes 1K and 4K PBR textures.",
-    "latest": true
+    "materials": "Wet stone and dark timber catch green and violet light in the harbor scenes. The pack includes 1K and 4K PBR textures."
   },
   {
     "title": "Science Museum",
@@ -4021,21 +4015,21 @@
       "Living roof"
     ],
     "inventory": false,
-    "materials": "The museum uses 1K and 4K textures. The Godot project adds moving fish, butterflies and garden dinosaurs.",
-    "latest": true
+    "materials": "The museum uses 1K and 4K textures. The Godot project adds moving fish, butterflies and garden dinosaurs."
   },
   {
     "title": "Still Hours",
     "slug": "still-hours",
     "category": "Realistic 1K and 4K",
-    "description": "Wait at an airport gate with no planes in sight, walk past an abandoned birthday party or step onto a suburban street under a painted ceiling. Ten modular environments let you build your own liminal spaces.",
+    "description": "Follow a meadow around a circular hallway, step into a bowling alley under black lights or wait at an airport gate with no planes in sight. Still Hours has grown from 10 to 20 modular environments, with 223 more models for building your own liminal spaces.",
     "stats": [
-      "356 models",
-      "10 environments",
-      "10 views"
+      "579 models",
+      "20 environments",
+      "55 texture sets",
+      "20 views"
     ],
     "note": "",
-    "summary": "An empty airport, a silent play center and an indoor suburb",
+    "summary": "Twenty empty spaces, from a neon bowling alley to a flooded tunnel",
     "views": [
       "Closing Time · shopping mall",
       "Quiet Water · pool",
@@ -4046,11 +4040,22 @@
       "Last Call · airport gate",
       "Last Party · indoor play center",
       "Night Level · parking garage",
-      "Pleasant Court · indoor neighborhood"
+      "Pleasant Court · indoor neighborhood",
+      "League Night · bowling alley",
+      "Long Spring · indoor meadow",
+      "The Green Hour · abandoned mall",
+      "Downstairs · basement",
+      "Spin Cycle · laundromat",
+      "Last Light · skylit hall",
+      "Low Water · flooded tunnels",
+      "Final Days · department store",
+      "Sunday Hills · hillside homes",
+      "Warm Pipes · service tunnels"
     ],
     "inventory": false,
-    "materials": "47 texture sets in 1K and 4K. The Godot scenes use baked lighting to soften shadows along the walls and ceilings.",
-    "latest": true
+    "materials": "1K and 4K textures. Baked lighting gives each space its own atmosphere, from the orange glow of Last Light to the tiled reflections of Quiet Water.",
+    "latest": true,
+    "release": "Updated"
   },
   {
     "title": "North Shore",
@@ -4073,8 +4078,7 @@
       "Port Agate from above"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K materials include frosted trees, ice and basalt cliffs. The model count includes 34 ground pieces.",
-    "latest": true
+    "materials": "The 1K and 4K materials include frosted trees, ice and basalt cliffs. The model count includes 34 ground pieces."
   },
   {
     "title": "Brassgulch",
@@ -4103,8 +4107,7 @@
       "Schoolhouse"
     ],
     "inventory": false,
-    "materials": "PBR textures bring out the contrast between brass machinery, weathered wood and red canyon walls.",
-    "latest": true
+    "materials": "PBR textures bring out the contrast between brass machinery, weathered wood and red canyon walls."
   },
   {
     "title": "Larkspire",
@@ -4127,8 +4130,7 @@
       "Great hall"
     ],
     "inventory": false,
-    "materials": "The PBR materials span pale stone, half-timbered houses and stained glass. The town shares a 4 m grid with Tidewick.",
-    "latest": true
+    "materials": "The PBR materials span pale stone, half-timbered houses and stained glass. The town shares a 4 m grid with Tidewick."
   },
   {
     "title": "Northwoods Bay",
@@ -4151,8 +4153,7 @@
       "Prairie trail"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K materials use bark, foliage and ground scans from Poly Haven and ambientCG. The skies come from Poly Haven.",
-    "latest": true
+    "materials": "The 1K and 4K materials use bark, foliage and ground scans from Poly Haven and ambientCG. The skies come from Poly Haven."
   },
   {
     "title": "Tailfin Flats",
@@ -4175,8 +4176,7 @@
       "City lights beyond the flats"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K textures emphasize patched metal, worn paint and timber. The settlement fits the Retro-Future City and Moscow kits.",
-    "latest": true
+    "materials": "The 1K and 4K textures emphasize patched metal, worn paint and timber. The settlement fits the Retro-Future City and Moscow kits."
   },
   {
     "title": "Retro-Future Moscow",
@@ -4205,8 +4205,7 @@
       "Monorail station"
     ],
     "inventory": false,
-    "materials": "The 1K and 4K PBR materials cover the tiled station halls and illuminated skyline. Buildings share the Retro-Future City grid.",
-    "latest": true
+    "materials": "The 1K and 4K PBR materials cover the tiled station halls and illuminated skyline. Buildings share the Retro-Future City grid."
   },
   {
     "title": "Retro-Future Downtown",
@@ -4235,8 +4234,7 @@
       "Bowling lanes"
     ],
     "inventory": false,
-    "materials": "1K and 4K PBR textures cover the neon marquees, chrome trim and patterned interiors. The buildings match the scale of Retro-Future City.",
-    "latest": true
+    "materials": "1K and 4K PBR textures cover the neon marquees, chrome trim and patterned interiors. The buildings match the scale of Retro-Future City."
   },
   {
     "title": "Retro-Future Homes",
@@ -4265,8 +4263,7 @@
       "Tree lineup"
     ],
     "inventory": false,
-    "materials": "PBR surfaces bring together glossy shop trim, pastel interiors and garden foliage. The kit shares a grid with Retro-Future Downtown.",
-    "latest": true
+    "materials": "PBR surfaces bring together glossy shop trim, pastel interiors and garden foliage. The kit shares a grid with Retro-Future Downtown."
   },
   {
     "title": "Retro-Future Nature",
@@ -4289,8 +4286,7 @@
       "Wildflower meadow"
     ],
     "inventory": false,
-    "materials": "The PBR materials cover bark, foliage, stone and ground. The landscape pieces fit the 4 m grid used by the retro-future city kits.",
-    "latest": true
+    "materials": "The PBR materials cover bark, foliage, stone and ground. The landscape pieces fit the 4 m grid used by the retro-future city kits."
   },
   {
     "title": "LTW Motion 2.1",
@@ -4312,7 +4308,282 @@
       "Carrying a crate"
     ],
     "inventory": false,
-    "latest": true,
     "video": "demo.mp4"
+  },
+  {
+    "title": "Stillwater",
+    "slug": "stillwater",
+    "category": "Realistic 1K and 4K",
+    "summary": "A Minnesota river town with a working lift bridge",
+    "description": "Ride the trolley along Main Street, walk into a brick storefront or look out over the St. Croix from the bluffs. The town extends past the riverfront to an apple orchard and a training airfield.",
+    "stats": [
+      "281 models",
+      "67 texture sets",
+      "18 views"
+    ],
+    "note": "",
+    "views": [
+      "Evening trolley on Main Street",
+      "Autumn on the St. Croix",
+      "Lift bridge approach",
+      "Main Street storefronts",
+      "Hotel entrance",
+      "Hotel whiskey bar",
+      "Club exterior at dusk",
+      "Pool tables and bar",
+      "Rooftop patio",
+      "Hardware store aisles",
+      "Brewing hall",
+      "Brick alley",
+      "School grounds",
+      "Training aircraft",
+      "Apple orchard",
+      "Wooded hills",
+      "Aerial view over town",
+      "Sunset over the river"
+    ],
+    "inventory": false,
+    "materials": "The 227 models and 54 terrain pieces share a 4 m grid with Minneapolis and Northwoods Bay. Textures come in 1K and 4K.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Signpost",
+    "slug": "signpost",
+    "category": "Realistic 1K and 4K",
+    "summary": "Neon shop signs, street posters, decals and graffiti",
+    "description": "Layer flyers over brick, hang neon in a café window or mark a crossing with weathered road signs. The collection includes fictional shop names, concert posters and small patches of grime.",
+    "stats": [
+      "435 models",
+      "2 texture sizes",
+      "8 views"
+    ],
+    "note": "",
+    "views": [
+      "Neon café window",
+      "Shop signs by day",
+      "Shop signs at night",
+      "Painted wall and posters",
+      "Corner storefront",
+      "Road sign lineup",
+      "Weathered lettering",
+      "Poster artwork"
+    ],
+    "inventory": false,
+    "materials": "Artwork comes in 2K and 4K, with 1K and 2K surfaces. The street buildings shown here are scenery for the previews.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Crosstown",
+    "slug": "crosstown",
+    "category": "Realistic 1K and 4K",
+    "summary": "Everyday cars, service vehicles and work trucks",
+    "description": "Fill a city block with commuter traffic, taxis, service vans and utility trucks. Switch from full vehicles with working parts to lighter versions for distant traffic.",
+    "stats": [
+      "16 vehicles",
+      "16 traffic variants",
+      "6 views"
+    ],
+    "note": "",
+    "views": [
+      "Varro Kite sports car",
+      "Full vehicle lineup",
+      "City service vehicles",
+      "Work trucks and vans",
+      "Utility compartments open",
+      "Varro Kite dashboard"
+    ],
+    "inventory": false,
+    "materials": "Choose 1K or 4K textures. Each full vehicle has three levels of detail. Traffic variants have two.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Lived In",
+    "slug": "lived-in",
+    "category": "Realistic 1K and 4K",
+    "summary": "Kitchen clutter, desk supplies and workshop tools",
+    "description": "Leave a coffee cup beside the keyboard, stack pantry goods on a shelf or scatter tools across a bench. Each object can stand on a surface or hang from a wall.",
+    "stats": [
+      "206 models",
+      "5 room themes",
+      "7 views"
+    ],
+    "note": "",
+    "views": [
+      "Office desk",
+      "Full prop collection",
+      "Kitchen shelves",
+      "Living room shelf",
+      "Workshop bench",
+      "Bathroom counter",
+      "Glass bottles and jars"
+    ],
+    "inventory": false,
+    "materials": "Printed labels and book covers use 2K or 4K sheets. Surface textures come in 1K and 2K.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Curbside",
+    "slug": "curbside",
+    "category": "Realistic 1K and 4K",
+    "summary": "Back-alley debris, roadwork barriers and street fixtures",
+    "description": "Dress a sidewalk with a few discarded boxes or place a complete pile of bags and bins in an alley. The set includes 88 individual objects and 13 assembled groups.",
+    "stats": [
+      "101 models",
+      "16 texture sheets",
+      "4 views"
+    ],
+    "note": "",
+    "views": [
+      "Back-alley clutter",
+      "Preassembled groups",
+      "Roadwork barriers and cones",
+      "Discarded packaging"
+    ],
+    "inventory": false,
+    "materials": "Choose 1K, 2K or 4K textures. The worn surfaces include CC0 scans from ambientCG.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Rampart",
+    "slug": "rampart",
+    "category": "Realistic 1K and 4K",
+    "summary": "Armored vehicles, utility trucks and a transport helicopter",
+    "description": "Build a convoy with tracked and wheeled vehicles, a two-seat buggy and a helicopter. Twelve vehicle models come with five supporting props, detailed undersides and movable components.",
+    "stats": [
+      "17 models",
+      "12 vehicles",
+      "6 views"
+    ],
+    "note": "",
+    "views": [
+      "Transport helicopter",
+      "Vehicle lineup",
+      "Woodland tank",
+      "Cargo vehicles",
+      "Launcher truck",
+      "Dune buggy"
+    ],
+    "inventory": false,
+    "materials": "The models use original markings and come with 1K and 4K textures.",
+    "latest": true,
+    "release": "New"
+  },
+  {
+    "title": "Astra City",
+    "slug": "astra-city",
+    "category": "Astra vehicles",
+    "summary": "Vela hatchback and Haven minivan",
+    "description": "Compare a five-door hatchback with a family minivan. Each has a detailed model and a lighter version for background traffic.",
+    "stats": [
+      "2 vehicles",
+      "2 traffic variants",
+      "4 views"
+    ],
+    "note": "",
+    "views": [
+      "Vela hatchback",
+      "Vela rear view",
+      "Haven minivan",
+      "Haven rear view"
+    ],
+    "inventory": false,
+    "materials": "Both cars use the Crosstown material set with 1K textures.",
+    "latest": true,
+    "release": "New",
+    "files": "Editable Blender scenes and FBX exports. The gallery shows previews only."
+  },
+  {
+    "title": "Astra Armor",
+    "slug": "astra-armor",
+    "category": "Astra vehicles",
+    "summary": "Tracked vehicles, support trucks and mobile radar",
+    "description": "Compare the profiles of four tanks, two tracked air defense vehicles and three support vehicles. The collection includes the low-slung Viper and the Horizon radar truck.",
+    "stats": [
+      "9 vehicles",
+      "4 tanks",
+      "9 views"
+    ],
+    "note": "",
+    "views": [
+      "Viper · main battle tank",
+      "Bison · heavy tank",
+      "Lynx · light tank",
+      "Sentinel · main battle tank",
+      "Kestrel · tracked air defense",
+      "Osprey · missile air defense",
+      "Thunder · self-propelled artillery",
+      "Merlin · launcher truck",
+      "Horizon · radar truck"
+    ],
+    "inventory": false,
+    "materials": "The vehicles use 1K textures and separate pivots for posing moving parts.",
+    "latest": true,
+    "release": "New",
+    "files": "Editable Blender scenes and FBX exports. The gallery shows previews only. Separate showroom projects cover Godot, Unity and Unreal Engine."
+  },
+  {
+    "title": "Astra Air",
+    "slug": "astra-air",
+    "category": "Astra vehicles",
+    "summary": "Fighter jets, helicopters and the flying-wing B-2",
+    "description": "Compare the tandem rotors of the Chinook with the swept wings of the Spirit. The set includes four fixed-wing aircraft and two helicopters.",
+    "stats": [
+      "6 aircraft",
+      "4 revised cockpits",
+      "10 views"
+    ],
+    "note": "",
+    "views": [
+      "F-16 Fighting Falcon",
+      "AH-64 Apache",
+      "B-2 Spirit",
+      "CH-47 Chinook",
+      "F-35A Lightning II",
+      "E-3 Sentry",
+      "F-16 Fighting Falcon cockpit",
+      "AH-64 Apache cockpit",
+      "CH-47 Chinook cockpit",
+      "F-35A Lightning II cockpit"
+    ],
+    "inventory": false,
+    "materials": "Version 1.1 includes four revised cockpits. The close-ups show the updated glazing and frames.",
+    "latest": true,
+    "release": "New",
+    "files": "Editable Blender scenes and FBX exports. The gallery shows previews only. Separate showroom projects cover Godot, Unity and Unreal Engine."
+  },
+  {
+    "title": "Astra Air II",
+    "slug": "astra-air-ii",
+    "category": "Astra vehicles",
+    "summary": "Transport aircraft, a tiltrotor and the F-22 Raptor",
+    "description": "Explore a second flight line, from the four-engine Hercules to the V-22 Osprey. The set also includes the Black Hawk, Warthog and Stratofortress.",
+    "stats": [
+      "6 aircraft",
+      "4 revised cockpits",
+      "10 views"
+    ],
+    "note": "",
+    "views": [
+      "V-22 Osprey",
+      "F-22 Raptor",
+      "UH-60 Black Hawk",
+      "A-10 Warthog",
+      "C-130 Hercules",
+      "B-52 Stratofortress",
+      "V-22 Osprey cockpit",
+      "F-22 Raptor cockpit",
+      "UH-60 Black Hawk cockpit",
+      "A-10 Warthog cockpit"
+    ],
+    "inventory": false,
+    "materials": "Version 1.1 includes four revised cockpits. The close-ups show the updated glazing and frames.",
+    "latest": true,
+    "release": "New",
+    "files": "Editable Blender scenes and FBX exports. The gallery shows previews only. Separate showroom projects cover Godot, Unity and Unreal Engine."
   }
 ]

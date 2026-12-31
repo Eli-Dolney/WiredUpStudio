@@ -2,7 +2,6 @@
 import hashlib
 import json
 import re
-from collections import Counter
 from pathlib import Path
 
 from PIL import Image
@@ -12,25 +11,36 @@ images = root / "public/pack-images"
 data = (root / "src/asset-packs.json").read_text(encoding="utf-8")
 assert not re.search(r"[A-Za-z]:[\\/]|file://", data)
 packs = json.loads(data)
-assert Counter(p["category"] for p in packs) == {
-    "City and town": 22, "Transport and industry": 16, "Leisure and outdoors": 35,
-    "Adventure worlds": 42, "Realistic 1K and 4K": 21, "Animation": 1,
-}
-assert sum(p.get("latest", False) for p in packs) == 18
+index = json.loads((root / "src/asset-inventory.json").read_text(encoding="utf8"))
+summary = json.loads((root / "src/asset-summary.json").read_text(encoding="utf8"))
+assert index.keys() == summary.keys() == {p["slug"] for p in packs}
+for slug, rows in index.items():
+    assert rows and len(rows) == len({r[0] for r in rows}) == summary[slug]["count"], slug
+    assert sorted({r[2] for r in rows}) == summary[slug]["types"]
+    for row in rows:
+        assert 3 <= len(row) <= 4 and all(isinstance(s, str) for s in row)
+        assert not any(re.search(r"[A-Za-z]:[\\/]|file://|https?://|@", s) for s in row), slug
 assert len(set(p["slug"] for p in packs)) == len(packs)
 assert len({re.sub(r"\W", "", p["title"].casefold()) for p in packs}) == len(packs)
 workshop = [p for p in packs if "workshopModels" in p]
-assert len(workshop) == 74
 assert len({tuple(sorted(p["workshopModels"])) for p in workshop}) == len(workshop)
 expected = set()
-city_views = {"minneapolis": 20, "neo-san-francisco": 22, "still-hours": 10, "americana": 12, "havana": 14}
+city_views = {"minneapolis": 20, "neo-san-francisco": 22, "still-hours": 20, "americana": 12, "havana": 14}
 assert city_views.keys() <= {p["slug"] for p in packs}
 renders = {}
 for pack in packs:
     slug = pack["slug"]
     assert re.fullmatch(r"[a-z0-9-]+", slug)
     assert pack["title"] and pack["description"] and pack["summary"] and len(pack["stats"]) >= 3
+    assert bool(pack.get("latest")) == (pack.get("release") in ("New", "Updated"))
+    assert pack["views"], slug
+    for stat in pack["stats"]:
+        if stat.endswith(" views"):
+            assert stat == f'{len(pack["views"])} views', slug
+        if stat.endswith(" models"):
+            assert stat == f'{len(index[slug])} models', slug
     if "workshopModels" in pack:
+        assert pack["workshopModels"] == [r[0] for r in index[slug]]
         assert len(set(pack["workshopModels"])) == len(pack["workshopModels"]) == 16
         assert len(pack["views"]) in (3, 4, 5) and pack["views"][-1].startswith("Mini golf")
         assert not pack["inventory"]
@@ -41,11 +51,9 @@ for pack in packs:
         assert len(pack["views"]) == city_views[slug]
         assert pack["category"] == "Realistic 1K and 4K" and pack["materials"]
         assert not pack["inventory"]
-    elif pack.get("latest"):
-        assert pack["category"] == "Realistic 1K and 4K" and pack["materials"]
-        assert len(pack["views"]) in (6, 12) and not pack["inventory"]
-    else:
-        assert len(pack["views"]) == {"beach": 5, "retro-future": 12}.get(slug, 6)
+    elif pack.get("materials"):
+        assert not pack["inventory"]
+    elif pack["category"] != "Animation":
         assert pack["inventory"] == (slug not in {"beach", "cinderworks"})
     assert all(pack["views"]) and len(set(pack["views"])) == len(pack["views"])
     base = images / slug
@@ -72,4 +80,4 @@ for path in expected:
         assert image.format == "WEBP" and not image.is_animated, path
         assert not {"exif", "xmp"} & image.info.keys(), path
         image.load()
-print(f"Verified {len(packs)} packs, {len(expected)} WebP images and one MP4 demo.")
+print(f"Verified {len(packs)} packs, {sum(map(len, index.values()))} entries, {len(expected)} WebP images and one MP4 demo.")
