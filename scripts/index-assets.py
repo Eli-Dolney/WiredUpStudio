@@ -70,6 +70,10 @@ def inventory(slug, path):
                 kind = "Props"
             if slug == "rampart" and name.startswith("SM_"):
                 kind = "Props"
+            if (slug == "big-air" and group == "Monsters") or (slug == "ironwood" and name == "ServiceTug"):
+                kind = "Vehicles"
+            if slug == "paws-paths" and group == "Pets":
+                kind = "Characters & animals"
             entry = [name, group, kind]
             if columns[2] in ("description", "what", "what_it_is") and row[2].strip():
                 entry.append(" ".join(row[2].split()))

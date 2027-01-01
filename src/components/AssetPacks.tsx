@@ -15,7 +15,7 @@ const kinds = [...new Set(Object.values(counts).flatMap(entry => entry.types))].
 const styles = ["Realistic", "Low-poly", "Animation"];
 const style = (p: Pack) => p.video ? "Animation" : ["Realistic 1K and 4K", "Astra vehicles"].includes(p.category) ? "Realistic" : "Low-poly";
 const styleLabel = (p: Pack) => p.video ? "Godot 4.8" : style(p) === "Low-poly" ? "Low-poly" : "";
-const featuredOrder = ["stillwater", "still-hours", "crosstown", "lived-in", "signpost", "curbside", "astra-air-ii", "astra-city", "astra-air", "rampart", "astra-armor", "ltw-motion", "neo-san-francisco", "minneapolis", "greenfall", "embermoon"];
+const featuredOrder = ["ironwood", "stormwatch", "take-two", "big-air", "paws-paths", "stillwater", "still-hours", "crosstown", "lived-in", "signpost", "curbside", "astra-air-ii", "astra-city", "astra-air", "rampart", "astra-armor", "ltw-motion", "neo-san-francisco", "minneapolis", "greenfall", "embermoon"];
 function priority(pack: Pack) {
   const i = featuredOrder.indexOf(pack.slug);
   return (pack.latest ? 0 : featuredOrder.length + 1) + (i < 0 ? featuredOrder.length : i);
@@ -209,14 +209,14 @@ function Catalog() {
   useEffect(() => {
     if (ready && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
   }, [ready]);
-  const featured = packs.find(pack => pack.slug === "stillwater")!;
+  const featured = packs.find(pack => pack.slug === "stormwatch")!;
   const select = (key: "type" | "style" | "category", options: string[], label: string) =>
     <select aria-label={label} value={f[key]} onChange={e => change({ [key]: e.target.value })}>
       <option value="">All {label}</option>{options.map(value => <option key={value}>{value}</option>)}
     </select>;
   return <>
     <section className="packs-intro">
-      <img src={image(featured, featured.views.length - 1)} alt={alt(featured, featured.views.length - 1)} fetchPriority="high" />
+      <img src={image(featured, 0)} alt={alt(featured, 0)} fetchPriority="high" />
       <div>
         <p className="kicker">Wired Up Studios / 3D</p>
         <h1 className="display">Asset <span>Library</span></h1>

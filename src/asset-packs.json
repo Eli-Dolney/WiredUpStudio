@@ -4585,5 +4585,158 @@
     "latest": true,
     "release": "New",
     "files": "Editable Blender scenes and FBX exports. The gallery shows previews only. Separate showroom projects cover Godot, Unity and Unreal Engine."
+  },
+  {
+    "title": "Ironwood Motor Pool",
+    "slug": "ironwood",
+    "category": "Realistic 1K and 4K",
+    "description": "Follow the turn from the gate into Bay 03. Open the shutter, inspect the recovery winch on the yard tractor or set up a brake service bench for the night shift.",
+    "stats": [
+      "197 models",
+      "22 PBR sets",
+      "22 moving parts",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "A drive-through military workshop, service tug and vehicle yard",
+    "views": [
+      "Bay 03 and the workshop",
+      "Service tug with recovery winch",
+      "Cargo truck outside the bay · Rampart preview",
+      "Woodland armor · Rampart preview",
+      "Service bench",
+      "Night shift in the rain",
+      "Gatehouse and approach",
+      "Motor pool with the optional fleet",
+      "Brake rotor and socket set",
+      "Yard layout",
+      "Gate verge",
+      "After hours"
+    ],
+    "inventory": false,
+    "materials": "1K and 4K surfaces include worn concrete, painted steel and broken aggregate. Tire marks follow the bend through the yard. Rain and reflections run in the Godot demo.",
+    "latest": true,
+    "release": "New",
+    "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. The service tug is included. The tanks, trucks and helicopter shown come from the separate Rampart and Astra Armor collections. This gallery is for previews only."
+  },
+  {
+    "title": "Stormwatch",
+    "slug": "stormwatch",
+    "category": "Realistic 1K and 4K",
+    "description": "Approach the station on a mountain road, cross the skywalk and restore power during a snowstorm. The tracked carrier has a curved blade, individual track shoes and a pair of equipment cases.",
+    "stats": [
+      "178 models",
+      "21 PBR sets",
+      "9 moving parts",
+      "12 views"
+    ],
+    "note": "",
+    "summary": "An alpine observatory, radar dome and tracked snowplow",
+    "views": [
+      "Observatory on the ridge",
+      "Summit carrier and snow blade",
+      "Alpine approach",
+      "Forecast room",
+      "Radar service platform",
+      "Instrument bench",
+      "Probe case",
+      "Track shoes and rollers",
+      "Skywalk",
+      "Backup power",
+      "Remote weather post",
+      "Snowstorm at night"
+    ],
+    "inventory": false,
+    "materials": "1K and 4K surfaces cover painted siding, snow, rock and loose scree. The Godot demo adds the surrounding mountains, wind and blowing snow.",
+    "latest": true,
+    "release": "New",
+    "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. This gallery is for previews only."
+  },
+  {
+    "title": "Take Two",
+    "slug": "take-two",
+    "category": "Leisure and outdoors",
+    "description": "Stage a detective story on a city street, move the crew to a lunar outpost or build a pirate ship on the same soundstage. Track the camera along a dolly and look behind the scenery.",
+    "stats": [
+      "200 models",
+      "3 sets",
+      "12 rigged characters",
+      "8 views"
+    ],
+    "note": "",
+    "summary": "A low-poly film studio with three interchangeable sets",
+    "views": [
+      "On set",
+      "Detective street",
+      "Port Luna",
+      "The quarterdeck",
+      "Clapperboard and script",
+      "Cast and crew",
+      "Studio lot",
+      "Behind the flats"
+    ],
+    "inventory": false,
+    "materials": "The cast and crew share ten animation clips. Mix cameras, lights, props and flats across the three sets.",
+    "latest": true,
+    "release": "New",
+    "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. This gallery is for previews only."
+  },
+  {
+    "title": "Big Air",
+    "slug": "big-air",
+    "category": "Leisure and outdoors",
+    "description": "Line up eight monster trucks, lay out a jump course and take the show from daylight into the evening. The pit lane has space for crews and spare gear.",
+    "stats": [
+      "144 models",
+      "8 monster trucks",
+      "10 rigged people",
+      "7 views"
+    ],
+    "note": "",
+    "summary": "Monster trucks, a pit lane and a county fair arena",
+    "views": [
+      "Riptide at the line",
+      "Under the lights",
+      "Pit lane",
+      "County fair arena",
+      "Starting grid",
+      "Finish line",
+      "Grandstand"
+    ],
+    "inventory": false,
+    "materials": "The trucks, track pieces and fairground props share a low-poly palette. The pack includes 101 moving components.",
+    "latest": true,
+    "release": "New",
+    "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. This gallery is for previews only."
+  },
+  {
+    "title": "Paws & Paths",
+    "slug": "paws-paths",
+    "category": "Leisure and outdoors",
+    "description": "Meet Maple in the garden, greet visitors at the adoption desk or guide the dogs through hoops and over ramps. The collection includes seven dogs, five cats and eight people.",
+    "stats": [
+      "132 models",
+      "7 dogs",
+      "5 cats",
+      "9 views"
+    ],
+    "note": "",
+    "summary": "A pet adoption center, garden trails and an agility course",
+    "views": [
+      "Meet Maple",
+      "Window seat",
+      "Adoption day",
+      "Garden trail",
+      "New friends",
+      "Welcome desk",
+      "Agility course",
+      "Class photo",
+      "Paw Street"
+    ],
+    "inventory": false,
+    "materials": "Mix shelter furnishings, trail pieces and agility equipment with the animated low-poly animals.",
+    "latest": true,
+    "release": "New",
+    "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. This gallery is for previews only."
   }
 ]

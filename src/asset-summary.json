@@ -145,5 +145,10 @@
 "astra-city":{"count":4,"types":["Vehicles"],"digest":"de18885200fab8693351ac717fb17ccb5a868fde5ffb44247b223a804c3f8428"},
 "astra-armor":{"count":9,"types":["Vehicles"],"digest":"efd07fb3d34b0a1e1b134e4d50c5366855aa38b7c7e06e4042342bee7fc7d2ac"},
 "astra-air":{"count":6,"types":["Vehicles"],"digest":"2140f967c741954e671782b397720b477381cb323152ced9d21f55f0d10c4112"},
-"astra-air-ii":{"count":6,"types":["Vehicles"],"digest":"d9dc3b523f3c8f7ade7a47650b145cf6c38a8791f221f899d77bb0d58d35cbec"}
+"astra-air-ii":{"count":6,"types":["Vehicles"],"digest":"d9dc3b523f3c8f7ade7a47650b145cf6c38a8791f221f899d77bb0d58d35cbec"},
+"ironwood":{"count":197,"types":["Environments","Props","Vehicles"],"digest":"4f3f3d6754c5117a1736b182ef14970e9dcbfaec35075702d5d6bdaacae4731b"},
+"stormwatch":{"count":178,"types":["Environments","Props","Vehicles"],"digest":"f90824b832801a3ee1b10461460e02b4b0fafa707b7b1d4aa4c01df93365f759"},
+"take-two":{"count":200,"types":["Characters & animals","Environments","Props","Vehicles"],"digest":"9daa2d971712d722ce18d1360410dc0ac10a943db2cf72f414f2ee58387ba9cf"},
+"big-air":{"count":144,"types":["Characters & animals","Environments","Props","Vehicles"],"digest":"2f157f444b5f9ba76a99039b02c380f39e4d1a881f6cc64bc697eab51809ff75"},
+"paws-paths":{"count":132,"types":["Characters & animals","Environments","Props","Vehicles"],"digest":"568071cacb77582e024bba76f85e43ae90d106208e2849b446cb28f0026dd3b7"}
 }
