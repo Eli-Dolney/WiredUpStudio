@@ -4713,9 +4713,9 @@
     "title": "Paws & Paths",
     "slug": "paws-paths",
     "category": "Leisure and outdoors",
-    "description": "Meet Maple in the garden, greet visitors at the adoption desk or guide the dogs through hoops and over ramps. The collection includes seven dogs, five cats and eight people.",
+    "description": "Meet Maple at the garden gate, find Socks on the windowsill and watch Juniper jump through the hoop. The shelter includes seven dogs, five cats and eight people, with an adoption desk, garden trails and an agility course.",
     "stats": [
-      "132 models",
+      "133 models",
       "7 dogs",
       "5 cats",
       "9 views"
@@ -4723,18 +4723,18 @@
     "note": "",
     "summary": "A pet adoption center, garden trails and an agility course",
     "views": [
-      "Meet Maple",
-      "Window seat",
+      "Maple at the gate",
+      "Socks on the windowsill",
       "Adoption day",
       "Garden trail",
-      "New friends",
-      "Welcome desk",
-      "Agility course",
-      "Class photo",
+      "Pepper and the puppy house",
+      "Adoption desk",
+      "Juniper in the agility ring",
+      "All twelve pets",
       "Paw Street"
     ],
     "inventory": false,
-    "materials": "Mix shelter furnishings, trail pieces and agility equipment with the animated low-poly animals.",
+    "materials": "The low-poly pets share a palette with the shelter and garden props. Each pet has eight animation clips. The Godot demo adds a guided game of fetch and a looping agility run.",
     "latest": true,
     "release": "New",
     "files": "Includes editable Blender scenes, FBX exports, a CSV inventory and a Godot demo. This gallery is for previews only."

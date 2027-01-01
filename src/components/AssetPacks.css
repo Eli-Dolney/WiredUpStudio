@@ -66,7 +66,15 @@ video.pack-main { cursor: auto; }
 .pack-thumbs-grid:has(> :nth-child(22)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .pack-thumbs-grid button { width: 100%; }
 .pack-thumbs button { flex: 1; min-width: 0; aspect-ratio: 16/10; background: var(--panel); border: 2px solid transparent; min-height: 44px; }
-.pack-thumbs button[aria-pressed=true], .pack-thumbs button:hover { border-color: var(--color-volt); }
+.pack-thumbs button[aria-pressed=true] { border-color: var(--color-volt); }
+@media (hover: hover) {
+  .pack-thumbs button[aria-pressed=false]:hover { border-color: color-mix(in srgb, var(--color-muted) 50%, transparent); }
+}
+.pack-thumbs button:focus-visible { outline: 2px dashed var(--ink); outline-offset: 2px; }
+.pack-thumbs-grid:has(> :nth-child(9):last-child) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 640px) {
+  .pack-thumbs.pack-thumbs-grid:has(> :nth-child(9):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .pack-caption { font: 12px var(--font-mono); color: var(--color-muted); flex-wrap: wrap; }
 .pack-caption a { padding-block: 8px; }
 .pack-gallery dialog { margin: auto; width: min(96vw,1920px); max-height: 96dvh; background: var(--panel); color: var(--ink); }
