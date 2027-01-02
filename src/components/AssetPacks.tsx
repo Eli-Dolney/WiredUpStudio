@@ -15,7 +15,11 @@ const kinds = [...new Set(Object.values(counts).flatMap(entry => entry.types))].
 const styles = ["Realistic", "Low-poly", "Animation"];
 const style = (p: Pack) => p.video ? "Animation" : ["Realistic 1K and 4K", "Astra vehicles"].includes(p.category) ? "Realistic" : "Low-poly";
 const styleLabel = (p: Pack) => p.video ? "Godot 4.8" : style(p) === "Low-poly" ? "Low-poly" : "";
-const featuredOrder = ["ironwood", "stormwatch", "take-two", "big-air", "paws-paths", "stillwater", "still-hours", "crosstown", "lived-in", "signpost", "curbside", "astra-air-ii", "astra-city", "astra-air", "rampart", "astra-armor", "ltw-motion", "neo-san-francisco", "minneapolis", "greenfall", "embermoon"];
+const featuredOrder = [
+  "retro-future-paris", "high-orbit", "wildroot", "eastwind",
+  "four-walls", "pawprint", "coldwatch", "redreach",
+  "lutetia", "retro-future-atomic", "far-reach", "roofline",
+  "ironwood", "stormwatch", "take-two", "big-air", "paws-paths", "stillwater", "still-hours", "crosstown", "lived-in", "signpost", "curbside", "astra-air-ii", "astra-city", "astra-air", "rampart", "astra-armor", "ltw-motion", "neo-san-francisco", "minneapolis", "greenfall", "embermoon"];
 function priority(pack: Pack) {
   const i = featuredOrder.indexOf(pack.slug);
   return (pack.latest ? 0 : featuredOrder.length + 1) + (i < 0 ? featuredOrder.length : i);
@@ -29,7 +33,7 @@ const words = (s: string) => s.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/_/g,
 const normalize = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 const tokens = (s: string) => normalize(s).split(" ").filter(Boolean);
 const matches = (text: string, terms: string[]) => terms.every(word => text.includes(word));
-const title = (r: Row) => words(r[0].replace(/^(SM|SK|BLD|VEH)_/, "").replace(/^(CB|LI|Chr|Ani|Veh|Bld|Env|Prop|Still|NShore|PCove|EM|GF|TF|SF)_/, ""));
+const title = (r: Row) => words(r[0].replace(/^(SM|SK|BLD|VEH)_/, "").replace(/^(CB|LI|Chr|Ani|Veh|Bld|Env|Prop|Still|NShore|PCove|EM|GF|TF|SF|CW|FR|FW|HO|LU|RR|RA|RP|RL|WR)_/, ""));
 const rooms = new Map(packs.find(p => p.slug === "still-hours")!.views.map((caption, i) =>
   [caption.split(" · ")[0].replace(/^The /, "").replaceAll(" ", ""), i]));
 const itemId = (item: Item) => "entry-" + item.pack.slug + "-" + encodeURIComponent(item.row[0]);
@@ -209,7 +213,7 @@ function Catalog() {
   useEffect(() => {
     if (ready && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
   }, [ready]);
-  const featured = packs.find(pack => pack.slug === "stormwatch")!;
+  const featured = catalog[0];
   const select = (key: "type" | "style" | "category", options: string[], label: string) =>
     <select aria-label={label} value={f[key]} onChange={e => change({ [key]: e.target.value })}>
       <option value="">All {label}</option>{options.map(value => <option key={value}>{value}</option>)}

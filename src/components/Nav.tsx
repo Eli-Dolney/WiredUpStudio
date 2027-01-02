@@ -107,6 +107,7 @@ const menus = [
         title: "Browse asset packs",
         href: "/asset-packs",
       },
+      { group: "Latest releases", title: "What’s new", href: "/asset-packs?view=new" },
       { group: "Downloads", title: "Model library", href: "/3d-models" },
     ],
   },

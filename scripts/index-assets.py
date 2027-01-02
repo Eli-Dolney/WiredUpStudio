@@ -53,6 +53,43 @@ def classify(name, group):
     return "Props"
 
 
+# These inventories mix scenery, loose props and vehicles in the same folders.
+SCENERY = {
+    "coldwatch": {"Structure", "Perimeter", "Doors", "Radomes"},
+    "far-reach": {"Asteroids", "Ground", "Planets", "Plants", "Rocks", "Ruins", "Trees"},
+    "four-walls": {"Building"},
+    "high-orbit": {"Inside_Corridors", "Inside_Rooms", "Outside_Hull", "Spin_Ring"},
+    "lutetia": {"Ground_Floor", "Landmarks", "Old_Houses", "Roofs", "Stone_Floors", "Streets", "Whole_Houses"},
+    "redreach": {"Cliffs_and_mesas", "Connectors", "Greenhouses", "Ground", "Habitats", "Landing_pad", "Rocks"},
+    "retro-future-paris": {"Capsule", "Ground", "Iron", "Landmark", "Stone"},
+}
+
+
+def pack_kind(slug, name, group):
+    if slug == "eastwind":
+        return "Vehicles" if name.startswith("VEH_") else "Props"
+    if name in {"SM_HO_Robot_Arm", "SM_HO_Floor_Trolley", "SM_RA_Floor_Vac", "SM_RP_Air_Taxi_Stand"}:
+        return "Props"
+    if name == "SM_RA_Group_Robot_Workshop":
+        return "Environments"
+    if slug == "wildroot" or group in SCENERY.get(slug, ()):
+        return "Environments"
+    if slug == "high-orbit":
+        if group == "Ships" and name not in {"SM_HO_Boarding_Stairs", "SM_HO_Relay_Satellite"}:
+            return "Vehicles"
+        if name.startswith("SM_HO_Freighter_"):
+            return "Vehicles"
+    if slug == "retro-future-paris" and group == "Transport":
+        return "Environments" if name.startswith(("SM_RP_Station_", "SM_RP_Viaduct_")) else "Vehicles"
+    if slug == "redreach" and (group == "Vehicles" or name.startswith(("SM_RR_Lander_", "SM_RR_Drop_Pod"))):
+        return "Vehicles"
+    if slug == "retro-future-atomic" and name.startswith("SM_RA_Robot_"):
+        return "Characters & animals" if name.split("_")[-1] in {"Hound", "Porter", "Tinker", "Warden"} else "Props"
+    if slug == "roofline":
+        return "Props"
+    return classify(name, group)
+
+
 def inventory(slug, path):
     with path.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.reader(stream)
@@ -64,8 +101,11 @@ def inventory(slug, path):
             if not row:
                 continue
             name = row[0].strip()
+            if slug == "pawprint" and columns[1] == "description":
+                entries.append(["SK_" + name, "Animals", "Characters & animals", row[1].strip()])
+                continue
             group = row[1].strip() if columns[1] in ("group", "category", "folder", "type") else "Vehicles"
-            kind = classify(name, group)
+            kind = pack_kind(slug, name, group)
             if slug in ("signpost", "curbside", "lived-in"):
                 kind = "Props"
             if slug == "rampart" and name.startswith("SM_"):
