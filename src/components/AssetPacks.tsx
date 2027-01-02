@@ -27,7 +27,9 @@ function priority(pack: Pack) {
 const catalog = [...packs].sort((a, b) => priority(a) - priority(b));
 const total = Object.values(counts).reduce((n, s) => n + s.count, 0);
 const number = (n: number) => n.toLocaleString("en-US");
-const image = (pack: Pack, name: string | number) => `/pack-images/${pack.slug}/${name}.webp`;
+const image = (pack: Pack, name: string | number) => pack.workshopModels
+  ? `/workshop/Art/${pack.slug}/${String(name).startsWith("1") ? "Lineup" : "Course"}.jpg`
+  : `/pack-images/${pack.slug}/${name}.webp`;
 const alt = (pack: Pack, index: number) => `${pack.title} — ${pack.views[index]}`;
 const words = (s: string) => s.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/_/g, " ");
 const normalize = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -148,7 +150,7 @@ function Inventory({ pack }: { pack: Pack }) {
   const terms = tokens(q);
   const rows = (index?.[pack.slug] ?? []).filter(item =>
     q === selected ? item.row[0] === selected : matches(item.text, terms));
-  const size = 16;
+  const size = pack.workshopModels ? 18 : 16;
   useEffect(() => {
     if (index && location.hash === "#inventory") document.getElementById("inventory")?.scrollIntoView({ behavior: "instant" });
   }, [index]);
@@ -228,6 +230,11 @@ function Catalog() {
       </div>
       <a href={`/asset-packs/${featured.slug}`}>{featured.title} ↗</a>
     </section>
+    <nav className="workshop-nav" aria-label="Workshop collections">
+      <a href="/mini-golf-assets">74 mini golf kits ↗</a>
+      <a href="/game-sound-effects">Sound effects ↗</a>
+      <a href="/game-vfx">FX Lab ↗</a>
+    </nav>
     <section aria-label="Browse asset packs" id="browse">
       <div className="asset-tabs" role="group" aria-label="Browse by">
         {Object.entries(modes).map(([key,label]) =>
@@ -257,7 +264,7 @@ function Catalog() {
             {visible.slice(start,start+size).map((pack, i) =>
               <li key={pack.slug} id={pack.slug} className={pack.workshopModels ? "workshop-pack" : undefined}>
                 <a className="pack-card" href={`/asset-packs/${pack.slug}${filterUrl(f)}`}>
-                  {pack.release && <span className="asset-badge">{pack.release}</span>}
+                  {!pack.workshopModels && pack.release && <span className="asset-badge">{pack.release}</span>}
                   <img src={image(pack, "cover")} width="768" height={pack.workshopModels ? 480 : 432} alt={alt(pack, 0)}
                     loading={i < 3 ? "eager" : "lazy"} decoding="async" />
                   <div>
@@ -292,7 +299,10 @@ function Gallery({ pack }: { pack: Pack }) {
     if (event.key === "ArrowLeft") step(-1);
     if (event.key === "ArrowRight") step(1);
   }}>
-    {showVideo && pack.video ?
+    {showVideo && pack.workshopModels ?
+      <video className="pack-main" autoPlay controls playsInline loop poster={`/workshop/Art/${pack.slug}/Motion.jpg`}
+        src={`/workshop/Art/${pack.slug}/Motion.mp4`} aria-label={pack.title+" motion and sound"} />
+    : showVideo && pack.video ?
       <video className="pack-main" preload="none" controls playsInline poster={image(pack, 0)}
         src={`/pack-images/${pack.slug}/${pack.video}`} aria-label={pack.title + " movement demo"} />
     : <button className="pack-main" aria-label={`Enlarge ${pack.views[index]}`} onClick={() => dialog.current?.showModal()}>
@@ -306,13 +316,15 @@ function Gallery({ pack }: { pack: Pack }) {
         <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6 3v18l15-9z" /></svg>
         Demo
       </button>}
+      {pack.workshopModels && <button className="pack-demo" aria-pressed={showVideo} onClick={() => select(-1)}>
+        <span aria-hidden="true">▶</span>Motion &amp; sound</button>}
       {pack.views.map((view, i) =>
         <button key={view} aria-pressed={selected === i} onClick={() => select(i)}>
           <img src={image(pack, i ? i + "-thumb" : "cover")} alt={view} />
         </button>
       )}
     </div>
-    <div className="pack-caption">{showVideo ? <span>Motion demo · 17 seconds · Silent</span> : caption}
+    <div className="pack-caption">{showVideo ? <span>{pack.workshopModels ? "In Godot · Animation with sound" : "Motion demo · 17 seconds · Silent"}</span> : caption}
       {pack.inventory && <a href={image(pack, "inventory")} target="_blank" rel="noreferrer">View all pieces ↗</a>}
     </div>
     <dialog ref={dialog} aria-label={pack.title + " gallery"} onClick={event => {
@@ -343,6 +355,8 @@ function Detail({ pack }: { pack: Pack }) {
         <p className="pack-category">{pack.workshopModels && workshop + " / "}{pack.category}{styleLabel(pack) && " / " + styleLabel(pack)}</p>
         <h1>{pack.title}</h1>
         <p>{pack.description}</p>
+        {!pack.workshopModels && <p>Gallery preview</p>}
+        {pack.workshopModels && <p>Gallery preview · <a href="/mini-golf-assets">All 74 course kits ↗</a></p>}
         <a className="inventory-link" href="#inventory">Browse {counts[pack.slug].count} entries ↓</a>
       </div>
       <Gallery pack={pack} />
@@ -381,13 +395,19 @@ function Detail({ pack }: { pack: Pack }) {
       </div>
     </section>}
     <Inventory pack={pack} />
+    <nav className="workshop-nav" aria-label="Related packs">
+      <strong>Related packs</strong>
+      {packs.filter(other => other.category === pack.category && other.slug !== pack.slug).slice(0, 3).map(other =>
+        <a key={other.slug} href={"/asset-packs/" + other.slug}>{other.title} ↗</a>)}
+      <a href="/asset-packs">All packs ↗</a>
+    </nav>
   </article>;
 }
 
 export default function AssetPacks({ slug }: { slug: string }) {
   const pack = packs.find(item => item.slug === slug);
   useEffect(() => {
-    document.title = (pack?.title ?? (slug ? "Pack not found" : "3D Asset Library")) + " · Wired Up Studios";
+    if (!document.querySelector("link[rel=canonical]")) document.title = (pack?.title ?? (slug ? "Pack not found" : "3D Asset Library")) + " · Wired Up Studios";
   }, [pack, slug]);
   return <div className="container-page packs-page">
     {!slug ? <Catalog /> : pack ? <Detail pack={pack} /> :

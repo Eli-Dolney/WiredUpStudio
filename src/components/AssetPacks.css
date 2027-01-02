@@ -194,3 +194,25 @@ body:has(.pack-gallery dialog[open]) { overflow: hidden; }
   .asset-pages input { width: 55px; }
   .asset-status { font-size: 11px; flex-wrap: wrap; gap: 0 10px; }
 }
+
+.workshop-nav, .workshop-actions {display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; font:500 14px/1.35 var(--font-mono); color:var(--accent)}
+.workshop-nav {border-bottom:1px solid currentColor; padding:20px 0; justify-content:space-between}
+.workshop-actions {margin-top:20px; gap:10px}
+.workshop-actions a {display:inline-block; border:1px solid var(--accent); padding:12px 14px; border-radius:7px}
+.workshop-actions a:first-child {background:var(--accent); color:var(--on)}
+.workshop-actions a:hover, .workshop-nav a:hover, .model-target:hover>span:last-child {text-decoration:underline;text-underline-offset:4px}
+.workshop-pack .pack-main {aspect-ratio:4/3}
+.workshop-pack video.pack-main {background:#141618; object-fit:contain}
+.workshop-pack .pack-thumbs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:430px}
+.workshop-pack .pack-thumbs button {aspect-ratio:5/3; min-width:0}
+.workshop-pack .pack-thumbs button.pack-demo {border:1px solid var(--accent);border-radius:6px;font-size:11px}
+.workshop-pack .pack-thumbs button.pack-demo[aria-pressed=true] {background:var(--accent);color:var(--on)}
+.workshop-pack .pack-card img {object-fit:cover; aspect-ratio:4/3;height:auto}
+.workshop-pack .asset-list a.model-target {display:grid;grid-template-columns:minmax(0, 2fr) minmax(110px, 1fr) auto;gap:12px}
+.model-target>span:last-child {color:var(--accent);font:500 13px/1.4 var(--font-mono)}
+@media(max-width:650px) {
+ .workshop-pack .asset-list a.model-target {grid-template-columns:minmax(0, 1fr) auto}
+ .model-target .asset-type {display:none}
+ .workshop-actions a{font-size:12px;padding:10px}
+ .workshop-nav {font-size:12px}
+}

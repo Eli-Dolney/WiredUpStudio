@@ -1,0 +1,330 @@
+[
+  {
+    "title": "Rime lance",
+    "id": "RimeLance",
+    "summary": "Faceted ice lance with a wake of frozen needles",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "RimeLance_Draw",
+      "RimeLance_Cast",
+      "RimeLance_Cancel",
+      "RimeLance_Steel_1",
+      "RimeLance_Steel_2",
+      "RimeLance_Steel_3",
+      "RimeLance_Stone_1",
+      "RimeLance_Stone_2",
+      "RimeLance_Stone_3",
+      "RimeLance_Water_1",
+      "RimeLance_Water_2",
+      "RimeLance_Water_3"
+    ]
+  },
+  {
+    "title": "Cinder heart",
+    "id": "CinderHeart",
+    "summary": "Turbulent fireball, ember spiral and a rising plume",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "CinderHeart_Draw",
+      "CinderHeart_Cast",
+      "CinderHeart_Cancel",
+      "CinderHeart_Steel_1",
+      "CinderHeart_Steel_2",
+      "CinderHeart_Steel_3",
+      "CinderHeart_Stone_1",
+      "CinderHeart_Stone_2",
+      "CinderHeart_Stone_3",
+      "CinderHeart_Water_1",
+      "CinderHeart_Water_2",
+      "CinderHeart_Water_3"
+    ]
+  },
+  {
+    "title": "Chain arc",
+    "id": "ChainArc",
+    "summary": "Forked lightning with staggered return strokes",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "ChainArc_Draw",
+      "ChainArc_Cast",
+      "ChainArc_Cancel",
+      "ChainArc_Steel_1",
+      "ChainArc_Steel_2",
+      "ChainArc_Steel_3",
+      "ChainArc_Stone_1",
+      "ChainArc_Stone_2",
+      "ChainArc_Stone_3",
+      "ChainArc_Water_1",
+      "ChainArc_Water_2",
+      "ChainArc_Water_3"
+    ]
+  },
+  {
+    "title": "Event horizon",
+    "id": "EventHorizon",
+    "summary": "Inward spiral and a collapsing gravity well",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "EventHorizon_Draw",
+      "EventHorizon_Cast",
+      "EventHorizon_Cancel",
+      "EventHorizon_Steel_1",
+      "EventHorizon_Steel_2",
+      "EventHorizon_Steel_3",
+      "EventHorizon_Stone_1",
+      "EventHorizon_Stone_2",
+      "EventHorizon_Stone_3",
+      "EventHorizon_Water_1",
+      "EventHorizon_Water_2",
+      "EventHorizon_Water_3"
+    ]
+  },
+  {
+    "title": "Briar snare",
+    "id": "BriarSnare",
+    "summary": "Winding vines with leaf bursts and thorns",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "BriarSnare_Draw",
+      "BriarSnare_Cast",
+      "BriarSnare_Cancel",
+      "BriarSnare_Steel_1",
+      "BriarSnare_Steel_2",
+      "BriarSnare_Steel_3",
+      "BriarSnare_Stone_1",
+      "BriarSnare_Stone_2",
+      "BriarSnare_Stone_3",
+      "BriarSnare_Water_1",
+      "BriarSnare_Water_2",
+      "BriarSnare_Water_3"
+    ]
+  },
+  {
+    "title": "Sun seal",
+    "id": "SunSeal",
+    "summary": "Rotating gold sigil with a radial flare",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "SunSeal_Draw",
+      "SunSeal_Cast",
+      "SunSeal_Cancel",
+      "SunSeal_Steel_1",
+      "SunSeal_Steel_2",
+      "SunSeal_Steel_3",
+      "SunSeal_Stone_1",
+      "SunSeal_Stone_2",
+      "SunSeal_Stone_3",
+      "SunSeal_Water_1",
+      "SunSeal_Water_2",
+      "SunSeal_Water_3"
+    ]
+  },
+  {
+    "title": "Fault line",
+    "id": "FaultLine",
+    "summary": "Ballistic stone cluster, grit and a ground fracture",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "FaultLine_Draw",
+      "FaultLine_Cast",
+      "FaultLine_Cancel",
+      "FaultLine_Steel_1",
+      "FaultLine_Steel_2",
+      "FaultLine_Steel_3",
+      "FaultLine_Stone_1",
+      "FaultLine_Stone_2",
+      "FaultLine_Stone_3",
+      "FaultLine_Water_1",
+      "FaultLine_Water_2",
+      "FaultLine_Water_3"
+    ]
+  },
+  {
+    "title": "Tidal bloom",
+    "id": "TidalBloom",
+    "summary": "Twin water helixes, droplets and a splash crown",
+    "pack": "Spellbound",
+    "folder": "Spellbound",
+    "cues": [
+      "TidalBloom_Draw",
+      "TidalBloom_Cast",
+      "TidalBloom_Cancel",
+      "TidalBloom_Steel_1",
+      "TidalBloom_Steel_2",
+      "TidalBloom_Steel_3",
+      "TidalBloom_Stone_1",
+      "TidalBloom_Stone_2",
+      "TidalBloom_Stone_3",
+      "TidalBloom_Water_1",
+      "TidalBloom_Water_2",
+      "TidalBloom_Water_3"
+    ]
+  },
+  {
+    "title": "First snow",
+    "id": "FirstSnow",
+    "summary": "Layered drifting flakes and cold valley wind",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "FirstSnow"
+    ]
+  },
+  {
+    "title": "Driving rain",
+    "id": "DrivingRain",
+    "summary": "Slanted rain and droplets striking the apron",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "DrivingRain"
+    ]
+  },
+  {
+    "title": "Thunderhead",
+    "id": "Thunderhead",
+    "summary": "Branching sky discharge and a delayed rolling clap",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "Thunderhead"
+    ]
+  },
+  {
+    "title": "Valley fog",
+    "id": "ValleyFog",
+    "summary": "Banks of moving mountain mist with low air pressure",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "ValleyFog"
+    ]
+  },
+  {
+    "title": "Whiteout",
+    "id": "Whiteout",
+    "summary": "Wind-driven snow and turbulent ground spindrift",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "Whiteout"
+    ]
+  },
+  {
+    "title": "Polar lights",
+    "id": "PolarLights",
+    "summary": "Moving auroral curtains with a designed magnetic drone",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "PolarLights"
+    ]
+  },
+  {
+    "title": "Ice pellets",
+    "id": "IcePellets",
+    "summary": "Hail bouncing on a hard surface and granular clatter",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "IcePellets"
+    ]
+  },
+  {
+    "title": "Crosswind",
+    "id": "Crosswind",
+    "summary": "Rustling leaves and airborne grit in pulsing gusts",
+    "pack": "Weather Front",
+    "folder": "WeatherFront",
+    "cues": [
+      "Crosswind"
+    ]
+  },
+  {
+    "title": "Cold start",
+    "id": "ColdStart",
+    "summary": "Diesel starter, ignition, condensation and idle",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "ColdStart"
+    ]
+  },
+  {
+    "title": "Pressure bleed",
+    "id": "PressureBleed",
+    "summary": "Pressurized pipe vent with a hissing valve",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "PressureBleed"
+    ]
+  },
+  {
+    "title": "Cutoff wheel",
+    "id": "CutoffWheel",
+    "summary": "Bouncing steel sparks and a loaded grinding disc",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "CutoffWheel"
+    ]
+  },
+  {
+    "title": "Arc weld",
+    "id": "ArcWeld",
+    "summary": "Skipping blue arc, hot droplets and cooling smoke",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "ArcWeld"
+    ]
+  },
+  {
+    "title": "Tire spray",
+    "id": "TireSpray",
+    "summary": "Twin fans of spray over a wet surface",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "TireSpray"
+    ]
+  },
+  {
+    "title": "Air brakes",
+    "id": "AirBrakes",
+    "summary": "Paired air releases with a pneumatic clunk",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "AirBrakes"
+    ]
+  },
+  {
+    "title": "Track dust",
+    "id": "TrackDust",
+    "summary": "Twin billowing dust wakes and track chatter",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "TrackDust"
+    ]
+  },
+  {
+    "title": "Road flare",
+    "id": "RoadFlare",
+    "summary": "Persistent emergency beacon, falling sparks and smoke",
+    "pack": "Motor Pool FX",
+    "folder": "MotorPoolFX",
+    "cues": [
+      "RoadFlare"
+    ]
+  }
+]

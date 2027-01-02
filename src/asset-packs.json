@@ -1017,17 +1017,16 @@
     "category": "Leisure and outdoors",
     "description": "A riverside orchard with timber cottages, a working waterwheel, a fox courier, an owl postmaster and hand-laid stonework.",
     "stats": [
-      "16 models",
-      "131,024 triangles",
-      "4 views"
+      "18 models",
+      "6 animated",
+      "253,394 triangles",
+      "130,410 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Watermill, orchard and woodland couriers",
     "views": [
-      "Mill village",
-      "All 16 models",
-      "Models to scale",
-      "Mini golf · The Cider Run"
+      "The Cider Run  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1046,7 +1045,9 @@
       "Briar Picket Fence",
       "Lantern Gourd Patch",
       "Lattice Pie Picnic",
-      "Chanterelle Stump"
+      "Chanterelle Stump",
+      "Climbing Rose Bower",
+      "Twilight Hydrangea"
     ]
   },
   {
@@ -1055,16 +1056,16 @@
     "category": "Adventure worlds",
     "description": "Crown a volcanic ridge with a fortress, a winged guardian, a hinged drawbridge and an ember hatchery.",
     "stats": [
-      "16 models",
-      "15,848 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "53,976 triangles",
+      "25,972 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Mountain fortress, dragon and hatchery",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · The Wyrm’s Toll"
+      "The Wyrm’s Toll  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1083,7 +1084,9 @@
       "Hoard Cache",
       "Twin Horn Bumper",
       "Drake Hatchling",
-      "Roost Rune Tile"
+      "Roost Rune Tile",
+      "Wyrm Talon Arch",
+      "Dragon Egg Finial"
     ]
   },
   {
@@ -1092,16 +1095,16 @@
     "category": "Adventure worlds",
     "description": "Explore a terraced shrine with a rolling boulder, a carved stone passage and a jungle canopy.",
     "stats": [
-      "16 models",
-      "10,614 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "30,110 triangles",
+      "16,034 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Jungle shrine, boulder trap and stone passage",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Keeper of the Canopy"
+      "Keeper of the Canopy  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1120,7 +1123,9 @@
       "Fruit Offering",
       "Golden Relic",
       "Toucan",
-      "Canopy Iguana"
+      "Canopy Iguana",
+      "Jungle Sentinel",
+      "Emerald Trail Post"
     ]
   },
   {
@@ -1129,16 +1134,16 @@
     "category": "Adventure worlds",
     "description": "Build a fjord settlement with a striped longship, timber mead hall, salt sheds and a swinging dock boom.",
     "stats": [
-      "16 models",
-      "12,060 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "39,352 triangles",
+      "16,768 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Longship, timber hall and dock equipment",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Oars of the North"
+      "Oars of the North  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1157,7 +1162,9 @@
       "Pier Fire",
       "Fjord Snow Ridge",
       "Snow Hound",
-      "Harbor Raven"
+      "Harbor Raven",
+      "Crossed Oars",
+      "Ram Prow"
     ]
   },
   {
@@ -1166,16 +1173,16 @@
     "category": "Adventure worlds",
     "description": "Cross a faceted quartz span, follow a luminous stream and spin the prism at the heart of a giant geode.",
     "stats": [
-      "16 models",
-      "9,648 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "20,100 triangles",
+      "12,012 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Quartz bridges, geodes and a glowing stream",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Split Spectrum"
+      "Split Spectrum  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1194,7 +1201,9 @@
       "Gem Lamp",
       "Miner Pail",
       "Crystal Grub",
-      "Geode Guardian"
+      "Geode Guardian",
+      "Split Prism",
+      "Crystal Compass"
     ]
   },
   {
@@ -1203,16 +1212,16 @@
     "category": "Adventure worlds",
     "description": "Build a riverside temple district with a sphinx, a gold-capped pyramid, a rotating stone doorway and a papyrus boat.",
     "stats": [
-      "16 models",
-      "7,300 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "17,948 triangles",
+      "8,324 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Pyramid, sphinx and riverside temple",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Eye of the Sun"
+      "Eye of the Sun  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1231,7 +1240,9 @@
       "Ankh Token",
       "Sapphire Scarab",
       "Papyrus Skiff",
-      "Temple Falcon"
+      "Temple Falcon",
+      "Winged Sun Pass",
+      "Jackal Idol"
     ]
   },
   {
@@ -1240,16 +1251,16 @@
     "category": "Adventure worlds",
     "description": "Follow the fireflies past a wise oak, a lantern acorn cottage and a rotating blossom to meet a moon moth.",
     "stats": [
-      "16 models",
-      "10,574 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "27,112 triangles",
+      "13,428 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Acorn cottage, lanterns and a moon moth",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · A Toad’s Wish"
+      "A Toad’s Wish  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1268,7 +1279,9 @@
       "Glow Hook",
       "Dew Leaf",
       "Moon Moth",
-      "Spiral Snail"
+      "Spiral Snail",
+      "Frog Prince",
+      "Wishvine"
     ]
   },
   {
@@ -1277,16 +1290,16 @@
     "category": "Adventure worlds",
     "description": "Thread a basalt tube, skirt a lava cascade and time a geyser on a smoking caldera island.",
     "stats": [
-      "16 models",
-      "9,476 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "28,384 triangles",
+      "15,052 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Lava falls, basalt tunnel and geyser",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Hot Foot"
+      "Hot Foot  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1305,7 +1318,9 @@
       "Rift Succulent",
       "Heat Beacon",
       "Ember Newt",
-      "Caldera Buggy"
+      "Caldera Buggy",
+      "Hot Hex Cluster",
+      "Cinder Flare"
     ]
   },
   {
@@ -1314,16 +1329,16 @@
     "category": "Adventure worlds",
     "description": "Play through a floating palace garden with a rainbow crossing, a wind rotor and a winged cloud whale.",
     "stats": [
-      "16 models",
-      "16,176 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "46,888 triangles",
+      "15,560 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Floating palace, rainbow and cloud whale",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Crescent Crossing"
+      "Crescent Crossing  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1342,7 +1357,9 @@
       "Wish Token",
       "Chime Arc",
       "Cirrus Whale",
-      "Halo Sprite"
+      "Halo Sprite",
+      "Constellation Bow",
+      "Moon Cushion"
     ]
   },
   {
@@ -1351,16 +1368,16 @@
     "category": "Transport and industry",
     "description": "Build a regional airfield around a passenger plane, control tower, terminal and pivoting security barrier.",
     "stats": [
-      "16 models",
-      "9,024 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "40,100 triangles",
+      "17,684 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Passenger plane, terminal and ground crew gear",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Flight Path"
+      "Flight Path  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1379,7 +1396,9 @@
       "Tie Down",
       "Apron Bin",
       "Tow Tractor",
-      "Island Hopper"
+      "Island Hopper",
+      "Jet Turbine",
+      "Approach Radar"
     ]
   },
   {
@@ -1388,16 +1407,16 @@
     "category": "City and town",
     "description": "Set up a two-bay firehouse and training yard with a ladder truck, rescue van and a rolling garage door.",
     "stats": [
-      "16 models",
-      "17,180 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "47,944 triangles",
+      "21,144 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Firehouse, rescue vehicles and training tower",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Engine Call"
+      "Engine Call  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1416,7 +1435,9 @@
       "Fire Canister",
       "Medic Bag",
       "Ladder Engine",
-      "Rescue Van"
+      "Rescue Van",
+      "Dispatch Lights",
+      "Station Siren"
     ]
   },
   {
@@ -1425,16 +1446,16 @@
     "category": "City and town",
     "description": "Route a cart between a produce island, stocked aisles, a sliding entrance and a conveyor checkout.",
     "stats": [
-      "16 models",
-      "9,690 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "33,406 triangles",
+      "15,838 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Grocery aisles, carts and checkout counter",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Checkout Dash"
+      "Checkout Dash  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1453,7 +1474,9 @@
       "Milk Carton",
       "Grocery Bag",
       "Grocery Cart",
-      "Stock Trolley"
+      "Stock Trolley",
+      "Barcode Scanner",
+      "Fruit Special"
     ]
   },
   {
@@ -1462,16 +1485,16 @@
     "category": "City and town",
     "description": "Piece together a residential block with a split-level home, carport, backyard furniture and a spinning lawn sprinkler.",
     "stats": [
-      "16 models",
-      "10,232 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "36,832 triangles",
+      "19,536 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Split-level house, carport and garden furniture",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · The Dogleg"
+      "The Dogleg  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1490,7 +1513,9 @@
       "Garden Bucket",
       "Wheelie Bin",
       "Push Mower",
-      "Family Wagon"
+      "Family Wagon",
+      "Backyard Kennel",
+      "Lawn Rabbit"
     ]
   },
   {
@@ -1499,16 +1524,16 @@
     "category": "Leisure and outdoors",
     "description": "Snap together a lazy river with 2 m lanes and 3 m bends, then add a spiral flume, tipping bucket and inflatable swan.",
     "stats": [
-      "16 models",
-      "6,868 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "26,144 triangles",
+      "12,996 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Spiral slide, lazy river and inflatable swan",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Splash Down"
+      "Splash Down  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1527,7 +1552,9 @@
       "Towel Pile",
       "Swim Goggles",
       "Swan Raft",
-      "Banana Raft"
+      "Banana Raft",
+      "Float Rack",
+      "Ball Fountain"
     ]
   },
   {
@@ -1536,16 +1563,16 @@
     "category": "Leisure and outdoors",
     "description": "Ride a mountain bike from a cedar A-frame cabin to a cliff overlook, via a timber trail gate and hairpin bend.",
     "stats": [
-      "16 models",
-      "7,104 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "30,092 triangles",
+      "14,956 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Cedar cabin, mountain bike and trail gates",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Summit Line"
+      "Summit Line  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1564,7 +1591,9 @@
       "Trekking Poles",
       "Bike Blaze",
       "Trail Bike",
-      "Ranger Quad"
+      "Ranger Quad",
+      "Freewheel Pass",
+      "Summit Cairn"
     ]
   },
   {
@@ -1573,16 +1602,16 @@
     "category": "City and town",
     "description": "Line a lantern street with a ramen shop, a wheeled food stall, a goldfish game and a turning festival drum.",
     "stats": [
-      "16 models",
-      "12,588 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "39,952 triangles",
+      "17,180 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Ramen shop, festival stalls and lanterns",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Lantern Parade"
+      "Lantern Parade  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1601,7 +1630,9 @@
       "Nigiri Tray",
       "Daruma Doll",
       "Beckoning Cat",
-      "Ice Shaver Cart"
+      "Ice Shaver Cart",
+      "Parade Drum",
+      "Carp Streamer"
     ]
   },
   {
@@ -1610,16 +1641,16 @@
     "category": "Leisure and outdoors",
     "description": "Park a tailfin coupe beneath a widescreen, pass the illuminated marquee and stop at a chrome diner.",
     "stats": [
-      "16 models",
-      "7,048 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "28,884 triangles",
+      "14,432 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Outdoor cinema, classic car and chrome diner",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Reel Change"
+      "Reel Change  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1638,7 +1669,9 @@
       "Cinema Glasses",
       "Movie Stub",
       "Tailfin Coupe",
-      "Mint Convertible"
+      "Mint Convertible",
+      "Film Reel",
+      "Outdoor Projector"
     ]
   },
   {
@@ -1647,16 +1680,16 @@
     "category": "Leisure and outdoors",
     "description": "Shrink the player among giant garden tools, a towering sunflower, looped hoses and two friendly insects.",
     "stats": [
-      "16 models",
-      "10,190 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "28,548 triangles",
+      "13,596 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Garden tools and insects at giant scale",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · The Garden Gap"
+      "The Garden Gap  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1675,7 +1708,9 @@
       "Bread Crumb",
       "Morning Drop",
       "Garden Ladybug",
-      "Leafcutter Ant"
+      "Leafcutter Ant",
+      "Garden Chimes",
+      "Bean Sprout"
     ]
   },
   {
@@ -1684,16 +1719,16 @@
     "category": "Adventure worlds",
     "description": "Link a honey river to stacked comb towers and a royal hive with a hinged dipper, queen bee and pollen courier.",
     "stats": [
-      "16 models",
-      "14,232 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "29,240 triangles",
+      "14,984 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Honeycomb towers, queen bee and pollen courier",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · The Honeycomb"
+      "The Honeycomb  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1712,7 +1747,9 @@
       "Wax Candles",
       "Jelly Vial",
       "Pollen Courier",
-      "Hive Queen"
+      "Hive Queen",
+      "Honey Medal",
+      "Bee Blossom"
     ]
   },
   {
@@ -1721,16 +1758,16 @@
     "category": "Adventure worlds",
     "description": "Land beside a levitating rock, explore a luminous spore grove and slip past an orbiting pair of moons.",
     "stats": [
-      "16 models",
-      "12,476 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "27,188 triangles",
+      "11,684 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Floating rocks, spore grove and orbiting moons",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Zero Gravity"
+      "Zero Gravity  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1749,7 +1786,9 @@
       "Blister Eggs",
       "Sample Probe",
       "Pip Crawler",
-      "Scout Saucer"
+      "Scout Saucer",
+      "Gravity Gyro",
+      "Beacon Walker"
     ]
   },
   {
@@ -1758,16 +1797,16 @@
     "category": "Adventure worlds",
     "description": "Roll past a working-scale whisk, a chocolate tempering line and an oven big enough to putt through.",
     "stats": [
-      "16 models",
-      "8,260 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "121,580 triangles",
+      "61,964 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Giant whisk, chocolate line and oven",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Sugar Rush"
+      "Sugar Rush  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1786,7 +1825,9 @@
       "Flour Scoop",
       "Kitchen Scale",
       "Dough Buddy",
-      "Bonbon Buggy"
+      "Bonbon Buggy",
+      "Gumdrop Lintel",
+      "Double Scoop"
     ]
   },
   {
@@ -1795,16 +1836,16 @@
     "category": "Adventure worlds",
     "description": "Connect 4 m circuit board tiles beneath a processor, glowing memory towers and a fan with a separate rotor.",
     "stats": [
-      "16 models",
-      "12,788 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "30,716 triangles",
+      "13,740 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Circuit boards, memory towers and cooling fan",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Packet Loss"
+      "Packet Loss  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1823,7 +1864,9 @@
       "Keycap",
       "Copper Coil",
       "Byte Bot",
-      "Data Skimmer"
+      "Data Skimmer",
+      "Cache Block",
+      "Charge Meter"
     ]
   },
   {
@@ -1832,16 +1875,16 @@
     "category": "Adventure worlds",
     "description": "Check into a haunted hotel with a carpeted grand staircase, sliding lift doors, a ghost bellhop and a swinging clock.",
     "stats": [
-      "16 models",
-      "11,108 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "41,248 triangles",
+      "17,316 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Grand staircase, elevator and ghost bellhop",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Late Checkout"
+      "Late Checkout  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1860,7 +1903,9 @@
       "Travel Case",
       "Bedside Shade",
       "Ghost Bellhop",
-      "Luggage Cage"
+      "Luggage Cage",
+      "Bell Poltergeist",
+      "Spirit Candles"
     ]
   },
   {
@@ -1869,16 +1914,16 @@
     "category": "Adventure worlds",
     "description": "Supply a raised polar station by icebreaker and crawler, cross a hinged snow bridge and find a resting walrus.",
     "stats": [
-      "16 models",
-      "7,800 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "31,808 triangles",
+      "13,768 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Polar station, icebreaker and walrus",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Below Zero"
+      "Below Zero  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1897,7 +1942,9 @@
       "Specimen Cooler",
       "Snowshoes",
       "Polar Crawler",
-      "Tusk Walrus"
+      "Tusk Walrus",
+      "Pressure Ice",
+      "Polar Tripod"
     ]
   },
   {
@@ -1906,16 +1953,16 @@
     "category": "Leisure and outdoors",
     "description": "Frame a savanna watering hole with a baobab and lookout, then add an open safari jeep, giraffe and elephant.",
     "stats": [
-      "16 models",
-      "12,904 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "42,120 triangles",
+      "16,964 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Savanna lookout, jeep and wildlife",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Sunset Trail"
+      "Sunset Trail  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1934,7 +1981,9 @@
       "Field Radio",
       "Safari Jeep",
       "Savanna Elephant",
-      "Spotted Giraffe"
+      "Spotted Giraffe",
+      "Ivory Curve",
+      "Paw Trail Sign"
     ]
   },
   {
@@ -1943,16 +1992,16 @@
     "category": "Adventure worlds",
     "description": "Expand Pirate Cove with a coastal tavern, a dry dock, a hidden treasure cave and a hinged sea chest.",
     "stats": [
-      "16 models",
-      "12,220 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "36,888 triangles",
+      "15,944 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Coastal tavern, dry dock and hidden treasure",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Customs Cut"
+      "Customs Cut  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -1971,7 +2020,9 @@
       "Message Flask",
       "Fish Crate",
       "Coastal Lugger",
-      "Harbor Gull"
+      "Harbor Gull",
+      "Harbor Light Cage",
+      "Doubloon Sign"
     ]
   },
   {
@@ -1980,16 +2031,16 @@
     "category": "Adventure worlds",
     "description": "Build a dig site around a mounted dinosaur skeleton with a mobile lab, a powered sieve and field tools.",
     "stats": [
-      "16 models",
-      "11,156 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "30,180 triangles",
+      "16,008 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Dinosaur skeleton, field tools and mobile lab",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Deep Time"
+      "Deep Time  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2008,7 +2059,9 @@
       "Specimen Case",
       "Vertebra",
       "Dig Dozer",
-      "Bone Trailer"
+      "Bone Trailer",
+      "Fossil Bite",
+      "Hatching Fossil"
     ]
   },
   {
@@ -2017,16 +2070,16 @@
     "category": "Adventure worlds",
     "description": "Extend Deep Sea with luminous pod homes, a pressure gate, a passenger submarine and glowing squid.",
     "stats": [
-      "16 models",
-      "13,836 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "41,588 triangles",
+      "21,212 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Underwater homes, submarine and glowing squid",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Subsea Express"
+      "Subsea Express  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2045,7 +2098,9 @@
       "Cushion Star",
       "Dive Lantern",
       "Reef Transit Pod",
-      "Lighthouse Squid"
+      "Lighthouse Squid",
+      "Hinged Clam",
+      "Jewel Anemone"
     ]
   },
   {
@@ -2054,16 +2109,16 @@
     "category": "Transport and industry",
     "description": "Dock at a floating freight pier with a 4 m landing, cargo lift, propeller launch and mail glider.",
     "stats": [
-      "16 models",
-      "9,068 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "30,084 triangles",
+      "10,960 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Floating pier, mail glider and cargo lift",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Air Mail"
+      "Air Mail  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2082,7 +2137,9 @@
       "Altimeter",
       "Pilot Goggles",
       "Twin Gas Launch",
-      "Postal Glider"
+      "Postal Glider",
+      "Wing Parcel",
+      "Sky Post Box"
     ]
   },
   {
@@ -2091,16 +2148,16 @@
     "category": "Transport and industry",
     "description": "Connect a geared mill and chain elevator to the factory floor with modular belts, a retracting piston and a lifting gate.",
     "stats": [
-      "16 models",
-      "15,988 triangles",
-      "3 views"
+      "18 models",
+      "5 animated",
+      "35,140 triangles",
+      "12,780 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Conveyor belts, gears and lifting gates",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Torque Test"
+      "Torque Test  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2119,7 +2176,9 @@
       "Oil Can",
       "Belt Indicator",
       "Cog Carrier",
-      "Maintenance Imp"
+      "Maintenance Imp",
+      "Centrifuge",
+      "Factory Lights"
     ]
   },
   {
@@ -2128,16 +2187,16 @@
     "category": "Adventure worlds",
     "description": "Add a firefly lantern shop, a flower florist, woodland residents and a waterwheel to Mushroom Hollow.",
     "stats": [
-      "16 models",
-      "19,100 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "37,632 triangles",
+      "20,372 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Lantern shop, waterwheel and woodland creatures",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Glow Garden"
+      "Glow Garden  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2156,7 +2215,9 @@
       "Seed Nest",
       "Dusk Bell",
       "Lamp Lighter",
-      "Button Mouse"
+      "Button Mouse",
+      "Firefly Bower",
+      "Glow Nest"
     ]
   },
   {
@@ -2165,16 +2226,16 @@
     "category": "Leisure and outdoors",
     "description": "Build a marble course above the Toybox Railway using chutes, a spiral descent, an open funnel and wind-up toys.",
     "stats": [
-      "16 models",
-      "9,684 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "23,716 triangles",
+      "10,620 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Spiral chutes, marble funnel and wind-up toys",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Roly Poly"
+      "Roly Poly  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2193,7 +2254,9 @@
       "Counting Block",
       "Wind Key",
       "Clock Duck",
-      "Wind Up Rabbit"
+      "Wind Up Rabbit",
+      "Cradle Tunnel",
+      "Playroom Trophy"
     ]
   },
   {
@@ -2202,16 +2265,16 @@
     "category": "Leisure and outdoors",
     "description": "Take Music Festival backstage with a tour bus, food truck, production tent, camera crane and a ramp to the original stage.",
     "stats": [
-      "16 models",
-      "7,340 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "32,688 triangles",
+      "15,692 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Tour bus, camera crane and production tent",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Sound Check"
+      "Sound Check  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2230,7 +2293,9 @@
       "Wrist Band",
       "Show Cup",
       "Load In Arrow",
-      "Crew Cart"
+      "Crew Cart",
+      "Monitor Stack",
+      "Show Spot"
     ]
   },
   {
@@ -2239,16 +2304,16 @@
     "category": "Adventure worlds",
     "description": "Pan for gold along a timber sluice, visit the assay office and send a stagecoach under the trestle.",
     "stats": [
-      "16 models",
-      "8,840 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "28,084 triangles",
+      "10,708 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Mining town, gold sluice and stagecoach",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Pay Dirt"
+      "Pay Dirt  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2267,7 +2332,9 @@
       "Gold Pouch",
       "Survey Mallet",
       "Frontier Coach",
-      "Pack Burro"
+      "Pack Burro",
+      "Gold Washer",
+      "Claim Sign"
     ]
   },
   {
@@ -2276,16 +2343,16 @@
     "category": "Adventure worlds",
     "description": "Light a snow-covered village with a guildhall, bell tower, wintry market and a swinging bell.",
     "stats": [
-      "16 models",
-      "13,228 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "44,712 triangles",
+      "16,804 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Snowy market, guildhall and bell tower",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Winter Market"
+      "Winter Market  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2304,7 +2371,9 @@
       "Tallow Trio",
       "Mulled Mug",
       "Guild Sleigh",
-      "Snow Hare"
+      "Snow Hare",
+      "Evergreen Market Arch",
+      "Ice Rosette"
     ]
   },
   {
@@ -2313,16 +2382,16 @@
     "category": "Leisure and outdoors",
     "description": "Walk through a giant aquarium with an open viewing tank, a shark-mouth tunnel, a bubble filter and oversized tropical fish.",
     "stats": [
-      "16 models",
-      "15,902 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "40,290 triangles",
+      "14,698 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Shark tunnel, viewing tank and tropical fish",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Reef Crossing"
+      "Reef Crossing  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2341,7 +2410,9 @@
       "Shell Chip",
       "Feeder Float",
       "Giant Clownfish",
-      "Spiny Puffer"
+      "Spiny Puffer",
+      "Octoling",
+      "Reef Seahorse"
     ]
   },
   {
@@ -2350,16 +2421,16 @@
     "category": "Leisure and outdoors",
     "description": "Build neon lanes with a pinsetter, return track and scoring desk, or turn the giant bowling pins into a putting gate.",
     "stats": [
-      "16 models",
-      "11,556 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "21,332 triangles",
+      "10,772 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Neon lanes, bowling pins and ball return",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Spare Change"
+      "Spare Change  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2378,7 +2449,9 @@
       "Rental Shoes",
       "Cup Trophy",
       "Strike Bunny",
-      "Lane Polisher"
+      "Lane Polisher",
+      "Spin Bowler",
+      "Strike Light"
     ]
   },
   {
@@ -2387,16 +2460,16 @@
     "category": "Leisure and outdoors",
     "description": "Link an overwater bungalow and a beach juice bar with a bamboo gateway, a hammock grove and a sunset catamaran.",
     "stats": [
-      "16 models",
-      "12,400 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "42,404 triangles",
+      "18,396 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Overwater bungalow, beach bar and catamaran",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Island Time"
+      "Island Time  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2415,7 +2488,9 @@
       "Flower Lei",
       "Spa Candle",
       "Sunset Catamaran",
-      "Resort Flamingo"
+      "Resort Flamingo",
+      "Surfboard Pass",
+      "Hibiscus Totem"
     ]
   },
   {
@@ -2424,16 +2499,16 @@
     "category": "Adventure worlds",
     "description": "Ride a brass streetcar past a steam bathhouse, an astronomical clock and a hinged canal crossing.",
     "stats": [
-      "16 models",
-      "17,776 triangles",
-      "3 views"
+      "18 models",
+      "4 animated",
+      "46,264 triangles",
+      "17,864 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Brass streetcar, clock tower and canal bridge",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Boiler Room"
+      "Boiler Room  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2452,7 +2527,9 @@
       "Music Casket",
       "Steam Whistle",
       "Copper Tram",
-      "Clockwork Wren"
+      "Clockwork Wren",
+      "Boiler Gauge",
+      "Calliope Post"
     ]
   },
   {
@@ -2461,16 +2538,16 @@
     "category": "Leisure and outdoors",
     "description": "Lay out a 4 m corn maze around a crooked barn, a crow lookout, a turning scarecrow and a ghostly hayride.",
     "stats": [
-      "16 models",
-      "14,640 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "31,756 triangles",
+      "16,812 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Crooked barn, scarecrow and hayride",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Harvest Moon"
+      "Harvest Moon  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2489,7 +2566,9 @@
       "Treat Pail",
       "Fallen Maple",
       "Maze Crow",
-      "Ghost Hayride"
+      "Ghost Hayride",
+      "Husk Witch",
+      "Grinning Moon"
     ]
   },
   {
@@ -2498,16 +2577,16 @@
     "category": "Transport and industry",
     "description": "Sort scrap with a magnetic crane, vertical crusher, robot carrier and a rolling repair companion.",
     "stats": [
-      "16 models",
-      "7,380 triangles",
-      "3 views"
+      "18 models",
+      "5 animated",
+      "25,880 triangles",
+      "10,620 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Magnetic crane, scrap crusher and repair robot",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Spare Parts"
+      "Spare Parts  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2526,7 +2605,9 @@
       "Used Chip",
       "Lock Ring",
       "Recycler Crawler",
-      "Repair Roller"
+      "Repair Roller",
+      "Claw Dock",
+      "Scrap Sentinel"
     ]
   },
   {
@@ -2535,16 +2616,16 @@
     "category": "Leisure and outdoors",
     "description": "Set up a practice green with two putters, a match ball, a rental cart, a ticket hut and a turning windmill.",
     "stats": [
-      "16 models",
-      "10,826 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "31,430 triangles",
+      "15,418 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Practice green, rental cart and windmill",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · The Final Putt"
+      "The Final Putt  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2563,7 +2644,9 @@
       "Golden Ace Cup",
       "Pencil Scorecard",
       "Greenside Bench",
-      "Bank Shot Ramp"
+      "Bank Shot Ramp",
+      "Checkered Finish",
+      "Ball Finial"
     ]
   },
   {
@@ -2572,16 +2655,16 @@
     "category": "Adventure worlds",
     "description": "Dress a hidden harbor with a two-masted brig, a sea monster, a cliff beacon and a stash of buried treasure.",
     "stats": [
-      "16 models",
-      "13,152 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "29,448 triangles",
+      "14,828 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Two-masted brig, lighthouse and sea monster",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Dead Man’s Cut"
+      "Dead Man’s Cut  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2600,7 +2683,9 @@
       "Spyglass",
       "Perched Macaw",
       "Harbor Net",
-      "Castaway Islet"
+      "Castaway Islet",
+      "Kraken Handshake",
+      "Lookout Ring"
     ]
   },
   {
@@ -2609,16 +2694,16 @@
     "category": "Adventure worlds",
     "description": "Six prehistoric creatures, a smoking volcano, a fossil dig and a tunnel built from giant ribs.",
     "stats": [
-      "16 models",
-      "20,728 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "41,676 triangles",
+      "19,204 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Six dinosaurs, volcano and fossil dig",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Hatchling Hollow"
+      "Hatchling Hollow  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2637,7 +2722,9 @@
       "Lava Spring",
       "Amber Vein",
       "Basalt Towers",
-      "Ammonite Dig"
+      "Ammonite Dig",
+      "Nest Peek",
+      "Track Fossil"
     ]
   },
   {
@@ -2646,16 +2733,16 @@
     "category": "Adventure worlds",
     "description": "Dive past a research dome and yellow submarine into a reef of giant sponges, lanternfish, rays and jellyfish.",
     "stats": [
-      "16 models",
-      "18,572 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "37,240 triangles",
+      "17,616 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Research dome, yellow submarine and reef life",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Quiet Current"
+      "Quiet Current  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2674,7 +2761,9 @@
       "Pearl Shell",
       "Bubble Vents",
       "Sunken Keel",
-      "Depth Marker"
+      "Depth Marker",
+      "Reef Anemone",
+      "Sea Star Lamp"
     ]
   },
   {
@@ -2683,16 +2772,16 @@
     "category": "Adventure worlds",
     "description": "Link floating gardens with rope bridges and wind gates. Add an airship, a cliff observatory and a giant glider.",
     "stats": [
-      "16 models",
-      "11,872 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "30,734 triangles",
+      "14,550 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Floating gardens, rope bridges and airship",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Updraft"
+      "Updraft  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2711,7 +2800,9 @@
       "Cotton Garden",
       "Cloud Tern",
       "North Star Post",
-      "Cliff Steps"
+      "Cliff Steps",
+      "Sky Vortex",
+      "Feather Quill"
     ]
   },
   {
@@ -2720,16 +2811,16 @@
     "category": "Transport and industry",
     "description": "Brass gears, steam pipes and mechanical obstacles with pivots for a swinging pendulum, a rotating gate and a drawbridge.",
     "stats": [
-      "16 models",
-      "16,100 triangles",
-      "3 views"
+      "18 models",
+      "6 animated",
+      "37,236 triangles",
+      "18,360 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Pendulum, drawbridge and brass gears",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Hourglass Alley"
+      "Hourglass Alley  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2748,7 +2839,9 @@
       "Throw Switch",
       "Spring Pad",
       "Gear Train",
-      "Stamping Press"
+      "Stamping Press",
+      "Flip Timer",
+      "Spring Light"
     ]
   },
   {
@@ -2757,16 +2850,16 @@
     "category": "Adventure worlds",
     "description": "A miniature woodland village with a snail courier, spotted cottages, lantern flowers and a bridge made from leaves.",
     "stats": [
-      "16 models",
-      "22,762 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "38,122 triangles",
+      "24,682 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Spotted cottages, leaf bridge and snail courier",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Woodland Post"
+      "Woodland Post  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2785,7 +2878,9 @@
       "Stump Table",
       "Dew Spring",
       "Seed Swing",
-      "Firefly Jar"
+      "Firefly Jar",
+      "Envelope Bower",
+      "Toadstool Sprite"
     ]
   },
   {
@@ -2794,16 +2889,16 @@
     "category": "Leisure and outdoors",
     "description": "Snap a wooden railway into a loop through a block tunnel. Add a clock station, a toy robot and oversized playroom pieces.",
     "stats": [
-      "16 models",
-      "8,120 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "18,772 triangles",
+      "8,268 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Wooden tracks, toy robot and clock station",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Ticket to Ride"
+      "Ticket to Ride  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2822,7 +2917,9 @@
       "Stacking Fir",
       "Domino Row",
       "Rainbow Stack",
-      "Rocking Pony"
+      "Rocking Pony",
+      "Signal Bridge",
+      "Ticket Punch"
     ]
   },
   {
@@ -2831,16 +2928,16 @@
     "category": "Leisure and outdoors",
     "description": "Build an outdoor show with a modular stage, a drum kit, guitars, a DJ setup, lighting and crowd barriers.",
     "stats": [
-      "16 models",
-      "14,768 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "34,352 triangles",
+      "14,792 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Modular stage, instruments and lighting rig",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Bass Drop"
+      "Bass Drop  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2859,7 +2956,9 @@
       "Stage Stairs",
       "Tambourine Pair",
       "Bongos",
-      "Encore Banner"
+      "Encore Banner",
+      "Vinyl Bumper",
+      "Equalizer Post"
     ]
   },
   {
@@ -2868,16 +2967,16 @@
     "category": "Leisure and outdoors",
     "description": "Build a midway with a peppermint Ferris wheel, spinning teacups, a prize booth and a candy train.",
     "stats": [
-      "16 models",
-      "18,648 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "46,664 triangles",
+      "21,412 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Peppermint Ferris wheel, teacups and candy train",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Candy Drop"
+      "Candy Drop  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2896,7 +2995,9 @@
       "Ticket Box",
       "Mint Spinner",
       "Rainbow Meter",
-      "Starlight Finish"
+      "Starlight Finish",
+      "Cream Puff",
+      "Lucky Heart"
     ]
   },
   {
@@ -2905,16 +3006,16 @@
     "category": "Leisure and outdoors",
     "description": "A ski resort with cable cars, a snow groomer, a cocoa hut and a snowy trail course.",
     "stats": [
-      "16 models",
-      "5,884 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "21,292 triangles",
+      "7,756 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Cable cars, snow groomer and cocoa hut",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Snow Day"
+      "Snow Day  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2933,7 +3034,9 @@
       "Figure Skates",
       "Chair Lift",
       "Aid Locker",
-      "Podium Bell"
+      "Podium Bell",
+      "Ski Pennants",
+      "Snow Blower"
     ]
   },
   {
@@ -2942,16 +3045,16 @@
     "category": "Transport and industry",
     "description": "A moon landing site with a survey capsule, a six-wheel hauler, a gantry crane and robotic ground crew.",
     "stats": [
-      "16 models",
-      "10,252 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "38,140 triangles",
+      "18,872 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Moon capsule, crane and six-wheel hauler",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Transfer Window"
+      "Transfer Window  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -2970,7 +3073,9 @@
       "Scanner Portal",
       "Ion Drive",
       "Traffic Transponder",
-      "Gravity Well"
+      "Gravity Well",
+      "Ion Vent",
+      "Planet Mobile"
     ]
   },
   {
@@ -2979,16 +3084,16 @@
     "category": "Adventure worlds",
     "description": "A frontier homestead with a mustang, longhorn, covered wagon, split-log corral and a working gate pivot.",
     "stats": [
-      "16 models",
-      "16,488 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "34,724 triangles",
+      "15,020 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Frontier cabin, corral and covered wagon",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Cattle Drive"
+      "Cattle Drive  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3007,7 +3112,9 @@
       "Notice Board",
       "Ranch Hat",
       "Coiled Rope",
-      "Prickly Pear"
+      "Prickly Pear",
+      "Horseshoe Run",
+      "Steer Sign"
     ]
   },
   {
@@ -3016,16 +3123,16 @@
     "category": "Transport and industry",
     "description": "Light up a night race with a drift coupe, electric bike, starting grid, pit crew gear and a camera drone.",
     "stats": [
-      "16 models",
-      "9,200 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "29,272 triangles",
+      "12,832 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Drift car, electric bike and starting grid",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Apex Sector"
+      "Apex Sector  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3044,7 +3151,9 @@
       "Winners Steps",
       "Circuit Cup",
       "Rider Helmet",
-      "Glow Cone"
+      "Glow Cone",
+      "Drift Stack",
+      "Chequer Flag"
     ]
   },
   {
@@ -3053,16 +3162,16 @@
     "category": "Leisure and outdoors",
     "description": "Sixteen woodland animals, from a stag and black bear to a tree frog and a woodpecker on a branch.",
     "stats": [
-      "16 models",
-      "22,064 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "40,144 triangles",
+      "15,280 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Woodland mammals, birds and amphibians",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Badger Run"
+      "Badger Run  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3081,7 +3190,9 @@
       "Crown Woodpecker",
       "Dusk Bat",
       "Tree Frog",
-      "Mallard"
+      "Mallard",
+      "Badger Bumper",
+      "Hollow Watch"
     ]
   },
   {
@@ -3090,16 +3201,16 @@
     "category": "Leisure and outdoors",
     "description": "A garden building kit on a 2 m grid, with a tiled pavilion, moon window, folding screen and a red footbridge.",
     "stats": [
-      "16 models",
-      "15,564 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "39,636 triangles",
+      "17,692 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Tiled pavilion, footbridge and garden walls",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Floating Lanterns"
+      "Floating Lanterns  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3118,7 +3229,9 @@
       "Cherry Canopy",
       "Balanced Stones",
       "Bamboo Basin",
-      "Iris Bed"
+      "Iris Bed",
+      "Moon Lantern Pass",
+      "Iris Basin"
     ]
   },
   {
@@ -3127,16 +3240,16 @@
     "category": "Leisure and outdoors",
     "description": "A lakeside boathouse, rental boats, paddle gear and a campground lookout for shores and river courses.",
     "stats": [
-      "16 models",
-      "6,276 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "17,560 triangles",
+      "8,328 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Boathouse, paddle gear and rental boats",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Paddle Dash"
+      "Paddle Dash  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3155,7 +3268,9 @@
       "Portable Radio",
       "Swim Zone",
       "Cattail Patch",
-      "Dry Case"
+      "Dry Case",
+      "Race Buoy",
+      "Cross Paddles"
     ]
   },
   {
@@ -3164,16 +3279,16 @@
     "category": "Transport and industry",
     "description": "A dig site with a tracked excavator, dump truck, road roller, lattice crane and street repair supplies.",
     "stats": [
-      "16 models",
-      "13,468 triangles",
-      "3 views"
+      "18 models",
+      "3 animated",
+      "39,424 triangles",
+      "18,904 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Excavator, dump truck and tower crane",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Work Zone"
+      "Work Zone  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3192,7 +3307,9 @@
       "Hard Hat",
       "Gravel Heap",
       "Drain Cover",
-      "Site Cubicle"
+      "Site Cubicle",
+      "Caution Portal",
+      "Survey Rod"
     ]
   },
   {
@@ -3201,16 +3318,16 @@
     "category": "Leisure and outdoors",
     "description": "Fill the village outskirts with a timber barn, orchard trees, crops, farm animals and a waterwheel.",
     "stats": [
-      "16 models",
-      "22,016 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "50,470 triangles",
+      "18,270 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Barn, orchard, livestock and waterwheel",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Orchard Run"
+      "Orchard Run  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3229,7 +3346,9 @@
       "Grape Trellis",
       "Butter Churn",
       "Milk Can",
-      "Apple Basket"
+      "Apple Basket",
+      "Apple Bumper",
+      "Produce Sign"
     ]
   },
   {
@@ -3238,16 +3357,16 @@
     "category": "Adventure worlds",
     "description": "Hide a doorway behind a swinging bookcase, then furnish the chamber with an orrery, brewing tools and a glowing portal.",
     "stats": [
-      "16 models",
-      "17,608 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "28,328 triangles",
+      "14,004 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Secret bookcase, brewing tools and portal",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · A Drop of Luck"
+      "A Drop of Luck  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3266,7 +3385,9 @@
       "Spell Garden",
       "Summoning Rug",
       "Sun Shrine",
-      "Elixir Trio"
+      "Elixir Trio",
+      "Fortune Flask",
+      "Wishing Staff"
     ]
   },
   {
@@ -3275,16 +3396,16 @@
     "category": "Leisure and outdoors",
     "description": "A basement rec room with billiards, foosball, pinball, tabletop games, VR gear and a 3 m practice green.",
     "stats": [
-      "16 models",
-      "12,028 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "21,280 triangles",
+      "11,212 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Pool table, pinball and VR gear",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · High Score"
+      "High Score  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3303,7 +3424,9 @@
       "Bean Bag",
       "Score Rack",
       "Stick Controller",
-      "Storage Bench"
+      "Storage Bench",
+      "Arcade Stick",
+      "Pixel Heart"
     ]
   },
   {
@@ -3312,16 +3435,16 @@
     "category": "Leisure and outdoors",
     "description": "Five living trees, a weathered snag, forest floor plants and rocky terrain.",
     "stats": [
-      "16 models",
-      "17,066 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "24,874 triangles",
+      "20,918 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Trees, ground cover and rocky terrain",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Foxglove Trail"
+      "Foxglove Trail  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3340,7 +3463,9 @@
       "Moss Boulders",
       "River Stones",
       "Granite Outcrop",
-      "Forest Bluff"
+      "Forest Bluff",
+      "Foxglove Bower",
+      "Chanterelle Patch"
     ]
   },
   {
@@ -3349,16 +3474,16 @@
     "category": "City and town",
     "description": "Build a cabin on a 2 m grid with timber panels, hinged doors, porch sections and a footbridge.",
     "stats": [
-      "16 models",
-      "9,868 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "24,324 triangles",
+      "8,272 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Timber walls, cabin roof and porch sections",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Oak and Mortise"
+      "Oak and Mortise  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3377,7 +3502,9 @@
       "Straight Fence",
       "Fence Corner",
       "Garden Gate",
-      "Timber Footbridge"
+      "Timber Footbridge",
+      "Joinery Pass",
+      "Finial Post"
     ]
   },
   {
@@ -3386,18 +3513,16 @@
     "category": "Adventure worlds",
     "description": "Iced cottages, spun sugar trees and wafer obstacles with a new Frosting Fold scene.",
     "stats": [
-      "16 models",
-      "37,532 triangles",
-      "5 views"
+      "18 models",
+      "2 animated",
+      "94,848 triangles",
+      "34,856 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Iced cottages, spun sugar trees and wafer gates",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Model comparison",
-      "Original course layout",
-      "Mini golf · Jelly Jump"
+      "Jelly Jump  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3416,7 +3541,9 @@
       "Gummy Greeter",
       "Cupcake Cottage",
       "Macaron Stack",
-      "Chocolate Bluffs"
+      "Chocolate Bluffs",
+      "Jelly Mould",
+      "Sugar Rosette"
     ]
   },
   {
@@ -3425,16 +3552,16 @@
     "category": "Leisure and outdoors",
     "description": "Canvas shelters, fireside gear, camp cooking supplies and a trail map for your next campsite.",
     "stats": [
-      "16 models",
-      "7,080 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "14,396 triangles",
+      "7,404 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Tents, campfire and cooking equipment",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Fireside"
+      "Fireside  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3453,7 +3580,9 @@
       "Field Cooler",
       "Trail Map",
       "Binoculars",
-      "Trail Stove"
+      "Trail Stove",
+      "Camp Bunting",
+      "Scout Badge"
     ]
   },
   {
@@ -3462,16 +3591,16 @@
     "category": "City and town",
     "description": "Two storefronts, café seating, transit stops and street furniture for a walkable town centre.",
     "stats": [
-      "16 models",
-      "8,880 triangles",
-      "3 views"
+      "18 models",
+      "2 animated",
+      "25,720 triangles",
+      "11,680 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Shopfronts, café tables and bus stops",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Main Street"
+      "Main Street  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3490,7 +3619,9 @@
       "Cafe Chair",
       "Boulevard Planter",
       "News Box",
-      "Cycle Rack"
+      "Cycle Rack",
+      "Coffee Window",
+      "Street Blades"
     ]
   },
   {
@@ -3499,16 +3630,16 @@
     "category": "Adventure worlds",
     "description": "Timber cottages, a working windmill pivot, market stalls and stone defences for a village square.",
     "stats": [
-      "16 models",
-      "13,520 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "46,864 triangles",
+      "13,672 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Market square, windmill and timber cottages",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Millbrook Fair"
+      "Millbrook Fair  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3527,7 +3658,9 @@
       "Bread Counter",
       "Oil Lamp Post",
       "Hay Bales",
-      "Clay Amphora"
+      "Clay Amphora",
+      "Guild Banner Pass",
+      "Millers Wheat"
     ]
   },
   {
@@ -3536,18 +3669,16 @@
     "category": "Adventure worlds",
     "description": "Connectable corridors, a reactor, orbital hardware and luminous greenhouse specimens. Includes Airlock Alley.",
     "stats": [
-      "16 models",
-      "15,708 triangles",
-      "5 views"
+      "18 models",
+      "3 animated",
+      "38,252 triangles",
+      "14,484 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Orbital corridors, reactor and greenhouse",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Model comparison",
-      "Original course layout",
-      "Mini golf · Orbit Transfer"
+      "Orbit Transfer  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3566,7 +3697,9 @@
       "Plasma Geode",
       "Hydro Rack",
       "Runway Beacon",
-      "Transit Ring"
+      "Transit Ring",
+      "Docking Coupler",
+      "Micro Satellite"
     ]
   },
   {
@@ -3575,18 +3708,16 @@
     "category": "Leisure and outdoors",
     "description": "Snow-laden conifers, lanterns, an alpine chalet and a glacial arch for Igloo Passage.",
     "stats": [
-      "16 models",
-      "20,788 triangles",
-      "5 views"
+      "18 models",
+      "1 animated",
+      "40,376 triangles",
+      "19,704 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Alpine chalet, snowy trees and glacial arch",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Model comparison",
-      "Original course layout",
-      "Mini golf · Snowball Express"
+      "Snowball Express  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3605,7 +3736,9 @@
       "Snow Light",
       "Alpine Skyline",
       "Snow Bridge",
-      "Warming Bowl"
+      "Warming Bowl",
+      "Snowball Arcade",
+      "Scarf Penguin"
     ]
   },
   {
@@ -3614,18 +3747,16 @@
     "category": "Adventure worlds",
     "description": "A sandstone canyon, a mining camp and a timber water tower sized around Water Tower Switchback.",
     "stats": [
-      "16 models",
-      "12,700 triangles",
-      "5 views"
+      "18 models",
+      "2 animated",
+      "28,980 triangles",
+      "13,412 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Sandstone canyon, mining camp and water tower",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Model comparison",
-      "Original course layout",
-      "Mini golf · Dry Gulch"
+      "Dry Gulch  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3644,7 +3775,9 @@
       "Tumbleweed",
       "Ranch Fence",
       "Painted Mesa",
-      "Wind Pump"
+      "Wind Pump",
+      "Desert Bloom",
+      "Mesa Trail Sign"
     ]
   },
   {
@@ -3653,18 +3786,16 @@
     "category": "City and town",
     "description": "A night arcade with glowing cabinets, cyber gardens, data towers and a rebuilt entrance to Arcade Alley.",
     "stats": [
-      "16 models",
-      "21,488 triangles",
-      "5 views"
+      "18 models",
+      "1 animated",
+      "69,680 triangles",
+      "20,084 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Arcade cabinets, skyscrapers and neon gardens",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Model comparison",
-      "Original course layout",
-      "Mini golf · Skyline Sprint"
+      "Skyline Sprint  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3683,7 +3814,9 @@
       "Signal Relay",
       "Sky Cab",
       "Luminous Palm",
-      "Marquee Arrow"
+      "Marquee Arrow",
+      "Neon Chicane",
+      "Boost Stack"
     ]
   },
   {
@@ -3692,16 +3825,16 @@
     "category": "Adventure worlds",
     "description": "An ivy-covered observatory with an owl guardian, a stone gateway and celestial puzzle pieces.",
     "stats": [
-      "16 models",
-      "19,808 triangles",
-      "3 views"
+      "18 models",
+      "4 animated",
+      "36,660 triangles",
+      "19,848 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Observatory, owl guardian and celestial puzzles",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · First Light"
+      "First Light  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3720,7 +3853,9 @@
       "Moon Shards",
       "Helio Dial",
       "Star Switch",
-      "Firefly Lantern"
+      "Firefly Lantern",
+      "Eclipse Wheel",
+      "Dawn Offering"
     ]
   },
   {
@@ -3729,16 +3864,16 @@
     "category": "City and town",
     "description": "Furnish a home with upholstered seating, a desk, bedroom furniture and matching kitchen appliances.",
     "stats": [
-      "16 models",
-      "13,558 triangles",
-      "3 views"
+      "18 models",
+      "1 animated",
+      "23,306 triangles",
+      "12,014 Lite triangles"
     ],
-    "note": "",
+    "note": "Includes Blender sources, FBX, full and Lite GLBs, motion clips with sound and a sample course.",
     "summary": "Living room, bedroom and kitchen furniture",
     "views": [
-      "Models to scale",
-      "All 16 models",
-      "Mini golf · Sofa Sunday"
+      "Sofa Sunday  /  Mini golf",
+      "All 18 models"
     ],
     "inventory": false,
     "workshopModels": [
@@ -3757,7 +3892,9 @@
       "Icebox",
       "Ceramic Range",
       "Sink Unit",
-      "Front Loader"
+      "Front Loader",
+      "Robo Vac",
+      "Parlor Plant"
     ]
   },
   {

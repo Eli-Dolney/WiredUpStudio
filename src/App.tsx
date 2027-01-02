@@ -26,7 +26,7 @@ const titles: Record<string, string> = {
 };
 export default function App() {
   useEffect(() => {
-    if (titles[path]) document.title = titles[path] + " · Wired Up Studios";
+    if (!document.querySelector("link[rel=canonical]") && titles[path]) document.title = titles[path] + " · Wired Up Studios";
     if (location.hash === "#connect")
       document.getElementById("contact")?.scrollIntoView();
   }, []);
